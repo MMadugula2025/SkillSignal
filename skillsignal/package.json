@@ -1,0 +1,15 @@
+{
+  "name": "skillsignal",
+  "private": true,
+  "engines": { "node": ">=20.9" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "jobs": "python3 scripts/fetch_jobs.py"
+  },
+  "dependencies": { "next": "latest", "react": "latest", "react-dom": "latest" },
+  "devDependencies": {
+    "typescript": "^5", "@types/node": "latest", "@types/react": "latest", "@types/react-dom": "latest"
+  }
+}

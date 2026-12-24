@@ -1,0 +1,7 @@
+[
+  { "name": "GitLab", "source": "greenhouse", "board": "gitlab" },
+  { "name": "Robinhood", "source": "greenhouse", "board": "robinhood" },
+  { "name": "Stripe", "source": "greenhouse", "board": "stripe" },
+  { "name": "Palantir", "source": "lever", "board": "palantir" },
+  { "name": "Ashby", "source": "ashby", "board": "ashby" }
+]
