@@ -1,14 +1,749 @@
 {
-  "checkedAt": "2026-12-24T22:06:17.473276+00:00",
+  "checkedAt": "2026-12-24T22:38:05.241714+00:00",
   "failed": [],
+  "interests": [
+    "Software engineering",
+    "Full stack",
+    "Data analytics",
+    "Data science",
+    "Data engineering",
+    "AI / ML",
+    "Product management",
+    "Marketing",
+    "Sales and business development",
+    "Finance and accounting",
+    "Design",
+    "Operations and supply chain",
+    "People and recruiting",
+    "Legal and policy",
+    "Communications",
+    "Other"
+  ],
   "companiesSeen": [
+    "Affirm",
+    "Airbnb",
+    "Asana",
     "Ashby",
+    "Axios",
+    "Brex",
+    "Chime",
+    "Cloudflare",
+    "Coinbase",
+    "Databricks",
+    "Datadog",
+    "Discord",
+    "Dropbox",
+    "Duolingo",
+    "Faire",
+    "Figma",
     "GitLab",
+    "Glossier",
+    "Gusto",
+    "Instacart",
+    "Jane Street",
+    "Klaviyo",
+    "Lyft",
+    "MongoDB",
+    "Notion",
+    "Nuro",
+    "Okta",
     "Palantir",
+    "Peloton",
+    "Pinterest",
+    "Plaid",
+    "Point72",
+    "Ramp",
+    "Reddit",
     "Robinhood",
-    "Stripe"
+    "Roblox",
+    "Samsara",
+    "Scopely",
+    "SoFi",
+    "Squarespace",
+    "Stripe",
+    "Sweetgreen",
+    "Toast",
+    "Twitch",
+    "Vox Media",
+    "Waymo",
+    "Zoox"
   ],
   "jobs": [
+    {
+      "id": "lever:zoox:0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+      "company": "Zoox",
+      "title": "UX Researcher Intern, Rider Experience [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:6a2a0d85-f466-4177-8236-eac6e2df2e93",
+      "company": "Zoox",
+      "title": "UX Designer Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:442845d1-33b0-4801-a553-7fd9b806e46f",
+      "company": "Zoox",
+      "title": "Systems & Safety Engineering Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+      "company": "Zoox",
+      "title": "Supply Chain AI Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+      "categories": [
+        "AI / ML",
+        "Operations and supply chain"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:8b32157b-ab44-4078-85ea-1d8d7b747a20",
+      "company": "Zoox",
+      "title": "Software Engineer Intern, Software Systems [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:88f6cb68-1534-44af-80db-10e43c203520",
+      "company": "Zoox",
+      "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:9fdd6600-099c-45e3-beab-f0ec7dbc296a",
+      "company": "Zoox",
+      "title": "Service Designer Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:614f35d6-a415-4f44-be38-cb38877df1db",
+      "company": "Zoox",
+      "title": "Safety Reporting Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+      "company": "Zoox",
+      "title": "Process Improvement Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:7b20b929-d9a4-4995-a472-16cd4925a877",
+      "company": "Zoox",
+      "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+      "company": "Zoox",
+      "title": "PhD Data Scientist Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:f35b2447-360f-4945-8ae8-16870e8d7558",
+      "company": "Zoox",
+      "title": "Information Technology & Applications Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:23867c45-d2df-4f87-86ff-244c864614cd",
+      "company": "Zoox",
+      "title": "Industrial Design Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+      "company": "Zoox",
+      "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:0accbf9e-9b09-4733-b495-fb6dce13ba62",
+      "company": "Zoox",
+      "title": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+      "company": "Zoox",
+      "title": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+      "categories": [
+        "Operations and supply chain"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db",
+      "company": "Zoox",
+      "title": "Data Scientist Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:85c6aec7-8da2-445d-9c4d-812365dbce97",
+      "company": "Zoox",
+      "title": "Data Science Intern [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "lever:zoox:0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+      "company": "Zoox",
+      "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
+      "location": "Foster City, CA",
+      "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8197899",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899",
+      "categories": [
+        "Data analytics"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8265173",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, World Modeling Evaluation",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8265173",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8243732",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, World Action Model",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8243732",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8301854",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, VLM Harnesses for AV Planning",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8301854",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8306779",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, RSI for Autonomous Driving",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8306779",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8418200",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8306867",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, Multimodal Foundation Models",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8306867",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8289816",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research, Behavior Post-training",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8289816",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8292367",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research Scientist, Visual Reasoning",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8292367",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8227640",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research Scientist, Foundation Models",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8227640",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8337719",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Research Scientist",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8262154",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8237997",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8283558",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
+      "location": "Mountain View, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8351210",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+      "location": "Mountain View, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8414710",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+      "location": "Mountain View, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8415223",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Driver Understanding and Evaluation, Large Model Evaluation",
+      "location": "Mountain View, California, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8415223",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8221956",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, Data Science",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8306841",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8471060",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+      "location": "Mountain View, CA, USA ",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8221851",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
+      "location": "Mountain View, California, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8234161",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8233746",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8287385",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8193731",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+      "location": "San Francisco, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8319171",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer",
+      "location": "Mountain View, CA, USA ",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8244128",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Semantics",
+      "location": "Mountain View, California, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8244128",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8358262",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
+      "location": "Mountain View, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8279620",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8304574",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "location": "San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8243556",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8464008",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8210138",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Conflict Behavior",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8257801",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8197014",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MBA, Strategic Finance",
+      "location": "San Francisco, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8197014",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8198582",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MBA, Salesforce Product Owner",
+      "location": "Los Angeles, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8198582",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8165014",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MBA, Operations Planning",
+      "location": "San Francisco, California, United States",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8165014",
+      "categories": [
+        "Operations and supply chain"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8257205",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
+      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8350832",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+      "location": "San Francisco, California, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:waymo:8508232",
+      "company": "Waymo",
+      "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:twitch:8886605002",
+      "company": "Twitch",
+      "title": "Undergrad Software Engineering Intern (Grad Year: Winter 2027)",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:twitch:8886748002",
+      "company": "Twitch",
+      "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
     {
       "id": "greenhouse:stripe:8128745",
       "company": "Stripe",
@@ -81,7 +816,9 @@
       "title": "Product Design Intern",
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -90,7 +827,9 @@
       "title": "Product Design Intern",
       "location": "San Francisco, Seattle, New York City",
       "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -155,7 +894,9 @@
       "location": "Singapore",
       "url": "https://stripe.com/jobs/search?gh_jid=8186442",
       "categories": [
-        "Data analytics"
+        "Data analytics",
+        "Finance and accounting",
+        "Operations and supply chain"
       ],
       "firstSeen": null
     },
@@ -165,7 +906,87 @@
       "title": "Finance & Strategy Intern",
       "location": "San Francisco, New York",
       "url": "https://stripe.com/jobs/search?gh_jid=8496305",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:scopely:5256167008",
+      "company": "Scopely",
+      "title": "Intern - Game Design (Slot) - Royal Lounge Casino",
+      "location": "IN - Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/scopely/jobs/5256167008?gh_jid=5256167008",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:scopely:5495176008",
+      "company": "Scopely",
+      "title": "Intern  Art - Royal Lounge Casino",
+      "location": "IN - Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/scopely/jobs/5495176008?gh_jid=5495176008",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:samsara:8082093",
+      "company": "Samsara",
+      "title": "Software Engineering Internship - London",
+      "location": "London - UK2",
+      "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:roblox:8386080",
+      "company": "Roblox",
+      "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:roblox:8242619",
+      "company": "Roblox",
+      "title": "[2027] Data Scientist - PhD Intern",
+      "location": "San Mateo, CA, United States",
+      "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:roblox:8242621",
+      "company": "Roblox",
+      "title": "[2027] Applied Scientist - PhD Intern",
+      "location": "San Mateo, CA, United States",
+      "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:roblox:8347779",
+      "company": "Roblox",
+      "title": "[2027] Analytics Data Product Intern",
+      "location": "San Mateo, CA, United States",
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+      "categories": [
+        "Data analytics",
+        "Product management"
+      ],
       "firstSeen": null
     },
     {
@@ -185,7 +1006,9 @@
       "title": "Security Risk Management Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -194,7 +1017,9 @@
       "title": "Product Regulatory and Privacy Intern (Summer 2027)",
       "location": "New York, NY; Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
-      "categories": [],
+      "categories": [
+        "Legal and policy"
+      ],
       "firstSeen": null
     },
     {
@@ -203,7 +1028,9 @@
       "title": "Product Design Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -212,7 +1039,9 @@
       "title": "People Partner Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614",
-      "categories": [],
+      "categories": [
+        "People and recruiting"
+      ],
       "firstSeen": null
     },
     {
@@ -221,7 +1050,9 @@
       "title": "Investor Relations Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -230,7 +1061,9 @@
       "title": "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)",
       "location": "Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -239,7 +1072,9 @@
       "title": "Internal Communications Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
-      "categories": [],
+      "categories": [
+        "Communications"
+      ],
       "firstSeen": null
     },
     {
@@ -248,7 +1083,9 @@
       "title": "Internal Audit Intern (Summer 2027)",
       "location": "Chicago, IL; Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -257,7 +1094,9 @@
       "title": "Government Affairs Intern (Summer 2027)",
       "location": "Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -266,7 +1105,9 @@
       "title": "Financial Reporting Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -275,7 +1116,9 @@
       "title": "Financial Analyst Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -284,7 +1127,9 @@
       "title": "Finance and Strategy Intern (Summer 2027)",
       "location": "Menlo Park, CA; New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -293,7 +1138,9 @@
       "title": "External Affairs Intern (Summer 2027)",
       "location": "New York, NY; Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -302,7 +1149,9 @@
       "title": "Enterprise Security Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -311,7 +1160,9 @@
       "title": "Enterprise Risk Management Intern (Summer 2027)",
       "location": "Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -320,7 +1171,9 @@
       "title": "Crypto Partnership Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -329,7 +1182,9 @@
       "title": "Crypto Legal Intern (Summer 2027)",
       "location": "Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
-      "categories": [],
+      "categories": [
+        "Legal and policy"
+      ],
       "firstSeen": null
     },
     {
@@ -338,7 +1193,9 @@
       "title": "Crypto Compliance Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
-      "categories": [],
+      "categories": [
+        "Legal and policy"
+      ],
       "firstSeen": null
     },
     {
@@ -347,7 +1204,9 @@
       "title": "Corporate and Commercial Legal Intern (Summer 2027)",
       "location": "Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
-      "categories": [],
+      "categories": [
+        "Legal and policy"
+      ],
       "firstSeen": null
     },
     {
@@ -356,7 +1215,10 @@
       "title": "Corporate Treasury Operations Intern (Summer 2027)",
       "location": "New York, NY; Washington, DC",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-      "categories": [],
+      "categories": [
+        "Finance and accounting",
+        "Operations and supply chain"
+      ],
       "firstSeen": null
     },
     {
@@ -365,7 +1227,9 @@
       "title": "Corporate Systems Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -374,7 +1238,9 @@
       "title": "Corporate Finance Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -383,7 +1249,409 @@
       "title": "Capital Markets Intern (Summer 2027)",
       "location": "New York, NY",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:7297642002",
+      "company": "Point72",
+      "title": "Summer 2027 Quantitative Research Internship",
+      "location": "New York",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:7297666002",
+      "company": "Point72",
+      "title": "Quantitative Software Developer Intern",
+      "location": "New York",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002",
+      "categories": [
+        "Software engineering",
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8999284002",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "London, Paris, Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8999287002",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8486835002",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:7586061002",
+      "company": "Point72",
+      "title": "Quantitative Researcher Intern",
+      "location": "New York",
+      "url": "https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:7297657002",
+      "company": "Point72",
+      "title": "Quantitative Researcher - Intern",
+      "location": "London, Paris, Hong Kong, Tokyo",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8018862002",
+      "company": "Point72",
+      "title": "Quantitative Research Intern (NLP)",
+      "location": "New York",
+      "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:7297667002",
+      "company": "Point72",
+      "title": "Quantitative Research Intern",
+      "location": "New York, Seattle",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8985097002",
+      "company": "Point72",
+      "title": "Macro Data Analyst Internship",
+      "location": "London, UK",
+      "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002",
+      "categories": [
+        "Data analytics"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:7302611002",
+      "company": "Point72",
+      "title": "Machine Learning Researcher - Intern",
+      "location": "New York",
+      "url": "https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8899750002",
+      "company": "Point72",
+      "title": "Long/Short Equity Support Research Intern, Hong Kong  ",
+      "location": "Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8899750002?gh_jid=8899750002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8878966002",
+      "company": "Point72",
+      "title": "Corporate Access Intern",
+      "location": "Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8878966002?gh_jid=8878966002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8876354002",
+      "company": "Point72",
+      "title": "2028 Point72 Academy Investment Analyst Summer Internship Program - US",
+      "location": "United States",
+      "url": "https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8932943002",
+      "company": "Point72",
+      "title": "2027 Trader Intern (12-week program)",
+      "location": "Hong Kong Japan",
+      "url": "https://boards.greenhouse.io/point72/jobs/8932943002?gh_jid=8932943002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8885733002",
+      "company": "Point72",
+      "title": "2027 Summer Internship \u2013 Software Engineer ",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8885715002",
+      "company": "Point72",
+      "title": "2027 Summer Internship - Sector Analyst, Proprietary Research",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885715002?gh_jid=8885715002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8885299002",
+      "company": "Point72",
+      "title": "2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885299002?gh_jid=8885299002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8811167002",
+      "company": "Point72",
+      "title": "2027 Summer Internship - Investment Services",
+      "location": "New York, New York, United States, Stamford, Connecticut, United States",
+      "url": "https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8885693002",
+      "company": "Point72",
+      "title": "2027 Summer Internship - Fundamental Researcher, Canvas",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8899753002",
+      "company": "Point72",
+      "title": "2027 MI Data Research & AI Intern - APAC",
+      "location": "Hong Kong, Singapore, Japan",
+      "url": "https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8932491002",
+      "company": "Point72",
+      "title": "2027 Economist Intern",
+      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/8932491002?gh_jid=8932491002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:point72:8931689002",
+      "company": "Point72",
+      "title": "2027 Asia Summer Internship - Investment Services",
+      "location": "Singapore, Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/8931689002?gh_jid=8931689002",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8140217",
+      "company": "Pinterest",
+      "title": "UX Quantitative Research Intern (USA)",
+      "location": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
+      "categories": [
+        "Data science",
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8214745",
+      "company": "Pinterest",
+      "title": "Software Engineering Intern 2027 (Zurich)",
+      "location": "Zurich, CH",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8138039",
+      "company": "Pinterest",
+      "title": "Software Engineering Intern 2027 (Toronto)",
+      "location": "Toronto, ON, CA",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8138034",
+      "company": "Pinterest",
+      "title": "Software Engineering Intern 2027 (Dublin)",
+      "location": "Dublin, IE",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8443043",
+      "company": "Pinterest",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "location": "San Francisco, CA, US; Seattle, WA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8214783",
+      "company": "Pinterest",
+      "title": "Sales Analytics Intern 2027 (USA)",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
+      "categories": [
+        "Data analytics",
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8443069",
+      "company": "Pinterest",
+      "title": "Product Manager Intern 2027 (USA)",
+      "location": "San Francisco, CA, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8140140",
+      "company": "Pinterest",
+      "title": "PhD Machine Learning Internship 2027 (USA)",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8140169",
+      "company": "Pinterest",
+      "title": "PhD Data Science Internship 2027 (USA)",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8138090",
+      "company": "Pinterest",
+      "title": "Master's Machine Learning Internship 2027 (USA)",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8138097",
+      "company": "Pinterest",
+      "title": "Master's Data Science Internship 2027 (USA)",
+      "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8214757",
+      "company": "Pinterest",
+      "title": "Machine Learning Intern 2027 (Zurich)",
+      "location": "Zurich, CH",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:pinterest:8244922",
+      "company": "Pinterest",
+      "title": "Machine Learning Intern 2027 (Dublin)",
+      "location": "Dublin, IE",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
+      "categories": [
+        "AI / ML"
+      ],
       "firstSeen": null
     },
     {
@@ -702,7 +1970,9 @@
       "title": "Product Designer, Internship - US Government",
       "location": "New York, NY",
       "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -711,7 +1981,9 @@
       "title": "Product Designer, Internship - US Government",
       "location": "Palo Alto, CA",
       "url": "https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -720,7 +1992,9 @@
       "title": "Product Designer, Internship - US Government",
       "location": "Washington, D.C.",
       "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -729,7 +2003,9 @@
       "title": "Product Designer, Internship",
       "location": "New York, NY",
       "url": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -738,7 +2014,9 @@
       "title": "Product Designer, Internship",
       "location": "London, United Kingdom",
       "url": "https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63",
-      "categories": [],
+      "categories": [
+        "Design"
+      ],
       "firstSeen": null
     },
     {
@@ -747,7 +2025,9 @@
       "title": "Information Security Engineer, Internship",
       "location": "New York, NY",
       "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -844,7 +2124,9 @@
       "title": "Finance Operator Intern",
       "location": "New York, NY",
       "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
-      "categories": [],
+      "categories": [
+        "Finance and accounting"
+      ],
       "firstSeen": null
     },
     {
@@ -853,7 +2135,9 @@
       "title": "Deployment Strategist, Internship - US Government",
       "location": "Honolulu, HI",
       "url": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     },
     {
@@ -862,7 +2146,1027 @@
       "title": "Deployment Strategist, Internship",
       "location": "Paris, France",
       "url": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
-      "categories": [],
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:nuro:8470431",
+      "company": "Nuro",
+      "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8470431",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "ashby:notion:27090d0f-07d3-419b-adaa-837b5e22f947",
+      "company": "Notion",
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "location": "New York, New York",
+      "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "ashby:notion:43ffba97-b64a-4c6a-ac13-c803253c9413",
+      "company": "Notion",
+      "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+      "location": "San Francisco, California",
+      "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+      "categories": [
+        "Software engineering",
+        "Full stack"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "ashby:notion:3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+      "company": "Notion",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "location": "San Francisco, California",
+      "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "ashby:notion:ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
+      "company": "Notion",
+      "title": "Product Design Intern (Summer 2027)",
+      "location": "New York, New York",
+      "url": "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8462947",
+      "company": "MongoDB",
+      "title": "2027 - Tax Intern, New York City",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8267099",
+      "company": "MongoDB",
+      "title": "2027 - Summer Software Engineer Intern, Dublin",
+      "location": "Dublin",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8446166",
+      "company": "MongoDB",
+      "title": "2027 - Sales Intern, US",
+      "location": "Austin; New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+      "categories": [
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8446170",
+      "company": "MongoDB",
+      "title": "2027 - Sales Intern, Toronto",
+      "location": "Toronto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+      "categories": [
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8313416",
+      "company": "MongoDB",
+      "title": "2027 - Legal Intern, Dublin",
+      "location": "Dublin",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+      "categories": [
+        "Legal and policy"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8462946",
+      "company": "MongoDB",
+      "title": "2027 - Finance Intern, San Francisco",
+      "location": "San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:mongodb:8462940",
+      "company": "MongoDB",
+      "title": "2027 - AI and People Transformation Intern, NYC",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+      "categories": [
+        "AI / ML",
+        "People and recruiting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8797069002",
+      "company": "Lyft",
+      "title": "UX Research Intern (Summer 2027)",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8802332002",
+      "company": "Lyft",
+      "title": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8797859002",
+      "company": "Lyft",
+      "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+      "categories": [
+        "Software engineering",
+        "Full stack"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8797819002",
+      "company": "Lyft",
+      "title": "Software Engineer Intern, Frontend (Summer 2027)",
+      "location": "Mexico City, Mexico",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8817974002",
+      "company": "Lyft",
+      "title": "PhD Machine Learning Software Engineer Intern (Summer 2027)",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8817930002",
+      "company": "Lyft",
+      "title": "Industrialization Engineer Intern (Summer 2027)",
+      "location": "Longueuil, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8862215002",
+      "company": "Lyft",
+      "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
+      "location": "Longueuil, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8767697002",
+      "company": "Lyft",
+      "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8796124002",
+      "company": "Lyft",
+      "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+      "location": "New York, NY",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8767723002",
+      "company": "Lyft",
+      "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8817900002",
+      "company": "Lyft",
+      "title": "Content Design Intern (Summer 2027)",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002",
+      "categories": [
+        "Marketing"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8802222002",
+      "company": "Lyft",
+      "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:lyft:8843341002",
+      "company": "Lyft",
+      "title": "Applied Scientist Intern, PhD (Summer 2027)",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:instacart:8487972",
+      "company": "Instacart",
+      "title": "Machine Learning PhD Intern, Economics",
+      "location": "United States - Remote",
+      "url": "https://instacart.careers/job/?gh_jid=8487972",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:instacart:8487902",
+      "company": "Instacart",
+      "title": "Machine Learning Engineer, PhD Intern",
+      "location": "United States - Remote",
+      "url": "https://instacart.careers/job/?gh_jid=8487902",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:instacart:8488275",
+      "company": "Instacart",
+      "title": "Data Science PhD Intern",
+      "location": "United States - Remote",
+      "url": "https://instacart.careers/job/?gh_jid=8488275",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:figma:6143238004",
+      "company": "Figma",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "location": "San Francisco, CA \u2022 New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:figma:6152695004",
+      "company": "Figma",
+      "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027) ",
+      "location": "London, England",
+      "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:figma:6180005004",
+      "company": "Figma",
+      "title": "Product Design Intern (2027)",
+      "location": "San Francisco, CA \u2022 New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:figma:6238015004",
+      "company": "Figma",
+      "title": "PhD Intern, Security Engineer (2027)",
+      "location": "San Francisco, CA \u2022 New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:figma:6200626004",
+      "company": "Figma",
+      "title": "PhD Intern, Data Science (2027)",
+      "location": "San Francisco, CA \u2022 New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:figma:6207801004",
+      "company": "Figma",
+      "title": "PhD Intern, AI Applied Scientist (2027)",
+      "location": "San Francisco, CA \u2022 New York, NY",
+      "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:duolingo:8974266002",
+      "company": "Duolingo",
+      "title": "Technical Animator, Thrive Intern",
+      "location": "Pittsburgh, PA",
+      "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:duolingo:8974212002",
+      "company": "Duolingo",
+      "title": "Motion Designer Thrive Intern",
+      "location": "Detroit, MI",
+      "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:duolingo:8888848002",
+      "company": "Duolingo",
+      "title": "Data Scientist, Intern (PhD)",
+      "location": "New York, NY; Pittsburgh, PA",
+      "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:duolingo:8974248002",
+      "company": "Duolingo",
+      "title": "Creative Technology, Thrive Intern",
+      "location": "Pittsburgh, PA",
+      "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:duolingo:8928712002",
+      "company": "Duolingo",
+      "title": "AI Research Intern (PhD)",
+      "location": "New York, NY; Pittsburgh, PA",
+      "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:dropbox:8471857",
+      "company": "Dropbox",
+      "title": "Global Collections Analyst Intern (Summer 2027)",
+      "location": "Remote - Ireland",
+      "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:datadog:8114186",
+      "company": "Datadog",
+      "title": "Software Engineering Intern",
+      "location": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:datadog:8114161",
+      "company": "Datadog",
+      "title": "Software Engineering Intern",
+      "location": "Madrid, Spain",
+      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:datadog:8288916",
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:datadog:8203657",
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
+      "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:6865687002",
+      "company": "Databricks",
+      "title": "Software Engineering Intern (2027)",
+      "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:8847738002",
+      "company": "Databricks",
+      "title": "Software Engineering Intern (2027 Start) - London",
+      "location": "London, United Kingdom",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:6866531002",
+      "company": "Databricks",
+      "title": "Software Engineering Intern (2027 Start) - Berlin",
+      "location": "Berlin, Germany",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:7640764002",
+      "company": "Databricks",
+      "title": "Software Engineering Intern (2027 Start) - Belgrade",
+      "location": "Belgrade, Serbia",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:8133710002",
+      "company": "Databricks",
+      "title": "Software Engineering Intern (2027 Start) - Aarhus",
+      "location": "Aarhus, Denmark",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:8145776002",
+      "company": "Databricks",
+      "title": "Product Management Intern (2027) - Berlin",
+      "location": "Berlin, Germany",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:8863328002",
+      "company": "Databricks",
+      "title": "Product Management Intern (2027) - Belgrade",
+      "location": "Belgrade, Serbia",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:8133715002",
+      "company": "Databricks",
+      "title": "Product Management Intern (2027) - Amsterdam",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:8787352002",
+      "company": "Databricks",
+      "title": "Product Design Intern (2027 Start)",
+      "location": "San Francisco, California; Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002",
+      "categories": [
+        "Design"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:7011263002",
+      "company": "Databricks",
+      "title": "PhD GenAI Research Scientist Intern",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:databricks:6866538002",
+      "company": "Databricks",
+      "title": "Data Science Intern (2027 Start)",
+      "location": "Mountain View, California; San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8221241",
+      "company": "Coinbase",
+      "title": "Tax Information Reporting Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8376084",
+      "company": "Coinbase",
+      "title": "Strategic Sourcing Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8415869",
+      "company": "Coinbase",
+      "title": "Security Engineer Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8187551",
+      "company": "Coinbase",
+      "title": "Sales Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551",
+      "categories": [
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8175556",
+      "company": "Coinbase",
+      "title": "Policy Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556",
+      "categories": [
+        "Legal and policy"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8175447",
+      "company": "Coinbase",
+      "title": "Payment Risk Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8175441",
+      "company": "Coinbase",
+      "title": "Machine Learning Engineer Intern",
+      "location": "Hybrid - San Francisco, CA",
+      "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
+      "categories": [
+        "AI / ML"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8175432",
+      "company": "Coinbase",
+      "title": "Internal Audit Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8175569",
+      "company": "Coinbase",
+      "title": "Institutional Operations Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
+      "categories": [
+        "Operations and supply chain"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8175510",
+      "company": "Coinbase",
+      "title": "Forward Deployed Engineer Intern (HR Technology)",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
+      "categories": [
+        "People and recruiting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:coinbase:8173991",
+      "company": "Coinbase",
+      "title": "Accounting Intern",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
+      "categories": [
+        "Finance and accounting"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8245211",
+      "company": "Cloudflare",
+      "title": "Software Engineer Intern (2027) - London, UK",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8199958",
+      "company": "Cloudflare",
+      "title": "Software Engineer Intern (2027) - Austin, TX",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8245197",
+      "company": "Cloudflare",
+      "title": "Software Engineer Intern (2027)",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8328914",
+      "company": "Cloudflare",
+      "title": "Product Manager Intern (2027) - London, UK",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8332008",
+      "company": "Cloudflare",
+      "title": "Product Manager Intern (2027) - Lisbon, PT",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8274790",
+      "company": "Cloudflare",
+      "title": "Product Manager Intern (2027) - Austin, TX",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8502417",
+      "company": "Cloudflare",
+      "title": "Intern Program Manager (12 month contract)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:cloudflare:8502397",
+      "company": "Cloudflare",
+      "title": "Intern Program Manager (12 month contract)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+      "categories": [
+        "Other"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:brex:8935242002",
+      "company": "Brex",
+      "title": "Software Engineer, Internship - 2027",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "url": "https://www.brex.com/careers/8935242002?gh_jid=8935242002",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:brex:8936631002",
+      "company": "Brex",
+      "title": "Operations Intern",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "url": "https://www.brex.com/careers/8936631002?gh_jid=8936631002",
+      "categories": [
+        "Operations and supply chain"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:asana:8443370",
+      "company": "Asana",
+      "title": "Software Engineer Intern",
+      "location": "Vancouver, BC",
+      "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:asana:8443434",
+      "company": "Asana",
+      "title": "Software Engineer Intern",
+      "location": "Reykjav\u00edk",
+      "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:asana:8443383",
+      "company": "Asana",
+      "title": "Software Engineer Intern",
+      "location": "Warsaw",
+      "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8372095",
+      "company": "Airbnb",
+      "title": "Sales Development Intern, Services, Italy",
+      "location": "Milan, Italy",
+      "url": "https://careers.airbnb.com/positions/8372095?gh_jid=8372095",
+      "categories": [
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8372325",
+      "company": "Airbnb",
+      "title": "Sales Development Intern, Services, France",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8372325?gh_jid=8372325",
+      "categories": [
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8406333",
+      "company": "Airbnb",
+      "title": "Partnerships Enablement Intern",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8406333?gh_jid=8406333",
+      "categories": [
+        "Sales and business development"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8376124",
+      "company": "Airbnb",
+      "title": "Marketing & CRM Intern, Experiences",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124",
+      "categories": [
+        "Marketing"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8360382",
+      "company": "Airbnb",
+      "title": "Legal Intern, Tax",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382",
+      "categories": [
+        "Finance and accounting",
+        "Legal and policy"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8431495",
+      "company": "Airbnb",
+      "title": "Legal Intern, Privacy",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+      "categories": [
+        "Legal and policy"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8501658",
+      "company": "Airbnb",
+      "title": "Legal Intern, Policy",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+      "categories": [
+        "Legal and policy"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8431597",
+      "company": "Airbnb",
+      "title": "Legal Intern, General Counsel",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
+      "categories": [
+        "Legal and policy"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8506861",
+      "company": "Airbnb",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+      "categories": [
+        "Data science"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8376005",
+      "company": "Airbnb",
+      "title": "Communications Intern, France",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8376005?gh_jid=8376005",
+      "categories": [
+        "Communications"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:airbnb:8376045",
+      "company": "Airbnb",
+      "title": "Brand Marketing Intern, France",
+      "location": "Paris, France",
+      "url": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045",
+      "categories": [
+        "Marketing"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:affirm:8011590003",
+      "company": "Affirm",
+      "title": "Software Engineer Intern (Summer 2027), Early Career",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": null
+    },
+    {
+      "id": "greenhouse:affirm:8011375003",
+      "company": "Affirm",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
+      "categories": [
+        "Other"
+      ],
       "firstSeen": null
     }
   ]

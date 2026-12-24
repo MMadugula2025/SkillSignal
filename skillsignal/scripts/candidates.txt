@@ -1,0 +1,46 @@
+Airbnb
+Affirm
+Brex
+Chime
+Cloudflare
+Coinbase
+Databricks
+Datadog
+Discord
+DoorDash
+Duolingo
+Figma
+Glossier
+Instacart
+Lyft
+MongoDB
+Notion
+Okta
+Peloton
+Pinterest
+Plaid
+Ramp
+Reddit
+Roblox
+SoFi
+Spotify
+Squarespace
+Sweetgreen
+Twitch
+Warby Parker
+Zoox
+Asana
+Dropbox
+Faire
+Gusto
+HubSpot
+Klaviyo
+Nuro
+Samsara
+Scopely
+Vox Media
+Axios
+Jane Street
+Point72
+Waymo
+Toast

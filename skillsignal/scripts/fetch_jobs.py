@@ -15,21 +15,32 @@ URLS = {
 }
 
 # \b keeps "Internal" and "International" from counting as internships.
-INTERN = re.compile(r"\b(intern|internship|co-?op)\b", re.I)
+INTERN = re.compile(r"\b(interns?|internships?|co-?op|summer analyst)\b", re.I)
 
 # Matched against the job title. Edit these as you find misses.
 CATEGORIES = {
-    "Software engineering": r"software|swe\b|developer|back.?end|front.?end|mobile|\bios\b|android",
+    "Software engineering": r"software|\bswe\b|developer|back.?end|front.?end|mobile|\bios\b|android",
     "Full stack": r"full.?stack|web developer",
     "Data analytics": r"data analy|analytics|business intelligence",
     "Data science": r"data scien|statistic|quantitative",
     "Data engineering": r"data engineer|data platform|data infrastructure",
     "AI / ML": r"machine learning|\bml\b|\bai\b|artificial intelligence|deep learning",
+    "Product management": r"product manag|\bapm\b|product intern|product operations",
+    "Marketing": r"marketing|\bbrand\b|social media|\bseo\b|\bgrowth\b|content",
+    "Sales and business development": r"\bsales\b|business development|account (executive|manag)|partnerships",
+    "Finance and accounting": r"financ|account(ing|ant)|investment|treasury|\btax\b|\baudit|summer analyst",
+    "Design": r"designer|(product|graphic|visual|ux|ui|interaction) design|\bux\b|user research",
+    "Operations and supply chain": r"operations|supply chain|logistics|procurement",
+    "People and recruiting": r"human resources|recruit|talent|\bpeople\b|\bhr\b",
+    "Legal and policy": r"legal|\blaw\b|compliance|policy|regulatory",
+    "Communications": r"communications|public relations|journalis|editorial|writer",
 }
+OTHER = "Other"
 
 
 def categorize(title):
-    return [name for name, pattern in CATEGORIES.items() if re.search(pattern, title, re.I)]
+    matches = [name for name, pattern in CATEGORIES.items() if re.search(pattern, title, re.I)]
+    return matches or [OTHER]
 
 
 def parse(source, payload):
@@ -84,7 +95,7 @@ def build(companies, previous, fetcher, now):
         seen_companies.add(name)
         print(f"OK     {name}: {len(postings)} postings, {interns} internships")
     jobs.sort(key=lambda j: (j["firstSeen"] or "", j["company"], j["title"]), reverse=True)
-    return {"checkedAt": now, "failed": failed,
+    return {"checkedAt": now, "failed": failed, "interests": [*CATEGORIES, OTHER],
             "companiesSeen": sorted(seen_companies), "jobs": jobs}
 
 

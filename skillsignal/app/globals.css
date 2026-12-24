@@ -16,3 +16,6 @@ h2 { font: 400 24px var(--serif), serif; margin: 0 0 4px; }
 .tag { margin-left: 10px; font: 12px var(--sans), sans-serif; color: var(--navy); border: 1px solid var(--navy); padding: 2px 6px; }
 a { color: var(--ink); text-underline-offset: 6px; align-self: center; }
 .pager { display: flex; align-items: center; gap: 16px; }
+.finder { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
+.finder label { flex: 1 1 260px; display: grid; gap: 6px; color: var(--muted); font-size: 14px; }
+select, input { width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 0; background: #fff; color: var(--ink); font: 16px var(--sans), sans-serif; }

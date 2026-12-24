@@ -12,7 +12,10 @@ class Tests(unittest.TestCase):
 
     def test_categories(self):
         self.assertIn("Data engineering", categorize("Data Engineer Intern"))
-        self.assertEqual(categorize("Marketing Intern"), [])
+        self.assertEqual(categorize("Marketing Intern"), ["Marketing"])
+        self.assertEqual(categorize("Product Manager Intern"), ["Product management"])
+        self.assertEqual(categorize("Culinary Intern"), ["Other"])
+        self.assertTrue(INTERN.search("2027 Summer Analyst"))
 
     def test_parsers(self):
         self.assertEqual(parse("lever", [{"id": "a", "text": "T", "hostedUrl": "u"}]),

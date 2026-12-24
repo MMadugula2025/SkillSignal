@@ -15,7 +15,13 @@ Run `npm run jobs` again to refresh the list, then reload the page.
     cd scripts && python3 -m unittest
 
 ## Add companies
-Edit `scripts/companies.json`. `source` is greenhouse, lever or ashby, and `board`
+Put company names in `scripts/candidates.txt`, then:
+
+    python3 scripts/find_boards.py          # preview
+    python3 scripts/find_boards.py --add    # save
+
+Check the sample titles: a board with the same name can belong to another company.
+You can also edit the list by hand. Edit `scripts/companies.json`. `source` is greenhouse, lever or ashby, and `board`
 is the company's name in its careers page address.
 
 ## If every request fails on a Mac with a certificate error

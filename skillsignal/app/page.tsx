@@ -6,20 +6,33 @@ type Job = {
   id: string; company: string; title: string; location: string;
   url: string; categories: string[]; firstSeen: string | null;
 };
-type Data = { checkedAt: string; failed: string[]; jobs: Job[] };
+type Data = { checkedAt: string; failed: string[]; interests: string[]; jobs: Job[] };
 
-const INTERESTS = [
-  "Software engineering", "Full stack", "Data analytics",
-  "Data science", "Data engineering", "AI / ML",
-];
 const PAGE_SIZE = 25;
 const DAY = 24 * 60 * 60 * 1000;
+// A saved pick is either a category name or "title:" plus typed words.
+const TITLE = "title:";
+
+// True if a word in text starts with the query, so "hr" does not match "through".
+function startsWord(text: string, query: string) {
+  const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(^|[^a-z0-9])${escaped}`, "i").test(text);
+}
+
+function matches(job: Job, pick: string) {
+  return pick.startsWith(TITLE)
+    ? startsWord(job.title, pick.slice(TITLE.length))
+    : job.categories.includes(pick);
+}
+
+const label = (pick: string) => (pick.startsWith(TITLE) ? `“${pick.slice(TITLE.length)}” in title` : pick);
 
 export default function Home() {
   const [data, setData] = useState<Data | null>(null);
   const [error, setError] = useState(false);
   const [picked, setPicked] = useState<string[]>([]);
   const [page, setPage] = useState(0);
+  const [query, setQuery] = useState("");
 
   useEffect(() => {
     // Remembered in this browser until accounts are added.
@@ -41,7 +54,17 @@ export default function Home() {
     } catch {}
   }
 
-  const jobs = data?.jobs.filter((j) => j.categories.some((c) => picked.includes(c))) ?? [];
+  function add(pick: string) {
+    if (pick && !picked.includes(pick)) toggle(pick);
+    setQuery("");
+  }
+
+  const interests = data?.interests ?? [...new Set(data?.jobs.flatMap((j) => j.categories))].sort();
+  const typed = query.trim().toLowerCase();
+  const categoryHits = typed.length < 2 ? [] : interests.filter((name) => startsWord(name, typed));
+  const titleHits = typed.length < 2 ? 0 : (data?.jobs.filter((j) => startsWord(j.title, typed)).length ?? 0);
+
+  const jobs = data?.jobs.filter((j) => picked.some((p) => matches(j, p))) ?? [];
   const pages = Math.max(1, Math.ceil(jobs.length / PAGE_SIZE));
   const current = Math.min(page, pages - 1);
 
@@ -49,13 +72,52 @@ export default function Home() {
     <main>
       <div className="logo">skillsignal</div>
       <h1>What kind of internship are you <em>looking</em> for?</h1>
-      <div className="chips">
-        {INTERESTS.map((name) => (
-          <button key={name} type="button" aria-pressed={picked.includes(name)} onClick={() => toggle(name)}>
-            {name}
-          </button>
-        ))}
+      {data && (
+        <div className="finder">
+          <label>
+            Choose from the list
+            <select value="" onChange={(e) => add(e.target.value)}>
+              <option value="">Select a field…</option>
+              {interests.filter((name) => !picked.includes(name)).map((name) => (
+                <option key={name} value={name}>{name}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Or type a job
+            <input type="search" value={query} placeholder="e.g. marketing, research, design"
+              onChange={(e) => setQuery(e.target.value)} />
+          </label>
+        </div>
+      )}
+
+      <div aria-live="polite">
+        {typed.length >= 2 && (categoryHits.length > 0 || titleHits > 0) && (
+          <div className="chips">
+            {categoryHits.map((name) => (
+              <button key={name} type="button" onClick={() => add(name)}>+ {name}</button>
+            ))}
+            {titleHits > 0 && (
+              <button type="button" onClick={() => add(TITLE + typed)}>
+                + “{typed}” in job titles ({titleHits})
+              </button>
+            )}
+          </div>
+        )}
+        {typed.length >= 2 && categoryHits.length === 0 && titleHits === 0 && (
+          <p>No match for “{query.trim()}”. Please try again.</p>
+        )}
       </div>
+
+      {picked.length > 0 && (
+        <div className="chips">
+          {picked.map((pick) => (
+            <button key={pick} type="button" aria-pressed="true" aria-label={`Remove ${label(pick)}`} onClick={() => toggle(pick)}>
+              {label(pick)} ×
+            </button>
+          ))}
+        </div>
+      )}
 
       {error && <p>No job data yet. Run <code>npm run jobs</code>, then refresh.</p>}
       {!data && !error && <p>Loading jobs…</p>}
