@@ -19,3 +19,14 @@ a { color: var(--ink); text-underline-offset: 6px; align-self: center; }
 .finder { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
 .finder label { flex: 1 1 260px; display: grid; gap: 6px; color: var(--muted); font-size: 14px; }
 select, input { width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 0; background: #fff; color: var(--ink); font: 16px var(--sans), sans-serif; }
+.date { width: 100px; align-self: center; }
+.info { flex: 1 1 240px; }
+.auth { max-width: 460px; }
+.auth h1 { margin: 48px 0 24px; }
+form { display: grid; gap: 16px; }
+.auth label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+.field { display: flex; align-items: end; gap: 8px; }
+.field label { flex: 1; }
+button.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+.error { color: #9b1c1c; margin: 0; }
+.account { display: flex; justify-content: space-between; align-items: center; gap: 16px; }

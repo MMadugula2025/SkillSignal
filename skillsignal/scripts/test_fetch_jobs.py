@@ -19,7 +19,7 @@ class Tests(unittest.TestCase):
 
     def test_parsers(self):
         self.assertEqual(parse("lever", [{"id": "a", "text": "T", "hostedUrl": "u"}]),
-                         [("a", "T", None, "u")])
+                         [("a", "T", None, "u", None)])
         self.assertEqual(parse("ashby", {"jobs": [{"title": "T", "jobUrl": "u", "isListed": False}]}), [])
 
     def test_new_tag_and_failed_request(self):

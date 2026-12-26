@@ -1,6 +1,8 @@
 """Fetch internship postings from public job boards into public/jobs.json."""
 import json
 import re
+import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -43,16 +45,20 @@ def categorize(title):
     return matches or [OTHER]
 
 
+def from_millis(value):
+    return datetime.fromtimestamp(value / 1000, timezone.utc).isoformat() if value else None
+
+
 def parse(source, payload):
-    """Turn one board's response into (id, title, location, url) tuples."""
+    """Turn one board's response into (id, title, location, url, posted) tuples."""
     if source == "greenhouse":
-        return [(j["id"], j["title"], (j.get("location") or {}).get("name"), j["absolute_url"])
+        return [(j["id"], j["title"], (j.get("location") or {}).get("name"), j["absolute_url"], j.get("first_published"))
                 for j in payload["jobs"]]
     if source == "lever":
-        return [(j["id"], j["text"], (j.get("categories") or {}).get("location"), j["hostedUrl"])
+        return [(j["id"], j["text"], (j.get("categories") or {}).get("location"), j["hostedUrl"], from_millis(j.get("createdAt")))
                 for j in payload]
     if source == "ashby":
-        return [(j.get("id") or j["jobUrl"], j["title"], j.get("location"), j["jobUrl"])
+        return [(j.get("id") or j["jobUrl"], j["title"], j.get("location"), j["jobUrl"], j.get("publishedAt"))
                 for j in payload["jobs"] if j.get("isListed", True)]
     raise ValueError(f"Unknown source: {source}")
 
@@ -64,7 +70,19 @@ def fetch(company):
         return parse(company["source"], json.load(response))
 
 
-def build(companies, previous, fetcher, now):
+def greenhouse_date(company, job_id):
+    """Greenhouse documents the first posting date on the single-job address only."""
+    if company["source"] != "greenhouse":
+        return None
+    url = URLS["greenhouse"].format(company["board"]) + f"/{job_id}"
+    try:
+        with urllib.request.urlopen(url, timeout=30) as response:
+            return json.load(response).get("first_published")
+    except Exception:
+        return None
+
+
+def build(companies, previous, fetcher, now, lookup=None):
     old_jobs = {j["id"]: j for j in previous.get("jobs", [])}
     seen_companies = set(previous.get("companiesSeen", []))
     jobs, failed = [], []
@@ -79,7 +97,7 @@ def build(companies, previous, fetcher, now):
             jobs += [j for j in old_jobs.values() if j["company"] == name]
             continue
         interns = 0
-        for job_id, title, location, url in postings:
+        for job_id, title, location, url, *extra in postings:
             if not INTERN.search(title):
                 continue
             key = f'{company["source"]}:{company["board"]}:{job_id}'
@@ -88,9 +106,12 @@ def build(companies, previous, fetcher, now):
             else:
                 # On a company's first check we can't know what is new.
                 first_seen = now if name in seen_companies else None
+            posted = (extra[0] if extra else None) or old_jobs.get(key, {}).get("posted")
+            if not posted and lookup:
+                posted = lookup(company, job_id)
             jobs.append({"id": key, "company": name, "title": title,
                          "location": location or "Not listed", "url": url,
-                         "categories": categorize(title), "firstSeen": first_seen})
+                         "categories": categorize(title), "firstSeen": first_seen, "posted": posted})
             interns += 1
         seen_companies.add(name)
         print(f"OK     {name}: {len(postings)} postings, {interns} internships")
@@ -99,15 +120,32 @@ def build(companies, previous, fetcher, now):
             "companiesSeen": sorted(seen_companies), "jobs": jobs}
 
 
-def main():
+def run_once():
     companies = json.loads((ROOT / "scripts" / "companies.json").read_text())
     previous = json.loads(OUTPUT.read_text()) if OUTPUT.exists() else {}
     now = datetime.now(timezone.utc).isoformat()
-    result = build(companies, previous, fetch, now)
+    result = build(companies, previous, fetch, now, greenhouse_date)
     if len(result["failed"]) == len(companies):
         raise SystemExit("Every request failed. jobs.json was not changed.")
-    OUTPUT.write_text(json.dumps(result, indent=2))
+    # Write a temporary file first so the page never reads a half-written one.
+    temporary = OUTPUT.with_suffix(".tmp")
+    temporary.write_text(json.dumps(result, indent=2))
+    temporary.replace(OUTPUT)
     print(f'Saved {len(result["jobs"])} internships to {OUTPUT}')
+
+
+def main():
+    if "--every" not in sys.argv:
+        run_once()
+        return
+    minutes = int(sys.argv[sys.argv.index("--every") + 1])
+    while True:
+        try:
+            run_once()
+        except (Exception, SystemExit) as error:
+            print(error)
+        print(f"Next check in {minutes} minutes. Press Ctrl+C to stop.")
+        time.sleep(minutes * 60)
 
 
 if __name__ == "__main__":
