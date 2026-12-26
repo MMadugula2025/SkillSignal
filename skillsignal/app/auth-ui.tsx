@@ -1,14 +1,22 @@
 "use client";
 
 import { useState } from "react";
+import { Logo } from "./components/Brand";
+import SignalNetwork from "./components/SignalNetwork";
 
 export function AuthShell({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <main className="auth">
-      <div className="logo">skillsignal</div>
-      <h1>{title}</h1>
-      {children}
-    </main>
+    <div className="auth-layout">
+      <div className="auth-art">
+        <SignalNetwork />
+        <p>Every skill connects <em>somewhere</em>.</p>
+      </div>
+      <main className="auth">
+        <Logo />
+        <h1>{title}</h1>
+        {children}
+      </main>
+    </div>
   );
 }
 

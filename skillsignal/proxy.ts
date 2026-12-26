@@ -1,6 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
+const PUBLIC = ["/", "/how-it-works"];
 const SIGNED_OUT_ONLY = ["/login", "/signup", "/forgot-password"];
 
 // Runs before every page: refreshes the login and decides who may pass.
@@ -29,8 +30,8 @@ export async function proxy(request: NextRequest) {
   const signedOutOnly = SIGNED_OUT_ONLY.includes(path);
 
   let target: string | null = null;
-  if (signedIn && signedOutOnly) target = "/";
-  if (!signedIn && !signedOutOnly && !path.startsWith("/auth/")) target = "/login";
+  if (signedIn && signedOutOnly) target = "/dashboard";
+  if (!signedIn && !signedOutOnly && !PUBLIC.includes(path) && !path.startsWith("/auth/")) target = "/login";
   if (!target) return response;
 
   const redirect = NextResponse.redirect(new URL(target, request.url));

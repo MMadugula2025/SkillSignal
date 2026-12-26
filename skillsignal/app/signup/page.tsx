@@ -31,7 +31,7 @@ export default function Signup() {
       else if (error.code === "weak_password") setError(RULES);
       else setError(error.message);
     } else if (data.session) {
-      window.location.assign("/"); // only happens if email confirmation is turned off
+      window.location.assign("/dashboard"); // only happens if email confirmation is turned off
     } else {
       setSent(true);
     }

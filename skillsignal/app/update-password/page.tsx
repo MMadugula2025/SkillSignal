@@ -38,7 +38,7 @@ export default function UpdatePassword() {
           <button className="primary" disabled={busy}>{busy ? "Saving…" : "Save password"}</button>
         </form>
       )}
-      <p><Link href="/">Go to your jobs</Link></p>
+      <p><Link href="/dashboard">Go to your jobs</Link></p>
     </AuthShell>
   );
 }

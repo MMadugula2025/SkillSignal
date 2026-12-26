@@ -23,7 +23,7 @@ export default function Login() {
     setError("");
     const { error } = await createClient().auth.signInWithPassword({ email, password });
     if (!error) {
-      window.location.assign("/");
+      window.location.assign("/dashboard");
       return;
     }
     setBusy(false);
