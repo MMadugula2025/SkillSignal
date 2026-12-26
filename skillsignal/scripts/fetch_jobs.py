@@ -39,6 +39,19 @@ CATEGORIES = {
 }
 OTHER = "Other"
 
+# A community list on GitHub (SimplifyJobs, with Pitt CSC). Mostly tech internships.
+LIST_URL = ("https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/"
+            "dev/.github/scripts/listings.json")
+LIST_NAME = "SimplifyJobs list"
+# A word in the list's category, and the field it becomes here.
+LIST_CATEGORIES = {
+    "software": "Software engineering",
+    "product": "Product management",
+    "data": "AI, ML and data",
+    "quant": "Quantitative finance",
+    "hardware": "Hardware engineering",
+}
+
 
 def categorize(title):
     matches = [name for name, pattern in CATEGORIES.items() if re.search(pattern, title, re.I)]
@@ -120,13 +133,75 @@ def build(companies, previous, fetcher, now, lookup=None):
             "companiesSeen": sorted(seen_companies), "jobs": jobs}
 
 
+def fetch_list():
+    request = urllib.request.Request(LIST_URL, headers={"User-Agent": "SkillSignal student project"})
+    with urllib.request.urlopen(request, timeout=120) as response:
+        return json.load(response)
+
+
+def same_link(url):
+    """The same posting can be linked in slightly different ways."""
+    url = url.split("?")[0].rstrip("/").removesuffix("/apply")
+    return url.replace("//boards.greenhouse.io", "//job-boards.greenhouse.io").lower()
+
+
+def list_categories(item, title):
+    theirs = (item.get("category") or "").lower()
+    found = [name for word, name in LIST_CATEGORIES.items() if word in theirs]
+    ours = [name for name in categorize(title) if name != OTHER]
+    return list(dict.fromkeys(found + ours)) or [OTHER]
+
+
+def add_list(result, previous, items, now):
+    """Add the open jobs from the list that the company boards did not already give us."""
+    old = {j["id"]: j for j in previous.get("jobs", []) if j["id"].startswith("simplify:")}
+    jobs = [j for j in result["jobs"] if not j["id"].startswith("simplify:")]
+    links = {same_link(j["url"]) for j in jobs}
+    titles = {(j["company"].lower(), j["title"].lower()) for j in jobs}
+    seen_before = LIST_NAME in result["companiesSeen"]
+    if items is None:  # the list could not be read, so keep what we had
+        jobs += old.values()
+        result["failed"].append(LIST_NAME)
+    else:
+        added = 0
+        for item in items:
+            if not (item.get("active") and item.get("is_visible")):
+                continue
+            title, url, company = item["title"], item["url"], item["company_name"]
+            if same_link(url) in links or (company.lower(), title.lower()) in titles:
+                continue
+            links.add(same_link(url))
+            key = f'simplify:{item["id"]}'
+            posted = item.get("date_posted")
+            jobs.append({
+                "id": key, "company": company, "title": title,
+                "location": "; ".join(item.get("locations") or []) or "Not listed",
+                "url": url, "categories": list_categories(item, title),
+                "firstSeen": old[key]["firstSeen"] if key in old else (now if seen_before else None),
+                "posted": datetime.fromtimestamp(posted, timezone.utc).isoformat() if posted else None,
+            })
+            added += 1
+        print(f"OK     {LIST_NAME}: {added} more internships")
+        result["companiesSeen"] = sorted({*result["companiesSeen"], LIST_NAME})
+    jobs.sort(key=lambda j: (j["posted"] or "", j["company"], j["title"]), reverse=True)
+    result["jobs"] = jobs
+    result["interests"] = list(dict.fromkeys([*CATEGORIES, *LIST_CATEGORIES.values(), OTHER]))
+    return result
+
+
 def run_once():
     companies = json.loads((ROOT / "scripts" / "companies.json").read_text())
     previous = json.loads(OUTPUT.read_text()) if OUTPUT.exists() else {}
     now = datetime.now(timezone.utc).isoformat()
     result = build(companies, previous, fetch, now, greenhouse_date)
-    if len(result["failed"]) == len(companies):
+    try:
+        items = fetch_list()
+    except Exception as error:
+        print(f"FAILED {LIST_NAME}: {error}")
+        items = None
+    if items is None and len(result["failed"]) == len(companies):
         raise SystemExit("Every request failed. jobs.json was not changed.")
+    add_list(result, previous, items, now)
     # Write a temporary file first so the page never reads a half-written one.
     temporary = OUTPUT.with_suffix(".tmp")
     temporary.write_text(json.dumps(result, indent=2))

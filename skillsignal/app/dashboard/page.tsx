@@ -2,33 +2,32 @@
 
 import { useEffect, useState } from "react";
 import { createClient } from "../../lib/supabase/client";
-import { Footer, Logo } from "../components/Brand";
+import AppNav from "../components/AppNav";
+import { Footer } from "../components/Brand";
+import JobRow, { placesOf } from "../components/JobRow";
+import useFavorites from "../components/useFavorites";
 import FieldChart from "../components/FieldChart";
 
 type Job = {
   id: string; company: string; title: string; location: string;
   url: string; categories: string[]; firstSeen: string | null; posted?: string | null;
+  dateFrom?: "company" | "list";
 };
 type Profile = { id: string; full_name: string; interests: string[]; locations: string[] };
 type Data = { checkedAt: string; failed: string[]; interests: string[]; jobs: Job[] };
 
 const PAGE_SIZE = 25;
-const DAY = 24 * 60 * 60 * 1000;
 // A saved pick is either a category name or "title:" plus typed words.
 const TITLE = "title:";
 const REFRESH = 30 * 1000;
-
-function formatDate(value?: string | null) {
-  return value
-    ? new Date(value).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" })
-    : "Not listed";
-}
 
 // True if a word in text starts with the query, so "hr" does not match "through".
 function startsWord(text: string, query: string) {
   const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp(`(^|[^a-z0-9])${escaped}`, "i").test(text);
 }
+
+const inPlace = (location: string, query: string) => placesOf(location).some((p) => startsWord(p, query));
 
 function matches(job: Job, pick: string) {
   return pick.startsWith(TITLE)
@@ -48,6 +47,7 @@ export default function Home() {
   const [placeQuery, setPlaceQuery] = useState("");
   const [profile, setProfile] = useState<Profile | null>(null);
   const [accountError, setAccountError] = useState("");
+  const { liked, toggle: toggleFavorite, error: favoriteError } = useFavorites();
 
   useEffect(() => {
     // Database rules return only the signed-in user's own row.
@@ -60,10 +60,6 @@ export default function Home() {
       setProfile(data);
       setPicked(data.interests);
       setPlaces(data.locations);
-    });
-    // If the login ends (log out in another tab, or an expired session), go to the login screen.
-    const { data: listener } = supabase.auth.onAuthStateChange((event) => {
-      if (event === "SIGNED_OUT") window.location.assign("/login");
     });
     // Read the job list now, then every 30 seconds. A failed read keeps the old list.
     const load = () =>
@@ -78,7 +74,6 @@ export default function Home() {
     const timer = setInterval(load, REFRESH);
     return () => {
       clearInterval(timer);
-      listener.subscription.unsubscribe();
     };
   }, []);
 
@@ -86,12 +81,6 @@ export default function Home() {
     if (!profile) return;
     const { error } = await createClient().from("profiles").update(changes).eq("id", profile.id);
     setAccountError(error ? "Your choice could not be saved. Check your connection." : "");
-  }
-
-  async function logOut() {
-    const { error } = await createClient().auth.signOut();
-    if (error) setAccountError("Could not log out. Try again.");
-    else window.location.assign("/login");
   }
 
   function toggle(name: string) {
@@ -116,11 +105,11 @@ export default function Home() {
 
   const placeTyped = placeQuery.trim().toLowerCase();
   const placeHits = placeTyped.length < 2 ? [] :
-    [...new Set(data?.jobs.map((j) => j.location))]
+    [...new Set(data?.jobs.flatMap((j) => placesOf(j.location)))]
       .filter((l) => startsWord(l, placeTyped) && !places.includes(l))
       .sort()
       .slice(0, 10);
-  const placeKnown = data?.jobs.some((j) => startsWord(j.location, placeTyped));
+  const placeKnown = data?.jobs.some((j) => inPlace(j.location, placeTyped));
 
   const interests = data?.interests ?? [...new Set(data?.jobs.flatMap((j) => j.categories))].sort();
   const typed = query.trim().toLowerCase();
@@ -130,21 +119,17 @@ export default function Home() {
   // A job must match an interest and, if any location is chosen, a location too.
   const jobs = data?.jobs.filter((j) =>
     picked.some((p) => matches(j, p)) &&
-    (places.length === 0 || places.some((p) => startsWord(j.location, p)))) ?? [];
+    (places.length === 0 || places.some((p) => inPlace(j.location, p)))) ?? [];
+  jobs.sort((a, b) => Date.parse(b.posted ?? "1970-01-01") - Date.parse(a.posted ?? "1970-01-01"));
   const pages = Math.max(1, Math.ceil(jobs.length / PAGE_SIZE));
   const current = Math.min(page, pages - 1);
 
   return (
     <>
-      <nav className="nav">
-        <Logo />
-        <div>
-          <span className="meta">{profile?.full_name} </span>
-          <button type="button" onClick={logOut}>Log out</button>
-        </div>
-      </nav>
+      <AppNav name={profile?.full_name} />
       <main className="dashboard">
       {accountError && <p role="alert" className="error">{accountError}</p>}
+      {favoriteError && <p role="alert" className="error">{favoriteError}</p>}
       <h1>What kind of internship are you <em>looking</em> for?</h1>
       {data && profile && (
         <div className="finder">
@@ -250,17 +235,7 @@ export default function Home() {
               <FieldChart jobs={jobs} />
               <ul className="jobs">
                 {jobs.slice(current * PAGE_SIZE, (current + 1) * PAGE_SIZE).map((job) => (
-                  <li key={job.id}>
-                    <div className="meta date">Posted<br />{formatDate(job.posted)}</div>
-                    <div className="info">
-                      <h2>
-                        {job.title}
-                        {job.firstSeen && Date.now() - Date.parse(job.firstSeen) < DAY && <span className="tag">New</span>}
-                      </h2>
-                      <div className="meta">{job.company} · {job.location}</div>
-                    </div>
-                    <a href={job.url} target="_blank" rel="noopener noreferrer">View posting ↗</a>
-                  </li>
+                  <JobRow key={job.id} job={job} liked={liked.has(job.id)} onToggle={() => toggleFavorite(job)} />
                 ))}
               </ul>
               <div className="pager">

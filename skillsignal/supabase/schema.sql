@@ -43,3 +43,39 @@ create trigger on_auth_user_created after insert on auth.users
 insert into public.profiles (id, full_name)
 select id, left(coalesce(raw_user_meta_data ->> 'full_name', ''), 100) from auth.users
 on conflict (id) do nothing;
+
+-- Profile page details.
+alter table public.profiles
+  add column if not exists first_name text not null default '' check (char_length(first_name) <= 50),
+  add column if not exists last_name text not null default '' check (char_length(last_name) <= 50),
+  add column if not exists university text not null default '' check (char_length(university) <= 100),
+  add column if not exists major text not null default '' check (char_length(major) <= 100),
+  add column if not exists grad_month smallint check (grad_month between 1 and 12),
+  add column if not exists grad_year smallint check (grad_year between 2000 and 2100);
+grant update (first_name, last_name, university, major, grad_month, grad_year) on public.profiles to authenticated;
+
+-- Favorited jobs. A copy of the job is kept, so it stays listed after the posting disappears.
+create table if not exists public.favorites (
+  user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  job_id text not null check (char_length(job_id) <= 300),
+  company text not null check (char_length(company) <= 200),
+  title text not null check (char_length(title) <= 300),
+  location text not null default '' check (char_length(location) <= 3000),
+  url text not null check (url ~* '^https?://' and char_length(url) <= 2000),
+  posted timestamptz,
+  created_at timestamptz not null default now(),
+  primary key (user_id, job_id)
+);
+alter table public.favorites enable row level security;
+revoke all on public.favorites from anon, authenticated;
+grant select, insert, delete on public.favorites to authenticated;
+
+drop policy if exists "Read own favorites" on public.favorites;
+create policy "Read own favorites" on public.favorites
+  for select to authenticated using ((select auth.uid()) = user_id);
+drop policy if exists "Add own favorites" on public.favorites;
+create policy "Add own favorites" on public.favorites
+  for insert to authenticated with check ((select auth.uid()) = user_id);
+drop policy if exists "Remove own favorites" on public.favorites;
+create policy "Remove own favorites" on public.favorites
+  for delete to authenticated using ((select auth.uid()) = user_id);
