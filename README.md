@@ -1,17 +1,17 @@
 # SkillSignal
 
+![Version](https://img.shields.io/badge/version-1.1.0-2563EB?style=for-the-badge)
+
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 SkillSignal is an internship finder. It gathers internship postings from public sources into one list, lets you filter them by field and location, and shows which of your resume skills each posting mentions.
-
-Try it out here: https://skill-signal-delta.vercel.app/
 
 ## Contents
 
@@ -24,6 +24,7 @@ Try it out here: https://skill-signal-delta.vercel.app/
 - [Accounts, data and privacy](#accounts-data-and-privacy)
 - [Running it on your computer](#running-it-on-your-computer)
 - [Deployment](#deployment)
+- [Versions](#versions)
 - [Things to know](#things-to-know)
 
 ## Features
@@ -75,6 +76,7 @@ Try it out here: https://skill-signal-delta.vercel.app/
 - A dark blue theme that works on computers and phones.
 - Animations such as counting numbers, growing bars, lifting cards and jobs sliding in.
 - Animations turn off when your device asks for reduced motion.
+- The footer of the job list, Favorites, Profile and How it works pages shows the version number.
 
 ## How it works
 
@@ -120,7 +122,7 @@ SkillSignal/
     │   ├── login/  signup/             log in and sign up
     │   ├── forgot-password/  update-password/
     │   ├── auth/callback/              handles email links
-    │   ├── components/                 shared pieces (navigation, job card, resume skills)
+    │   ├── components/                 shared pieces (navigation, footer, job card, resume skills)
     │   └── globals.css                 colors, layout and animation
     ├── lib/
     │   ├── skills.json                 the skill list
@@ -128,6 +130,7 @@ SkillSignal/
     ├── public/jobs.json                the collected jobs
     ├── scripts/                        the job collector and its helpers
     ├── supabase/schema.sql             database setup
+    ├── package.json                    packages and version number
     ├── proxy.ts                        decides which pages need a log in
     └── next.config.mjs
 ```
@@ -226,6 +229,15 @@ python3 scripts/test_fetch_jobs.py
 - **Vercel** builds the site from this repository, with the Root Directory set to `skillsignal` and the two environment variables above.
 - **GitHub Actions** runs the collector every 6 hours, or when you press **Run workflow**. If the list changed, it commits it, and Vercel rebuilds the site.
 - **Supabase** needs the Vercel address as its Site URL and in its redirect URLs.
+
+## Versions
+
+Versions follow [semantic versioning](https://semver.org) and are marked with Git tags.
+
+| Version | Changes |
+|---|---|
+| 1.1.0 | Version number shown on the website |
+| 1.0.0 | First deployed version |
 
 ## Things to know
 
