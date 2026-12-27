@@ -6,6 +6,7 @@ import { createClient } from "../../lib/supabase/client";
 import AppNav, { logOut } from "../components/AppNav";
 import { Footer } from "../components/Brand";
 import ResumeSkills from "../components/ResumeSkills";
+import DeleteAccount from "../components/DeleteAccount";
 
 type Form = {
   first_name: string; last_name: string; university: string; major: string;
@@ -137,6 +138,7 @@ export default function Profile() {
                 <Link href="/update-password" className="button">Change password</Link>
                 <button type="button" onClick={logOut}>Log out</button>
               </div>
+              <DeleteAccount />
             </section>
           </>
         )}

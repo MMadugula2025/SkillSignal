@@ -87,3 +87,12 @@ grant update (skills) on public.profiles to authenticated;
 -- Only the name of the last resume read, never the file.
 alter table public.profiles add column if not exists resume_name text check (char_length(resume_name) <= 200);
 grant update (resume_name) on public.profiles to authenticated;
+
+-- Lets a signed-in person delete their own account. Profile and favorites go with it.
+-- It takes no input, so nobody can use it to delete someone else.
+create or replace function public.delete_my_account()
+returns void language sql security definer set search_path = '' as $$
+  delete from auth.users where id = (select auth.uid());
+$$;
+revoke execute on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
