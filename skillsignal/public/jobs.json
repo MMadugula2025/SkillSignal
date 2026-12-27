@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T13:07:39.685691+00:00",
+  "checkedAt": "2026-12-27T22:12:01.631469+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -17685,6 +17685,21 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-09T14:46:00+00:00"
+    },
+    {
+      "id": "simplify:f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+      "company": "Dare",
+      "title": "Trading Intern",
+      "location": "London, UK",
+      "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+      "categories": [
+        "Quantitative finance"
+      ],
+      "firstSeen": "2026-12-27T22:12:01.631469+00:00",
+      "posted": "2026-12-09T14:38:41+00:00",
+      "skills": [
+        "Excel"
+      ]
     },
     {
       "id": "simplify:59f715e6-566f-4ef8-864c-49081924e9d2",
@@ -52457,22 +52472,6 @@
         "Tableau",
         "Power BI",
         "AutoCAD"
-      ]
-    },
-    {
-      "id": "greenhouse:lyft:8843341002",
-      "company": "Lyft",
-      "title": "Applied Scientist Intern, PhD (Summer 2027)",
-      "location": "San Francisco, CA",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
-      "categories": [
-        "Other"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-28T17:44:14-04:00",
-      "skills": [
-        "Python",
-        "Machine learning"
       ]
     },
     {
