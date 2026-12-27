@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T00:07:45.860875+00:00",
+  "checkedAt": "2026-12-27T03:31:19.736764+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,80 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:cde765d9-c93d-44d6-90ce-b197ae2c4ab8",
+      "company": "Data Device Corporation",
+      "title": "Software Engineer Intern - Software",
+      "location": "Poway, CA",
+      "url": "https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply",
+      "categories": [
+        "Hardware engineering",
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-27T00:18:51+00:00"
+    },
+    {
+      "id": "simplify:93de17f4-7793-4a49-9295-aa98da2725be",
+      "company": "Data Device Corporation",
+      "title": "Electrical Engineer Intern",
+      "location": "Poway, CA",
+      "url": "https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-27T00:18:51+00:00"
+    },
+    {
+      "id": "simplify:39064e86-585b-4609-b95c-07514c8b00c6",
+      "company": "Kentucky Personnel Cabinet",
+      "title": "Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division",
+      "location": "Frankfort, KY",
+      "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:01fe81d8-bbe1-47d8-b431-8707f1690156",
+      "company": "Kentucky Personnel Cabinet",
+      "title": "Team Kentucky Internship - Transportation, Department of Highways",
+      "location": "Frankfort, KY",
+      "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:0537f8fc-3fb3-4b37-ae38-c582c550dd50",
+      "company": "Kentucky Personnel Cabinet",
+      "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+      "location": "Frankfort, KY",
+      "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-26T23:59:59+00:00"
+    },
+    {
+      "id": "simplify:fa0e1d40-ec2e-44f8-9a17-f05110b5bba5",
+      "company": "Kentucky Personnel Cabinet",
+      "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+      "location": "Frankfort, KY",
+      "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-26T23:59:59+00:00"
+    },
     {
       "id": "simplify:3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
       "company": "Cuyahoga Community College",
@@ -5898,6 +5972,18 @@
       "posted": "2026-12-22T14:01:17+00:00"
     },
     {
+      "id": "simplify:f86a9f2c-dc54-41eb-9308-474ef2c8d441",
+      "company": "Village of Hoffman Estates",
+      "title": "Spatial Technology Intern",
+      "location": "Hoffman Estates, IL",
+      "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-22T06:00:00+00:00"
+    },
+    {
       "id": "simplify:43c4cc87-35f9-450e-8475-809343c44a05",
       "company": "Tesla",
       "title": "Software Engineer Intern - Integration Tools",
@@ -8809,6 +8895,18 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-18T10:13:57+00:00"
+    },
+    {
+      "id": "simplify:8878f6cd-e9d0-47f5-8f4f-f56a28afbfa0",
+      "company": "Southern California Regional Rail Authority",
+      "title": "Facilities & Fleet Maintenance Intern",
+      "location": "LA",
+      "url": "https://www.governmentjobs.com/careers/scrra/jobs/5581819-0",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-18T08:00:00+00:00"
     },
     {
       "id": "simplify:c248b9ca-7a06-4ade-8f6b-15c2a6b79435",
@@ -15828,7 +15926,8 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-12-11T00:00:00+00:00"
+      "posted": "2026-12-11T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:46ab1c63-26ef-4a8d-ad35-7dbd95e446bd",
@@ -15841,7 +15940,8 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-12-11T00:00:00+00:00"
+      "posted": "2026-12-11T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:e230a3a3-8725-4cd1-ba3b-ec5cd80fddba",
@@ -22219,6 +22319,31 @@
       "posted": "2026-12-02T15:58:54+00:00"
     },
     {
+      "id": "simplify:6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
+      "company": "Spotlight",
+      "title": "Software Development Intern",
+      "location": "Kansas City, MO",
+      "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-02T15:50:42+00:00"
+    },
+    {
+      "id": "simplify:a53e79f0-6c0f-49e2-be18-b2ef76a9ab9a",
+      "company": "Trackman",
+      "title": "Baseball Data Operations Intern",
+      "location": "Stamford, CT",
+      "url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1",
+      "categories": [
+        "AI, ML and data",
+        "Operations and supply chain"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
+      "posted": "2026-12-02T13:56:51+00:00"
+    },
+    {
       "id": "simplify:98d22a7f-3327-448f-97eb-c8122d194e22",
       "company": "State of Iowa",
       "title": "Data Analytics and Visualization Intern",
@@ -22468,7 +22593,13 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-02T00:00:00+00:00"
+      "posted": "2026-12-02T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "SQL",
+        "HTML/CSS",
+        "Node.js"
+      ]
     },
     {
       "id": "simplify:c5a07d4c-20ae-49e9-a71b-b6381caa54b0",
@@ -22560,7 +22691,10 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-02T00:00:00+00:00"
+      "posted": "2026-12-02T00:00:00+00:00",
+      "skills": [
+        "HTML/CSS"
+      ]
     },
     {
       "id": "simplify:adb4c290-c45c-4678-bc05-e62a33519a5d",
@@ -53809,6 +53943,18 @@
         "Software engineering"
       ],
       "firstSeen": null,
+      "posted": "2026-09-21T22:26:01+00:00"
+    },
+    {
+      "id": "simplify:d6c24595-0dd3-449f-b0ae-d13e256fc740",
+      "company": "Tyler Technologies",
+      "title": "Software Development Intern - Summer 2027",
+      "location": "Yarmouth, ME; Orono, ME; Falmouth, ME",
+      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T03:31:19.736764+00:00",
       "posted": "2026-09-21T22:26:01+00:00"
     },
     {

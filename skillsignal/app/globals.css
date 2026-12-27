@@ -192,3 +192,25 @@ select {
   background-position: right 18px center;
 }
 .delete-account { margin-top: 28px; }
+
+/* ===== How it works visuals ===== */
+.flow { display: flex; align-items: center; margin-top: 40px; }
+.flow > div { display: grid; gap: 12px; flex: 1; }
+.flow-box { border: 1px solid var(--line); background: var(--navy); padding: 16px; display: grid; gap: 4px; }
+.flow-box span { color: var(--muted); font-size: 14px; }
+.flow > i { width: 40px; height: 2px; flex: none; background: repeating-linear-gradient(90deg, var(--electric) 0 8px, transparent 8px 14px); animation: travel 0.7s linear infinite; }
+.flow > i.back { animation-direction: reverse; }
+@keyframes travel { to { background-position: 14px 0; } }
+.matcher mark { background: var(--navy); color: var(--ice); padding: 0 4px; transition: background 0.3s; }
+.matcher mark.on { background: var(--button); color: #fff; }
+.totals { display: flex; flex-wrap: wrap; gap: 56px; }
+.totals p { display: grid; margin: 16px 0 0; color: var(--muted); }
+.totals strong { font: italic 64px var(--serif), serif; color: var(--electric); }
+@media (max-width: 860px) {
+  .flow { flex-direction: column; align-items: stretch; }
+  .flow > i { width: 2px; height: 28px; align-self: center; background: repeating-linear-gradient(180deg, var(--electric) 0 8px, transparent 8px 14px); animation-name: travel-down; }
+}
+@keyframes travel-down { to { background-position: 0 14px; } }
+@media (prefers-reduced-motion: reduce) { .flow > i { animation: none; } }
+.steps.level li:nth-child(n) { margin-top: 0; }
+.matcher .evidence { margin-top: 28px; }
