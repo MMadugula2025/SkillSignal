@@ -1,6 +1,5 @@
 # SkillSignal
 
-![Version](https://img.shields.io/badge/version-1.1.0-2563EB?style=for-the-badge)
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
