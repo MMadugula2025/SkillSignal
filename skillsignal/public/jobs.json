@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T04:36:25.981937+00:00",
+  "checkedAt": "2026-12-27T13:07:39.685691+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,51 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:25c61361-a832-45f9-85f8-46bfb5d38014",
+      "company": "CLEAR",
+      "title": "Engineering Intern",
+      "location": "NYC",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-27T04:17:15+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "React"
+      ]
+    },
+    {
+      "id": "simplify:878e8e77-b9e5-4039-b2ed-2dca827acb78",
+      "company": "CLEAR",
+      "title": "Product Intern - Travel",
+      "location": "NYC",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-27T04:14:07+00:00",
+      "skills": []
+    },
+    {
+      "id": "simplify:45f4e4b5-073e-443f-bb99-83c390f56bed",
+      "company": "CLEAR",
+      "title": "Product Intern",
+      "location": "NYC",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-27T04:13:31+00:00",
+      "skills": []
+    },
     {
       "id": "simplify:898fe374-8d7c-439a-a8ae-7f501439fcdd",
       "company": "CLEAR",
@@ -2973,6 +3018,104 @@
       "posted": "2026-12-26T10:18:35+00:00"
     },
     {
+      "id": "simplify:326ab59d-8d31-46c9-a7ce-64c81a4614e0",
+      "company": "ENGIE",
+      "title": "Application Integration Intern",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:54+00:00"
+    },
+    {
+      "id": "simplify:4fe9fdca-ff2d-4c87-a8d4-31510d1fee43",
+      "company": "ENGIE",
+      "title": "Data Transformation Intern",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:53+00:00"
+    },
+    {
+      "id": "simplify:07c5dd9d-1409-49c4-b614-148b14b20a6f",
+      "company": "ENGIE",
+      "title": "GIS Intern - Grid Scale Renewables",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:47+00:00"
+    },
+    {
+      "id": "simplify:8266faa7-d95e-4215-ae59-f05ee2b77d77",
+      "company": "ENGIE",
+      "title": "GIS Intern - Grid Scale Renewables",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:46+00:00"
+    },
+    {
+      "id": "simplify:95458288-f6aa-4456-af8c-1e335478c3cb",
+      "company": "ENGIE",
+      "title": "Application Development Intern - Grid Scale Renewables GIS",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:46+00:00"
+    },
+    {
+      "id": "simplify:792204ec-07da-425d-b112-8daf29bdb2ff",
+      "company": "ENGIE",
+      "title": "Performance Reporting Intern",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:29+00:00"
+    },
+    {
+      "id": "simplify:38199247-7e32-464c-855d-a7f04cf83905",
+      "company": "ENGIE",
+      "title": "AI Governance & Agent Development Intern",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:18+00:00"
+    },
+    {
+      "id": "simplify:31883465-3766-474b-a6f8-fb111d17d6c1",
+      "company": "ENGIE",
+      "title": "Performance Analytics Intern",
+      "location": "Houston, TX",
+      "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-26T10:16:11+00:00"
+    },
+    {
       "id": "simplify:a95939d1-a64b-490f-a3dc-939da8d7bbc9",
       "company": "Yazaki",
       "title": "Electrical Engineer Intern - Electronic Hardware",
@@ -5508,6 +5651,18 @@
         "AI, ML and data"
       ],
       "firstSeen": null,
+      "posted": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:1da11692-f148-4811-84a0-5cc9dae28767",
+      "company": "HCompany",
+      "title": "Research Intern",
+      "location": "London, UK",
+      "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
       "posted": "2026-12-23T00:00:00+00:00"
     },
     {
@@ -11189,6 +11344,19 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-16T19:57:07+00:00"
+    },
+    {
+      "id": "simplify:c1632ebd-2b48-48d5-8772-9068b62530b0",
+      "company": "NetraDyne",
+      "title": "AI Research & Engineering Intern",
+      "location": "San Diego, CA",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-12-16T19:56:21+00:00"
     },
     {
       "id": "simplify:a3f39c0a-5346-4293-aad6-46493b609ac7",
@@ -25008,18 +25176,6 @@
       "posted": "2026-11-30T00:00:00+00:00"
     },
     {
-      "id": "simplify:20121440-8762-49f1-90f5-e7338ce8e83f",
-      "company": "Bank of Montreal",
-      "title": "Valuation Product Controls Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
-      "categories": [
-        "Quantitative finance"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
       "id": "simplify:921e1cb2-1427-4a31-b163-872df75c61c8",
       "company": "Bank of Montreal",
       "title": "Software Developer Co-op Intern",
@@ -25051,20 +25207,6 @@
       "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
       "categories": [
         "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:8e926a21-4df9-4b2d-b36c-eb60640b6d11",
-      "company": "Bank of Montreal",
-      "title": "Regulatory Data Analyst Co-op Intern",
-      "location": "Chicago, IL",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics",
-        "Legal and policy"
       ],
       "firstSeen": null,
       "posted": "2026-11-30T00:00:00+00:00"
@@ -25140,35 +25282,6 @@
       "categories": [
         "AI, ML and data",
         "Data science"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
-      "company": "Bank of Montreal",
-      "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics",
-        "Data science",
-        "AI / ML",
-        "Finance and accounting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:840df014-b6ce-43ef-8117-21c0c2d793ac",
-      "company": "Bank of Montreal",
-      "title": "Data Analyst Intern Co-op",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
       ],
       "firstSeen": null,
       "posted": "2026-11-30T00:00:00+00:00"
@@ -25356,42 +25469,6 @@
       "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737",
       "categories": [
         "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:04b4dbd1-b727-40f2-9ac5-7dd5fe47a411",
-      "company": "Bank of Montreal",
-      "title": "Product Associate Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:e2826a50-1d95-4c56-9ca3-5e3fe84ffa9d",
-      "company": "Bank of Montreal",
-      "title": "Business Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:bf9299ac-aa72-49a9-ba23-ac1b89596bed",
-      "company": "Bank of Montreal",
-      "title": "Agile Center of Excellence Co-op Intern - 4 Months",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3",
-      "categories": [
-        "AI, ML and data"
       ],
       "firstSeen": null,
       "posted": "2026-11-27T00:00:00+00:00"
@@ -25682,6 +25759,18 @@
       ],
       "firstSeen": null,
       "posted": "2026-11-25T23:27:32+00:00"
+    },
+    {
+      "id": "simplify:907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
+      "company": "ManTech",
+      "title": "C++ Developer Intern",
+      "location": "Lexington Park, MD",
+      "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-11-25T23:24:00+00:00"
     },
     {
       "id": "simplify:e3e053b8-8e7b-4690-9875-c136637ed047",
@@ -29325,6 +29414,18 @@
       ],
       "firstSeen": null,
       "posted": "2026-11-19T15:40:55+00:00"
+    },
+    {
+      "id": "simplify:f15013ab-bc88-41a1-b7fc-084a31cdfa69",
+      "company": "Eridu AI",
+      "title": "ASIC Architecture Intern",
+      "location": "Saratoga, CA",
+      "url": "https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-11-19T07:55:36+00:00"
     },
     {
       "id": "simplify:e8bbf313-db80-4a1b-b1fd-6c7cb8eb3583",
@@ -70557,6 +70658,20 @@
       "posted": "2026-06-05T22:09:31+00:00"
     },
     {
+      "id": "simplify:0271dfee-afcf-4a95-ad39-156710edc8ce",
+      "company": "Rippling",
+      "title": "Machine Learning Software Engineer Intern",
+      "location": "SF",
+      "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
+      "categories": [
+        "AI, ML and data",
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-06-05T22:09:20+00:00"
+    },
+    {
       "id": "simplify:f3007eae-7ae6-48d3-8e58-2c2ab54559dd",
       "company": "ByteDance",
       "title": "Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure",
@@ -70856,6 +70971,18 @@
       ],
       "firstSeen": null,
       "posted": "2026-05-27T08:58:15+00:00"
+    },
+    {
+      "id": "simplify:ee5e38e3-bc10-4546-b6de-d39065ac25f1",
+      "company": "NewsBreak",
+      "title": "Research Intern - Agent Reinforcement Learning Training",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4684555006",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
+      "posted": "2026-05-27T06:20:36+00:00"
     },
     {
       "id": "simplify:e2e3917f-309a-4c40-9db2-2b8beedf29be",
@@ -71427,68 +71554,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-05-04T21:04:00+00:00"
-    },
-    {
-      "id": "simplify:e0647c2a-0896-4d56-9593-5e049a2824e8",
-      "company": "TMEIC",
-      "title": "Intern - Applications, AI and Machine Learning",
-      "location": "Roanoke, VA",
-      "url": "https://apply.workable.com/tmeic-corporation-americas/j/FD4C9770FF/",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-01T12:23:21+00:00"
-    },
-    {
-      "id": "simplify:d01c4677-7ce0-40d5-85fe-0ed50a4d160c",
-      "company": "Atomic Semi",
-      "title": "Infrastructure Software Engineering Intern",
-      "location": "San Francisco, CA; Austin, TX",
-      "url": "https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-01T12:15:36+00:00"
-    },
-    {
-      "id": "simplify:6030164c-e664-402f-979c-959537416807",
-      "company": "Rainmaker",
-      "title": "Software Engineering Intern",
-      "location": "El Segundo, CA",
-      "url": "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-01T12:07:57+00:00"
-    },
-    {
-      "id": "simplify:55023fd3-ef60-49f4-ac11-5d1fe01b0a7d",
-      "company": "Axiomatic AI",
-      "title": "Software Engineering Internship \u2013 Platform/DevOps",
-      "location": "Boston, MA",
-      "url": "https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848128101",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-01T12:06:06+00:00"
-    },
-    {
-      "id": "simplify:f43a9396-7c89-4fa7-bfd1-eca8533895fb",
-      "company": "Axiomatic AI",
-      "title": "Software Engineering Internship \u2013 AI/Agentic Systems",
-      "location": "Boston, MA",
-      "url": "https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848121101",
-      "categories": [
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-01T12:04:52+00:00"
     },
     {
       "id": "lever:palantir:5c4c65c5-77da-4d36-856c-4ade87631019",
