@@ -1,0 +1,19 @@
+[
+  ["Python", "\\bpython\\b"], ["Java", "\\bjava\\b"], ["JavaScript", "\\bjavascript\\b"],
+  ["TypeScript", "\\btypescript\\b"], ["C++", "\\bc\\+\\+"], ["C#", "\\bc#"],
+  ["R", "\\bR\\b(?=\\s*(,|/|programming\\b|(and|or) Python))|\\bRStudio\\b", "cs"],
+  ["SQL", "\\bsql\\b"], ["HTML/CSS", "\\b(html5?|css3?)\\b"], ["React", "\\bReact(\\.js)?\\b", "cs"],
+  ["Node.js", "\\bnode\\.?js\\b"], ["AWS", "\\bAWS\\b", "cs"], ["Azure", "\\bazure\\b"],
+  ["Google Cloud", "\\b(google cloud|GCP)\\b"], ["Docker", "\\bdocker\\b"], ["Git", "\\bgit\\b"],
+  ["Linux", "\\blinux\\b"], ["MATLAB", "\\bmatlab\\b"],
+  ["Excel", "\\bExcel\\b(?! (in|at) )", "cs"], ["PowerPoint", "\\bpowerpoint\\b"],
+  ["Tableau", "\\btableau\\b"], ["Power BI", "\\bpower ?bi\\b"], ["Statistics", "\\bstatistics\\b"],
+  ["Machine learning", "\\bmachine learning\\b"], ["Data analysis", "\\bdata (analysis|analytics)\\b"],
+  ["Figma", "\\bfigma\\b"], ["Photoshop", "\\bphotoshop\\b"], ["Adobe Creative Suite", "\\badobe creative (suite|cloud)\\b"],
+  ["SEO", "\\bSEO\\b", "cs"], ["Social media", "\\bsocial media (marketing|management|content|strategy)\\b"],
+  ["Copywriting", "\\bcopy ?writing\\b"], ["Market research", "\\bmarket research\\b"],
+  ["Google Analytics", "\\bgoogle analytics\\b"], ["Salesforce", "\\bsalesforce\\b"],
+  ["Accounting", "\\baccounting\\b"], ["Financial modeling", "\\bfinancial model(l)?ing\\b"],
+  ["Project management", "\\bproject management\\b"], ["Customer service", "\\bcustomer service\\b"],
+  ["Public speaking", "\\bpublic speaking\\b"], ["AutoCAD", "\\bautocad\\b"], ["SolidWorks", "\\bsolidworks\\b"]
+]

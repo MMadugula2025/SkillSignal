@@ -1,6 +1,7 @@
 export type Job = {
   id: string; company: string; title: string; location: string; url: string;
   posted?: string | null; firstSeen?: string | null; dateFrom?: "company" | "list";
+  skills?: string[];
 };
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -28,7 +29,11 @@ function formatDate(value?: string | null) {
 }
 
 // One job in a list, with its heart button.
-export default function JobRow({ job, liked, onToggle }: { job: Job; liked: boolean; onToggle: () => void }) {
+export default function JobRow({ job, liked, onToggle, mine = [] }: {
+  job: Job; liked: boolean; onToggle: () => void; mine?: string[];
+}) {
+  const have = job.skills?.filter((s) => mine.includes(s)) ?? [];
+  const other = job.skills?.filter((s) => !mine.includes(s)) ?? [];
   return (
     <li>
       <div className="meta date">{job.dateFrom === "list" ? "Added to list" : "Posted"}<br />{formatDate(job.posted)}</div>
@@ -40,6 +45,12 @@ export default function JobRow({ job, liked, onToggle }: { job: Job; liked: bool
         <div className="meta" title={placesOf(job.location).join("; ")}>
           {job.company} · {shortPlaces(job.location)}
         </div>
+        {mine.length > 0 && have.length + other.length > 0 && (
+          <div className="meta skills">
+            {have.length > 0 && <span className="have">Your skills mentioned: {have.join(", ")}</span>}
+            {other.length > 0 && <span>Also mentions: {other.join(", ")}</span>}
+          </div>
+        )}
       </div>
       <button type="button" className="heart" aria-pressed={liked} onClick={onToggle}
         aria-label={`${liked ? "Remove" : "Add"} ${job.title} at ${job.company} ${liked ? "from" : "to"} favorites`}>

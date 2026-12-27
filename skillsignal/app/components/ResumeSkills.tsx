@@ -1,0 +1,132 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { createClient } from "../../lib/supabase/client";
+import { ALL_SKILLS, findSkills } from "./skills";
+
+// Reads the PDF inside the browser. The file is never uploaded or saved.
+async function readPdf(file: File) {
+  const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
+  pdfjs.GlobalWorkerOptions.workerSrc =
+    new URL("pdfjs-dist/legacy/build/pdf.worker.min.mjs", import.meta.url).toString();
+  const task = pdfjs.getDocument({ data: await file.arrayBuffer() });
+  try {
+    const doc = await task.promise;
+    let text = "";
+    for (let n = 1; n <= Math.min(doc.numPages, 5); n++) {
+      const { items } = await (await doc.getPage(n)).getTextContent();
+      text += items.map((i) => ("str" in i ? i.str + (i.hasEOL ? "\n" : "") : "")).join("") + "\n";
+    }
+    return text;
+  } finally {
+    await task.destroy();
+  }
+}
+
+export default function ResumeSkills() {
+  const [userId, setUserId] = useState("");
+  const [skills, setSkills] = useState<string[]>([]);
+  const [pasted, setPasted] = useState("");
+  const [fileName, setFileName] = useState("");
+  const [message, setMessage] = useState("");
+  const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    createClient().from("profiles").select("id, skills").single().then(({ data, error }) => {
+      if (error || !data) setError("Could not load your skills. Refresh to try again.");
+      else {
+        setUserId(data.id);
+        setSkills(data.skills);
+      }
+    });
+  }, []);
+
+  // Add what was found to the list, for the user to check before saving.
+  function read(text: string) {
+    const found = findSkills(text);
+    setSkills((list) => ALL_SKILLS.filter((s) => list.includes(s) || found.includes(s)));
+    setError("");
+    setMessage(found.length
+      ? `Found ${found.length} skills. Check the list, then press Save skills.`
+      : "No skills from our list were found. You can add them yourself below.");
+  }
+
+  async function upload(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setError("");
+    setMessage("");
+    setFileName("");
+    if (file.size > 5 * 1024 * 1024) return setError("That file is over 5 MB. Choose a smaller PDF.");
+    setBusy(true);
+    try {
+      const text = await readPdf(file);
+      if (text.trim().length < 30) {
+        setError("We could not read any text. It may be a scanned picture. Paste the text below instead.");
+      } else {
+        setFileName(file.name);
+        read(text);
+      }
+    } catch {
+      setError("We could not read this PDF. Paste the text below instead.");
+    }
+    setBusy(false);
+  }
+
+  function remove(skill: string) {
+    setSkills(skills.filter((s) => s !== skill));
+    setMessage("Press Save skills to keep this change.");
+  }
+
+  async function save() {
+    const { error } = await createClient().from("profiles").update({ skills }).eq("id", userId);
+    setError(error ? "Your skills could not be saved. Try again." : "");
+    setMessage(error ? "" : "Skills saved.");
+  }
+
+  return (
+    <section>
+      <h2>Resume and skills</h2>
+      <p className="meta">Your resume is read on your own computer. Only the skill names you save are kept.</p>
+      <label>
+        Upload your resume (PDF)
+        <input type="file" accept="application/pdf,.pdf" onChange={upload}
+          onClick={(e) => { e.currentTarget.value = ""; }} // so the same file can be chosen again
+          disabled={busy || !userId} />
+      </label>
+      {fileName && <p className="meta" role="status">Uploaded: {fileName}</p>}
+      <details>
+        <summary>Or paste your resume text</summary>
+        <label>
+          Resume text
+          <textarea rows={6} value={pasted} onChange={(e) => setPasted(e.target.value)} />
+        </label>
+        <button type="button" disabled={!pasted.trim()} onClick={() => read(pasted)}>Find skills</button>
+      </details>
+      {busy && <p className="meta" role="status">Reading your resume…</p>}
+      {error && <p role="alert" className="error">{error}</p>}
+      {skills.length > 0 && (
+        <div className="chips">
+          {skills.map((s) => (
+            <button key={s} type="button" aria-label={`Remove ${s}`} onClick={() => remove(s)}>{s} ×</button>
+          ))}
+        </div>
+      )}
+      <label>
+        Add a skill we missed
+        <select value="" onChange={(e) => {
+          setSkills(ALL_SKILLS.filter((s) => s === e.target.value || skills.includes(s)));
+          setMessage("Press Save skills to keep this change.");
+        }}>
+          <option value="">Select a skill…</option>
+          {ALL_SKILLS.filter((s) => !skills.includes(s)).map((s) => <option key={s}>{s}</option>)}
+        </select>
+      </label>
+      <div>
+        <button type="button" className="primary" disabled={!userId || busy} onClick={save}>Save skills</button>
+        <span role="status" className="meta saved">{message}</span>
+      </div>
+    </section>
+  );
+}

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T23:13:24.808174+00:00",
+  "checkedAt": "2026-12-27T00:07:45.860875+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -74,6 +74,18 @@
   ],
   "jobs": [
     {
+      "id": "simplify:3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
+      "company": "Cuyahoga Community College",
+      "title": "Computer Science Intern",
+      "location": "Parma, OH",
+      "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-27T00:07:45.860875+00:00",
+      "posted": "2026-12-26T23:52:20+00:00"
+    },
+    {
       "id": "simplify:613d0532-c5f6-4fa1-af77-73046057821e",
       "company": "American Society of Anesthesiologists",
       "title": "Quality Summer Intern - Product Management",
@@ -133,7 +145,11 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:24+00:00"
+      "posted": "2026-12-26T16:16:24+00:00",
+      "skills": [
+        "Python",
+        "C++"
+      ]
     },
     {
       "id": "simplify:54714a1d-24e8-47d7-82a7-63b3b5e919b3",
@@ -145,7 +161,11 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:23+00:00"
+      "posted": "2026-12-26T16:16:23+00:00",
+      "skills": [
+        "Python",
+        "C++"
+      ]
     },
     {
       "id": "simplify:1dd95005-bf5a-45d4-b770-ad207b979af6",
@@ -158,7 +178,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:22+00:00"
+      "posted": "2026-12-26T16:16:22+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:d2b406d7-c835-4c01-8ae9-738d6decba17",
@@ -170,7 +195,8 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:21+00:00"
+      "posted": "2026-12-26T16:16:21+00:00",
+      "skills": []
     },
     {
       "id": "simplify:b4d79311-ed03-454f-a458-da55749ab23d",
@@ -183,7 +209,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:20+00:00"
+      "posted": "2026-12-26T16:16:20+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:e8735cd2-aa81-4479-a6f3-fdb3ad0273bf",
@@ -196,7 +227,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:20+00:00"
+      "posted": "2026-12-26T16:16:20+00:00",
+      "skills": []
     },
     {
       "id": "simplify:57af5353-f662-48c4-9a5c-1e55b355d2b5",
@@ -209,7 +241,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:19+00:00"
+      "posted": "2026-12-26T16:16:19+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:e1bd6861-bb16-4d5e-aa46-a524d5d93f67",
@@ -222,7 +259,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:19+00:00"
+      "posted": "2026-12-26T16:16:19+00:00",
+      "skills": [
+        "Python",
+        "C++"
+      ]
     },
     {
       "id": "simplify:6ed2545f-62a5-4d65-ad02-dd9d9bb7825f",
@@ -235,7 +276,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:19+00:00"
+      "posted": "2026-12-26T16:16:19+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:baa920fc-50b6-4acc-9eb7-1e83b7bd730c",
@@ -247,7 +293,14 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:17+00:00"
+      "posted": "2026-12-26T16:16:17+00:00",
+      "skills": [
+        "Python",
+        "Git",
+        "MATLAB",
+        "Excel",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:6f70bd3a-ee1e-415e-9fd1-68138ae8d963",
@@ -260,7 +313,15 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:16+00:00"
+      "posted": "2026-12-26T16:16:16+00:00",
+      "skills": [
+        "Python",
+        "Git",
+        "MATLAB",
+        "Excel",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:c21920ac-951f-44e8-a842-27c79e249905",
@@ -272,7 +333,13 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:15+00:00"
+      "posted": "2026-12-26T16:16:15+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "MATLAB",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:9c64aebd-a326-4bac-b4e8-820bfc555777",
@@ -284,7 +351,8 @@
         "AI, ML and data"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:15+00:00"
+      "posted": "2026-12-26T16:16:15+00:00",
+      "skills": []
     },
     {
       "id": "simplify:2babbd2f-5e9d-48da-9de4-4b809c957d9b",
@@ -296,7 +364,8 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:15+00:00"
+      "posted": "2026-12-26T16:16:15+00:00",
+      "skills": []
     },
     {
       "id": "simplify:60602bb9-4eea-4cf1-9eb1-3da18b539133",
@@ -309,7 +378,14 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:15+00:00"
+      "posted": "2026-12-26T16:16:15+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "MATLAB",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:78267414-ac95-4c78-af8b-ec1f219aa52b",
@@ -321,7 +397,14 @@
         "AI, ML and data"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T16:16:15+00:00"
+      "posted": "2026-12-26T16:16:15+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "MATLAB",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:e79783b5-19a9-4935-b835-4aef393a7651",
@@ -1074,7 +1157,16 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T15:16:14+00:00"
+      "posted": "2026-12-26T15:16:14+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Excel",
+        "Power BI",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:eb9b07ca-938f-46f4-84e9-4b1d2f90fa8c",
@@ -1087,7 +1179,16 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T15:16:13+00:00"
+      "posted": "2026-12-26T15:16:13+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Excel",
+        "Power BI",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:251257db-7a44-4ed1-bfdb-3e6bc1d867e4",
@@ -1135,7 +1236,8 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T11:35:17+00:00"
+      "posted": "2026-12-26T11:35:17+00:00",
+      "skills": []
     },
     {
       "id": "simplify:bf8304dd-1a97-4938-bcb4-0001a8dc2d99",
@@ -1370,7 +1472,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T11:25:11+00:00"
+      "posted": "2026-12-26T11:25:11+00:00",
+      "skills": [
+        "JavaScript",
+        "HTML/CSS"
+      ]
     },
     {
       "id": "simplify:641a58d8-9016-4da1-ab64-36431f12f02d",
@@ -1675,7 +1781,13 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-26T11:04:17+00:00"
+      "posted": "2026-12-26T11:04:17+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Tableau"
+      ]
     },
     {
       "id": "simplify:7a8218a0-fbab-4439-b975-c175a89c281b",
@@ -3106,7 +3218,15 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-25T19:55:29+00:00"
+      "posted": "2026-12-25T19:55:29+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Git",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:013f2b83-b556-4308-9981-7bc92ed3c300",
@@ -3119,7 +3239,15 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-25T19:55:28+00:00"
+      "posted": "2026-12-25T19:55:28+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Git",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:ebf025b4-6031-4aa7-a036-944573ae9d12",
@@ -3490,7 +3618,10 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-25T19:39:07+00:00"
+      "posted": "2026-12-25T19:39:07+00:00",
+      "skills": [
+        "Market research"
+      ]
     },
     {
       "id": "simplify:4e7fd64a-7cad-40e8-b56c-a21507171dda",
@@ -3820,7 +3951,12 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-25T15:49:14+00:00"
+      "posted": "2026-12-25T15:49:14+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git"
+      ]
     },
     {
       "id": "simplify:389bda62-0cc1-423a-86ec-af6294b5b6b7",
@@ -4304,7 +4440,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-24T12:47:45-05:00"
+      "posted": "2026-12-24T12:47:45-05:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "R",
+        "MATLAB"
+      ]
     },
     {
       "id": "greenhouse:point72:8999284002",
@@ -4316,7 +4460,10 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-24T12:40:20-05:00"
+      "posted": "2026-12-24T12:40:20-05:00",
+      "skills": [
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:343283d1-a695-442e-a975-9cfbf0c12604",
@@ -4378,7 +4525,16 @@
         "Data analytics"
       ],
       "firstSeen": null,
-      "posted": "2026-12-24T00:00:00+00:00"
+      "posted": "2026-12-24T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:b17f92a4-c691-445c-a192-006917440423",
@@ -4518,7 +4674,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-24T00:00:00+00:00"
+      "posted": "2026-12-24T00:00:00+00:00",
+      "skills": [
+        "AWS",
+        "Git",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:49cef8db-eb43-4d6a-9cd4-42c264f37742",
@@ -4632,7 +4793,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T20:57:26+00:00"
+      "posted": "2026-12-23T20:57:26+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel"
+      ]
     },
     {
       "id": "simplify:9a564d45-4eea-446b-9617-97c5d9f2be15",
@@ -4781,7 +4947,11 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T16:08:16+00:00"
+      "posted": "2026-12-23T16:08:16+00:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:9e3e2b90-6056-4a4f-a114-d3b7e500d02d",
@@ -4806,7 +4976,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T15:45:04+00:00"
+      "posted": "2026-12-23T15:45:04+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "C#",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:0e10f751-04c0-4a44-a927-ae68435243ed",
@@ -4830,7 +5007,12 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T15:44:31+00:00"
+      "posted": "2026-12-23T15:44:31+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:7000d1c2-04f0-43d2-937f-4bc88f9e958d",
@@ -4854,7 +5036,14 @@
         "Quantitative finance"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T15:33:04+00:00"
+      "posted": "2026-12-23T15:33:04+00:00",
+      "skills": [
+        "Python",
+        "Excel",
+        "Statistics",
+        "Data analysis",
+        "Market research"
+      ]
     },
     {
       "id": "simplify:31e30d79-8c4b-404d-8446-479d9c7ef258",
@@ -4930,7 +5119,14 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T00:00:00+00:00"
+      "posted": "2026-12-23T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:f6792dea-a439-40a4-aa08-d61abb2e9288",
@@ -5080,7 +5276,13 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T00:00:00+00:00"
+      "posted": "2026-12-23T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:2ccb7bdb-eb42-41b3-b45b-e051645a4a6b",
@@ -5093,7 +5295,10 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T00:00:00+00:00"
+      "posted": "2026-12-23T00:00:00+00:00",
+      "skills": [
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:cd3f6ab4-0f41-4472-82cd-8242332d54d1",
@@ -5132,7 +5337,14 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T00:00:00+00:00"
+      "posted": "2026-12-23T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "Power BI",
+        "Data analysis",
+        "Accounting",
+        "Financial modeling"
+      ]
     },
     {
       "id": "simplify:fde82cdd-4ce6-4efb-b89e-d7793a8c8fb3",
@@ -5304,7 +5516,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-23T00:00:00+00:00"
+      "posted": "2026-12-23T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "simplify:803ab087-6387-4851-9ff5-2027fd0ec429",
@@ -5587,7 +5804,13 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-12-22T16:33:46-05:00"
+      "posted": "2026-12-22T16:33:46-05:00",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Salesforce"
+      ]
     },
     {
       "id": "greenhouse:mongodb:8446166",
@@ -5599,7 +5822,13 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-12-22T16:33:43-05:00"
+      "posted": "2026-12-22T16:33:43-05:00",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Salesforce"
+      ]
     },
     {
       "id": "simplify:3b93db6e-bfcc-48bb-8832-2f48df06490b",
@@ -5650,7 +5879,10 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-22T14:26:38-05:00"
+      "posted": "2026-12-22T14:26:38-05:00",
+      "skills": [
+        "Python"
+      ]
     },
     {
       "id": "simplify:6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
@@ -6225,7 +6457,8 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-22T00:00:00+00:00"
+      "posted": "2026-12-22T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:e7e2988a-ea44-4540-ab23-4a764f30d516",
@@ -6288,7 +6521,17 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-22T00:00:00+00:00"
+      "posted": "2026-12-22T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Statistics",
+        "Machine learning",
+        "Data analysis",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:d436c6e6-d816-44ff-bbdc-3ac270816638",
@@ -6314,7 +6557,12 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-22T00:00:00+00:00"
+      "posted": "2026-12-22T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "Power BI",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:b7365614-9857-472e-b53b-657eaf52dbe3",
@@ -6761,7 +7009,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T18:15:48-05:00"
+      "posted": "2026-12-21T18:15:48-05:00",
+      "skills": []
     },
     {
       "id": "simplify:faf608e8-3f9e-446c-94c5-aeb8a6db9995",
@@ -6786,7 +7035,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T17:06:48-05:00"
+      "posted": "2026-12-21T17:06:48-05:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:6dc0a0e8-53c0-41df-a270-c5d405da82d1",
@@ -6851,7 +7105,13 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T15:08:16+00:00"
+      "posted": "2026-12-21T15:08:16+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:a83e3682-96ba-4ccb-9ca1-c9069371efc1",
@@ -6875,7 +7135,13 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T14:21:07+00:00"
+      "posted": "2026-12-21T14:21:07+00:00",
+      "skills": [
+        "HTML/CSS",
+        "Excel",
+        "PowerPoint",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:airbnb:8506861",
@@ -6887,7 +7153,13 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T13:43:22-05:00"
+      "posted": "2026-12-21T13:43:22-05:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:9711cf3c-136f-4cde-9a25-2d435fccecbf",
@@ -6975,7 +7247,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00"
+      "posted": "2026-12-21T00:00:00+00:00",
+      "skills": [
+        "Statistics",
+        "Customer service"
+      ]
     },
     {
       "id": "simplify:5855ac55-eb2a-41a7-9ebb-b4eb9cc7d87f",
@@ -6988,7 +7264,16 @@
         "Data analytics"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00"
+      "posted": "2026-12-21T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:5cf23bbd-e524-47d1-bd16-396ff59b743d",
@@ -7075,7 +7360,8 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00"
+      "posted": "2026-12-21T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:a75b1426-d9fa-4367-8876-b8f0a755adbc",
@@ -7163,7 +7449,10 @@
         "Quantitative finance"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00"
+      "posted": "2026-12-21T00:00:00+00:00",
+      "skills": [
+        "Python"
+      ]
     },
     {
       "id": "simplify:546bb0ca-7c22-41ac-b999-03922ecf807f",
@@ -7214,7 +7503,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00"
+      "posted": "2026-12-21T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:39278745-825f-480d-8109-b3a56fef7157",
@@ -8005,7 +8299,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T20:01:42-05:00"
+      "posted": "2026-12-18T20:01:42-05:00",
+      "skills": []
     },
     {
       "id": "simplify:bec460bb-74bb-4a0f-a035-853346d87ab1",
@@ -8029,7 +8324,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T20:01:22-05:00"
+      "posted": "2026-12-18T20:01:22-05:00",
+      "skills": []
     },
     {
       "id": "simplify:b07e403d-4276-4adb-8b9e-a0fb7f8e08ea",
@@ -8054,7 +8350,10 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T19:55:57+00:00"
+      "posted": "2026-12-18T19:55:57+00:00",
+      "skills": [
+        "Market research"
+      ]
     },
     {
       "id": "simplify:d91f917d-b78e-4f11-bcaf-7a10532a3a17",
@@ -8165,7 +8464,13 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T18:31:14+00:00"
+      "posted": "2026-12-18T18:31:14+00:00",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:61a42d62-3b68-4c6a-935a-1575709d088c",
@@ -8553,7 +8858,14 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T02:42:32+00:00"
+      "posted": "2026-12-18T02:42:32+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:f0fecf84-d1b5-486a-98d3-f14ec0c10b3d",
@@ -8713,7 +9025,8 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:2c6af738-52c0-4ce6-9e9e-2fa011000f02",
@@ -8738,7 +9051,12 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "Tableau",
+        "Figma",
+        "Salesforce"
+      ]
     },
     {
       "id": "simplify:ef7e5a13-365f-4205-95f6-f184d8b3c177",
@@ -8750,7 +9068,12 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "Tableau",
+        "Figma",
+        "Salesforce"
+      ]
     },
     {
       "id": "simplify:fbb66c28-510c-4fd7-8b33-73f6d61839ad",
@@ -8811,7 +9134,10 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "SQL"
+      ]
     },
     {
       "id": "simplify:ab671250-1457-4537-8d6c-4705856f2666",
@@ -8958,7 +9284,11 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:343de1ba-e106-4e1f-abba-f593e61b4a7e",
@@ -9085,7 +9415,12 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "Data analysis",
+        "Customer service"
+      ]
     },
     {
       "id": "simplify:d4b00ebc-dd86-47f3-b695-91289cec2429",
@@ -9121,7 +9456,13 @@
         "Quantitative finance"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:fcc7fdf1-9e08-456e-b23b-eaf30b709838",
@@ -9172,7 +9513,14 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
+      "posted": "2026-12-18T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Power BI",
+        "Data analysis",
+        "Market research"
+      ]
     },
     {
       "id": "simplify:c0e32206-7044-4342-9623-9b10a5010afe",
@@ -9481,7 +9829,13 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T22:51:09+00:00"
+      "posted": "2026-12-17T22:51:09+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Power BI",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:076ac96c-a10e-4b8c-ac2d-574cc254aa3c",
@@ -9532,7 +9886,17 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T21:24:42+00:00"
+      "posted": "2026-12-17T21:24:42+00:00",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "SQL",
+        "React",
+        "AWS",
+        "Azure",
+        "Docker",
+        "Git"
+      ]
     },
     {
       "id": "simplify:90f8682a-e265-4828-9e71-91715845fefb",
@@ -9570,7 +9934,11 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T20:41:54+00:00"
+      "posted": "2026-12-17T20:41:54+00:00",
+      "skills": [
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:6ef80501-077f-44a0-b868-48ae24362f6f",
@@ -9634,7 +10002,13 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T19:23:06-05:00"
+      "posted": "2026-12-17T19:23:06-05:00",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:2a3c06db-c669-483f-8ae5-bdb614472e80",
@@ -9721,7 +10095,10 @@
         "Quantitative finance"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T17:48:37+00:00"
+      "posted": "2026-12-17T17:48:37+00:00",
+      "skills": [
+        "Python"
+      ]
     },
     {
       "id": "simplify:ac074767-ec84-4250-bda5-b6dacf8823d6",
@@ -9847,7 +10224,15 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T13:01:49-05:00"
+      "posted": "2026-12-17T13:01:49-05:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Salesforce",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:mongodb:8313416",
@@ -9859,7 +10244,12 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T11:23:21-05:00"
+      "posted": "2026-12-17T11:23:21-05:00",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ]
     },
     {
       "id": "simplify:7c4c8877-f7aa-4ed6-8084-c2056cb6ff48",
@@ -10087,7 +10477,16 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00"
+      "posted": "2026-12-17T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "PowerPoint",
+        "Tableau",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:2173f5ad-75e2-44be-af34-96e2fa906857",
@@ -10100,7 +10499,12 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00"
+      "posted": "2026-12-17T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Azure",
+        "Customer service"
+      ]
     },
     {
       "id": "simplify:c29d50be-dd12-4b90-8c79-29f69406e007",
@@ -10139,7 +10543,12 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00"
+      "posted": "2026-12-17T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Linux"
+      ]
     },
     {
       "id": "simplify:6d93b3ba-9bf4-4864-96da-53335f57d81c",
@@ -10298,7 +10707,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00"
+      "posted": "2026-12-17T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Excel",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:0ca263aa-0365-439b-8e2b-8cb351afcda8",
@@ -10360,7 +10777,16 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00"
+      "posted": "2026-12-17T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Docker",
+        "Git",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:c95b3149-7f49-44fc-995a-5563b09ade60",
@@ -10396,7 +10822,11 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00"
+      "posted": "2026-12-17T00:00:00+00:00",
+      "skills": [
+        "Data analysis",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:f7ce737f-9b53-45ae-9e59-b01f08423af0",
@@ -10421,7 +10851,11 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T23:50:08+00:00"
+      "posted": "2026-12-16T23:50:08+00:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:544a414a-676c-4613-ae7c-86fe74cbc91b",
@@ -10621,7 +11055,12 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T19:57:15+00:00"
+      "posted": "2026-12-16T19:57:15+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS"
+      ]
     },
     {
       "id": "simplify:f00d58ab-c709-4e09-ab98-8728737e9f8b",
@@ -10686,7 +11125,19 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T19:43:05+00:00"
+      "posted": "2026-12-16T19:43:05+00:00",
+      "skills": [
+        "Python",
+        "Excel",
+        "PowerPoint",
+        "Tableau",
+        "Power BI",
+        "Machine learning",
+        "Data analysis",
+        "Salesforce",
+        "Accounting",
+        "Financial modeling"
+      ]
     },
     {
       "id": "simplify:45da6521-aa8f-45c9-9b7b-488927638d7f",
@@ -10725,7 +11176,19 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T19:21:07+00:00"
+      "posted": "2026-12-16T19:21:07+00:00",
+      "skills": [
+        "Python",
+        "Excel",
+        "PowerPoint",
+        "Tableau",
+        "Power BI",
+        "Machine learning",
+        "Data analysis",
+        "Salesforce",
+        "Accounting",
+        "Financial modeling"
+      ]
     },
     {
       "id": "simplify:4f893a73-5067-40de-b21e-95ef7eb16aa6",
@@ -10786,7 +11249,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T18:01:23-05:00"
+      "posted": "2026-12-16T18:01:23-05:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:77e6d126-6390-4314-bfaf-1b5bbba76a0e",
@@ -10800,7 +11270,11 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T15:54:20+00:00"
+      "posted": "2026-12-16T15:54:20+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "simplify:b6a1f705-066b-4489-b5be-15187fbb014b",
@@ -10984,7 +11458,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
+      "posted": "2026-12-16T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:c7af9c91-0a39-45b7-8633-6de446202a6a",
@@ -11033,7 +11508,12 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
+      "posted": "2026-12-16T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:f3cf019f-2160-494f-9a4f-a778816494f0",
@@ -11096,7 +11576,14 @@
         "Data analytics"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
+      "posted": "2026-12-16T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:f920e814-514e-44e6-bb74-9609e664623b",
@@ -11235,7 +11722,11 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
+      "posted": "2026-12-16T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Linux"
+      ]
     },
     {
       "id": "simplify:da02d604-348f-4496-a2eb-16f94427a7b5",
@@ -11885,7 +12376,14 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T16:28:59+00:00"
+      "posted": "2026-12-15T16:28:59+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:instacart:8487902",
@@ -11897,7 +12395,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T16:28:46-05:00"
+      "posted": "2026-12-15T16:28:46-05:00",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:instacart:8487972",
@@ -11909,7 +12412,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T16:28:15-05:00"
+      "posted": "2026-12-15T16:28:15-05:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:42dbd7a1-2ce9-49d2-ad4a-9465ef0d9ae1",
@@ -12060,6 +12568,18 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
+      "posted": "2026-12-15T05:00:00+00:00"
+    },
+    {
+      "id": "simplify:8433a31f-8b4f-46fb-a8ac-74f63d67aa4e",
+      "company": "Tampa Bay Water",
+      "title": "Demand Management Co-op",
+      "location": "Clearwater, FL",
+      "url": "https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-26T23:53:45.222515+00:00",
       "posted": "2026-12-15T05:00:00+00:00"
     },
     {
@@ -12424,7 +12944,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T00:00:00+00:00"
+      "posted": "2026-12-15T00:00:00+00:00",
+      "skills": [
+        "HTML/CSS",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:044e35c3-8534-456b-bcc2-1d0baa6c2476",
@@ -12449,7 +12973,13 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T00:00:00+00:00"
+      "posted": "2026-12-15T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "SQL",
+        "HTML/CSS",
+        "Salesforce"
+      ]
     },
     {
       "id": "simplify:3523d2e7-4eb0-41b7-8e15-8a8f24c51b0a",
@@ -12647,7 +13177,14 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T00:00:00+00:00"
+      "posted": "2026-12-15T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "MATLAB",
+        "Tableau",
+        "Power BI"
+      ]
     },
     {
       "id": "simplify:95b7f218-fa35-4905-ae6a-8a69f61dcfd2",
@@ -12722,7 +13259,13 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-15T00:00:00+00:00"
+      "posted": "2026-12-15T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:21968b22-6b4d-4f80-882e-31988d6ef5ef",
@@ -12985,7 +13528,16 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T20:10:41+00:00"
+      "posted": "2026-12-14T20:10:41+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Git",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:873075d9-6326-4bf6-b3b9-6c1e81d608b7",
@@ -13272,7 +13824,11 @@
         "Data analytics"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T07:17:28-05:00"
+      "posted": "2026-12-14T07:17:28-05:00",
+      "skills": [
+        "Data analysis",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:2074752d-1b8d-48fd-ad70-5c0f295423ea",
@@ -13482,7 +14038,11 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "simplify:a563bc15-fdbd-43db-8c8e-f016ebd45b55",
@@ -13495,7 +14055,11 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "simplify:0661bc07-65c0-4e1a-9e19-e01b702d9d10",
@@ -13521,7 +14085,12 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Tableau",
+        "Data analysis",
+        "Market research"
+      ]
     },
     {
       "id": "simplify:148b67e9-a028-4168-8db0-04635c64dd33",
@@ -13858,7 +14427,12 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:7176271b-fd47-4350-8b25-2cf17d5dede4",
@@ -13959,7 +14533,14 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Git",
+        "Power BI"
+      ]
     },
     {
       "id": "simplify:6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
@@ -14147,7 +14728,15 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Java",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "AWS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:30532fa8-2a24-4191-8549-2d8180ed503d",
@@ -14160,7 +14749,15 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Java",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "AWS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:cf88ebcb-531d-4f6b-8030-e88a09112c4c",
@@ -14173,7 +14770,16 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "React",
+        "Node.js",
+        "AWS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:b5388497-ec9c-4b6c-8fd0-dc4d2ecc35c0",
@@ -14186,7 +14792,14 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
+      "posted": "2026-12-14T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "AWS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:1b82e455-78ee-4d3b-b666-ac3d6867ad0e",
@@ -14536,7 +15149,8 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-12-11T19:13:54-05:00"
+      "posted": "2026-12-11T19:13:54-05:00",
+      "skills": []
     },
     {
       "id": "simplify:db76f577-3644-4270-a028-cd9e695ef799",
@@ -14572,7 +15186,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-11T18:52:12-05:00"
+      "posted": "2026-12-11T18:52:12-05:00",
+      "skills": [
+        "Excel",
+        "Accounting",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:2c0e41af-87a6-4670-b8f2-94d2ebd6c83d",
@@ -15309,7 +15928,15 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-11T00:00:00+00:00"
+      "posted": "2026-12-11T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C#",
+        "SQL"
+      ]
     },
     {
       "id": "simplify:d3f7e2f0-9239-42b7-ac44-26aa40546870",
@@ -15669,7 +16296,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T17:39:59-05:00"
+      "posted": "2026-12-10T17:39:59-05:00",
+      "skills": [
+        "Accounting",
+        "Customer service"
+      ]
     },
     {
       "id": "greenhouse:waymo:8471060",
@@ -15681,7 +16312,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T17:06:38-05:00"
+      "posted": "2026-12-10T17:06:38-05:00",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:14310319-b6b8-43fb-a35c-ed6927541957",
@@ -15705,7 +16341,10 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T15:24:51-05:00"
+      "posted": "2026-12-10T15:24:51-05:00",
+      "skills": [
+        "React"
+      ]
     },
     {
       "id": "greenhouse:asana:8443383",
@@ -15717,7 +16356,10 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T15:24:47-05:00"
+      "posted": "2026-12-10T15:24:47-05:00",
+      "skills": [
+        "React"
+      ]
     },
     {
       "id": "greenhouse:asana:8443434",
@@ -15729,7 +16371,10 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T15:24:41-05:00"
+      "posted": "2026-12-10T15:24:41-05:00",
+      "skills": [
+        "React"
+      ]
     },
     {
       "id": "simplify:cebbe8f9-49eb-4bc9-a771-c746c20810b6",
@@ -15878,7 +16523,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T00:19:50-05:00"
+      "posted": "2026-12-10T00:19:50-05:00",
+      "skills": [
+        "Photoshop"
+      ]
     },
     {
       "id": "simplify:e04552c3-e7b9-4f1c-b30f-985fd4bf7839",
@@ -15928,7 +16576,12 @@
         "Communications"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T00:00:00+00:00"
+      "posted": "2026-12-10T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:942cb648-7782-4ebf-b9c4-304f9444506e",
@@ -15941,7 +16594,12 @@
         "Communications"
       ],
       "firstSeen": null,
-      "posted": "2026-12-10T00:00:00+00:00"
+      "posted": "2026-12-10T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:747a490e-a9e2-4169-88b4-80abd4e7a87e",
@@ -16766,7 +17424,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-09T14:20:17+00:00"
+      "posted": "2026-12-09T14:20:17+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "simplify:1bf642ad-e8eb-455a-a6e7-3724a6858c5b",
@@ -16977,7 +17639,11 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-09T00:00:00+00:00"
+      "posted": "2026-12-09T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:b43a6cc8-5673-4c82-ad62-a4e6bf03f3a4",
@@ -16991,7 +17657,11 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-09T00:00:00+00:00"
+      "posted": "2026-12-09T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:04ce8d37-ebea-4029-8cff-3737fc0923da",
@@ -17300,7 +17970,8 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-12-09T00:00:00+00:00"
+      "posted": "2026-12-09T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:d239ac4e-4071-4675-bb29-5213316bd462",
@@ -17364,7 +18035,14 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-09T00:00:00+00:00"
+      "posted": "2026-12-09T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:f50e3cfd-df5c-4bc2-9567-4e34542494a6",
@@ -17659,7 +18337,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T22:53:45.483000+00:00"
+      "posted": "2026-12-08T22:53:45.483000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:13f0dbeb-5789-49c5-b1ff-165ca521215e",
@@ -17708,7 +18392,14 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T19:17:46+00:00"
+      "posted": "2026-12-08T19:17:46+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "C#",
+        "Machine learning",
+        "SolidWorks"
+      ]
     },
     {
       "id": "simplify:c068686b-eb1a-4870-b76a-bb2eced6c0a9",
@@ -17721,7 +18412,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T19:16:34+00:00"
+      "posted": "2026-12-08T19:16:34+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "C#",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:3a2ef4e9-1761-48ff-91d2-fcc41c10a567",
@@ -17809,7 +18506,16 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T15:03:59+00:00"
+      "posted": "2026-12-08T15:03:59+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Git",
+        "Statistics",
+        "Machine learning",
+        "Financial modeling"
+      ]
     },
     {
       "id": "greenhouse:waymo:8464008",
@@ -17821,7 +18527,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T15:02:42-05:00"
+      "posted": "2026-12-08T15:02:42-05:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:fbf49932-4366-4e85-88d8-1deca0411ab4",
@@ -17921,7 +18632,15 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T08:57:31-05:00"
+      "posted": "2026-12-08T08:57:31-05:00",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Excel",
+        "PowerPoint",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:mongodb:8462946",
@@ -17933,7 +18652,14 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T08:56:16-05:00"
+      "posted": "2026-12-08T08:56:16-05:00",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "greenhouse:mongodb:8462940",
@@ -17946,7 +18672,12 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T08:54:38-05:00"
+      "posted": "2026-12-08T08:54:38-05:00",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ]
     },
     {
       "id": "simplify:cd797ced-deca-40cd-9c0e-49e02e9722c6",
@@ -18094,7 +18825,10 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T00:00:00+00:00"
+      "posted": "2026-12-08T00:00:00+00:00",
+      "skills": [
+        "HTML/CSS"
+      ]
     },
     {
       "id": "simplify:2949444c-eaf0-4b96-acf7-3ebb615fe164",
@@ -18119,7 +18853,16 @@
         "Data engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T00:00:00+00:00"
+      "posted": "2026-12-08T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "R",
+        "Linux",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:b0252b6d-778d-4cdb-97fd-2e8ea69a9596",
@@ -18182,7 +18925,11 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T00:00:00+00:00"
+      "posted": "2026-12-08T00:00:00+00:00",
+      "skills": [
+        "Data analysis",
+        "Market research"
+      ]
     },
     {
       "id": "simplify:cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
@@ -18270,7 +19017,13 @@
         "Quantitative finance"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T00:00:00+00:00"
+      "posted": "2026-12-08T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:f4f860b3-a872-4010-a86f-f3cfc1778417",
@@ -18332,7 +19085,15 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-08T00:00:00+00:00"
+      "posted": "2026-12-08T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "PowerPoint",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:a6041d81-7399-4bcf-9d31-70bb0e2e6228",
@@ -18493,7 +19254,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-07T22:39:22+00:00"
+      "posted": "2026-12-07T22:39:22+00:00",
+      "skills": [
+        "Python",
+        "AWS",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9",
@@ -18604,7 +19370,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-07T15:00:03-05:00"
+      "posted": "2026-12-07T15:00:03-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:duolingo:8974212002",
@@ -18616,7 +19383,8 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-12-07T15:00:03-05:00"
+      "posted": "2026-12-07T15:00:03-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:duolingo:8974248002",
@@ -18628,7 +19396,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-07T15:00:02-05:00"
+      "posted": "2026-12-07T15:00:02-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:pinterest:8443043",
@@ -18641,7 +19410,14 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-07T12:07:52-05:00"
+      "posted": "2026-12-07T12:07:52-05:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "simplify:2f6f4ddf-a349-4287-bb0e-7b89c460bd8e",
@@ -18830,7 +19606,11 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-07T00:00:00+00:00"
+      "posted": "2026-12-07T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "Power BI"
+      ]
     },
     {
       "id": "simplify:d8dffbf5-63e0-4dd1-9b31-9bce8cb69797",
@@ -19305,7 +20085,13 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-06T00:00:00+00:00"
+      "posted": "2026-12-06T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
@@ -19671,7 +20457,16 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-04T20:27:45+00:00"
+      "posted": "2026-12-04T20:27:45+00:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "Statistics",
+        "Data analysis",
+        "Google Analytics"
+      ]
     },
     {
       "id": "simplify:08ce2f7b-0219-436d-a44b-ac5d5df33ca4",
@@ -19794,7 +20589,15 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-04T15:06:46+00:00"
+      "posted": "2026-12-04T15:06:46+00:00",
+      "skills": [
+        "Python",
+        "Git",
+        "Excel",
+        "Power BI",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:bf8f3e5d-9739-46a8-9429-6ddda5c16645",
@@ -19954,7 +20757,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-12-04T00:00:00+00:00"
+      "posted": "2026-12-04T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:13deec22-62db-4b11-acc6-91cc61cf63fc",
@@ -20331,7 +21141,8 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-04T00:00:00+00:00"
+      "posted": "2026-12-04T00:00:00+00:00",
+      "skills": []
     },
     {
       "id": "simplify:5ee746ec-2bcb-4c2b-85b0-4a1babcb4ef9",
@@ -20654,7 +21465,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-03T14:21:55+00:00"
+      "posted": "2026-12-03T14:21:55+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "simplify:cb8f485a-9a60-4aec-b3d1-e0c649be1d73",
@@ -21625,7 +22440,10 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-12-02T00:00:00+00:00"
+      "posted": "2026-12-02T00:00:00+00:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea",
@@ -21807,7 +22625,14 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-02T00:00:00+00:00"
+      "posted": "2026-12-02T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Azure",
+        "Git",
+        "Power BI"
+      ]
     },
     {
       "id": "simplify:92466f0e-11bb-454e-998a-52ca5577ad7d",
@@ -22242,7 +23067,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T20:26:51-05:00"
+      "posted": "2026-12-01T20:26:51-05:00",
+      "skills": []
     },
     {
       "id": "simplify:46fa0b0a-8927-47bf-93da-e5e524742c76",
@@ -22330,7 +23156,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T12:30:00-05:00"
+      "posted": "2026-12-01T12:30:00-05:00",
+      "skills": [
+        "Excel",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:airbnb:8431597",
@@ -22342,7 +23172,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T12:12:22-05:00"
+      "posted": "2026-12-01T12:12:22-05:00",
+      "skills": []
     },
     {
       "id": "simplify:262b80d8-2327-414d-acca-19c0a99325c7",
@@ -22393,7 +23224,8 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T11:01:38+00:00"
+      "posted": "2026-12-01T11:01:38+00:00",
+      "skills": []
     },
     {
       "id": "simplify:ffb89946-a69b-44d2-9a2e-70a20c4af016",
@@ -22465,7 +23297,10 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8421891",
@@ -22477,7 +23312,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8412429",
@@ -22489,7 +23325,10 @@
         "Communications"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Adobe Creative Suite"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8412547",
@@ -22501,7 +23340,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8415762",
@@ -22513,7 +23357,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8421830",
@@ -22525,7 +23370,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8430292",
@@ -22537,7 +23387,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8383312",
@@ -22549,7 +23400,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Python",
+        "Google Cloud"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8421861",
@@ -22561,7 +23416,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8417792",
@@ -22573,7 +23433,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8415840",
@@ -22585,7 +23446,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8417835",
@@ -22598,7 +23460,11 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Excel",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8417892",
@@ -22610,7 +23476,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00"
+      "posted": "2026-12-01T03:00:35-05:00",
+      "skills": [
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8417735",
@@ -22622,7 +23491,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:34-05:00"
+      "posted": "2026-12-01T03:00:34-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8421058",
@@ -22634,7 +23504,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:34-05:00"
+      "posted": "2026-12-01T03:00:34-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8383411",
@@ -22646,7 +23517,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:34-05:00"
+      "posted": "2026-12-01T03:00:34-05:00",
+      "skills": [
+        "Python",
+        "Google Cloud"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8422091",
@@ -22658,7 +23533,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T03:00:33-05:00"
+      "posted": "2026-12-01T03:00:33-05:00",
+      "skills": []
     },
     {
       "id": "simplify:764cf40b-f340-4e08-b750-522b43d29670",
@@ -22683,7 +23559,10 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T02:45:00-05:00"
+      "posted": "2026-12-01T02:45:00-05:00",
+      "skills": [
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:1c0d6e08-4a37-45bd-8dc9-440e30f2e8a2",
@@ -22721,7 +23600,12 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T00:00:00+00:00"
+      "posted": "2026-12-01T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:cc6b1096-954a-4ade-8be3-ff4be76454f0",
@@ -22819,7 +23703,18 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T00:00:00+00:00"
+      "posted": "2026-12-01T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "AWS",
+        "Google Cloud",
+        "Git",
+        "Excel",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:3936edfa-1c72-4add-97a4-971f7be1c637",
@@ -22919,7 +23814,17 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-12-01T00:00:00+00:00"
+      "posted": "2026-12-01T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Excel",
+        "PowerPoint",
+        "Power BI",
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:c3c4633b-4ed0-4909-b215-f1f701843bcf",
@@ -23442,7 +24347,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-11-30T21:31:15.604000+00:00"
+      "posted": "2026-11-30T21:31:15.604000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:6164999a-50b1-4fb7-ab68-840a19ac376f",
@@ -23529,7 +24441,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-30T13:04:33-05:00"
+      "posted": "2026-11-30T13:04:33-05:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:waymo:8414710",
@@ -23541,7 +24457,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-30T12:57:27-05:00"
+      "posted": "2026-11-30T12:57:27-05:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:datadog:8288916",
@@ -23553,7 +24473,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-30T10:23:01-05:00"
+      "posted": "2026-11-30T10:23:01-05:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:e84c9944-c428-4580-a943-cb580209929f",
@@ -23805,7 +24728,12 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
+      "posted": "2026-11-30T00:00:00+00:00",
+      "skills": [
+        "Statistics",
+        "Data analysis",
+        "Customer service"
+      ]
     },
     {
       "id": "simplify:6c92e3ee-d224-4302-abed-5a2e6e53c477",
@@ -23869,7 +24797,15 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
+      "posted": "2026-11-30T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:998a2321-93cb-45d3-b32c-7892ecd825c0",
@@ -24703,7 +25639,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-25T15:22:13-05:00"
+      "posted": "2026-11-25T15:22:13-05:00",
+      "skills": [
+        "Python",
+        "AWS"
+      ]
     },
     {
       "id": "greenhouse:waymo:8415223",
@@ -24715,7 +25655,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-25T12:25:05-05:00"
+      "posted": "2026-11-25T12:25:05-05:00",
+      "skills": [
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:bc9756cd-5851-45b0-a46f-cdb537120839",
@@ -25010,7 +25954,13 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-11-25T00:00:00+00:00"
+      "posted": "2026-11-25T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Data analysis",
+        "Market research"
+      ]
     },
     {
       "id": "simplify:08f26071-b47d-4089-95dc-c6a08d42499a",
@@ -26827,7 +27777,11 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-11-20T23:15:03.935000+00:00"
+      "posted": "2026-11-20T23:15:03.935000+00:00",
+      "skills": [
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:192ba968-3d72-423f-9d1f-cbb260924aec",
@@ -27152,7 +28106,10 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-11-20T11:38:15-05:00"
+      "posted": "2026-11-20T11:38:15-05:00",
+      "skills": [
+        "Excel"
+      ]
     },
     {
       "id": "simplify:51721c6e-7373-4e16-8508-6d390c350eb6",
@@ -27737,7 +28694,12 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-11-20T00:00:00+00:00"
+      "posted": "2026-11-20T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "HTML/CSS",
+        "SEO"
+      ]
     },
     {
       "id": "simplify:c2f429c5-f9e2-4bd9-921c-2996bbc05b86",
@@ -27800,7 +28762,18 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-11-20T00:00:00+00:00"
+      "posted": "2026-11-20T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "PowerPoint",
+        "Power BI",
+        "Statistics",
+        "Data analysis",
+        "Market research",
+        "Salesforce",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:c4789610-8d62-4348-8bfe-4437a419921e",
@@ -28342,7 +29315,13 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-11-19T00:00:00+00:00"
+      "posted": "2026-11-19T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "Git"
+      ]
     },
     {
       "id": "simplify:997560e4-6959-458f-b916-d03dfd783ff3",
@@ -28749,7 +29728,10 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-18T14:37:03-05:00"
+      "posted": "2026-11-18T14:37:03-05:00",
+      "skills": [
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:airbnb:8376045",
@@ -28761,7 +29743,11 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-11-18T12:41:29-05:00"
+      "posted": "2026-11-18T12:41:29-05:00",
+      "skills": [
+        "Copywriting",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:e7dcd505-2d1c-4e95-8afb-68a14ae0ad14",
@@ -28997,7 +29983,12 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-11-18T00:00:00+00:00"
+      "posted": "2026-11-18T00:00:00+00:00",
+      "skills": [
+        "Machine learning",
+        "Data analysis",
+        "Market research"
+      ]
     },
     {
       "id": "simplify:cf9aa52c-1827-49f3-89d2-fe905ccfb66f",
@@ -29618,7 +30609,10 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-11-17T06:21:03-05:00"
+      "posted": "2026-11-17T06:21:03-05:00",
+      "skills": [
+        "Data analysis"
+      ]
     },
     {
       "id": "lever:zoox:6a2a0d85-f466-4177-8236-eac6e2df2e93",
@@ -29630,7 +30624,11 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-11-17T01:59:51.036000+00:00"
+      "posted": "2026-11-17T01:59:51.036000+00:00",
+      "skills": [
+        "Machine learning",
+        "Figma"
+      ]
     },
     {
       "id": "simplify:14cf296e-5ae4-4ed9-af34-b633a9f68b7d",
@@ -29752,7 +30750,19 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-11-17T00:00:00+00:00"
+      "posted": "2026-11-17T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "HTML/CSS",
+        "React",
+        "Node.js",
+        "Docker",
+        "Git"
+      ]
     },
     {
       "id": "simplify:441a79ab-2aca-4ab8-899e-8cc4f757947d",
@@ -30358,7 +31368,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-11-16T00:00:00+00:00"
+      "posted": "2026-11-16T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "HTML/CSS",
+        "Figma",
+        "Adobe Creative Suite"
+      ]
     },
     {
       "id": "simplify:db99c8d7-60dd-4823-b00f-c3e8815c3bc8",
@@ -30694,7 +31710,13 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-11-15T13:04:43+00:00"
+      "posted": "2026-11-15T13:04:43+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "HTML/CSS",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:fa9064c0-0265-467b-a7af-df004ecb9b94",
@@ -31049,7 +32071,8 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-11-13T16:14:12-05:00"
+      "posted": "2026-11-13T16:14:12-05:00",
+      "skills": []
     },
     {
       "id": "simplify:5ebaa680-c871-426b-ac53-1df3207254df",
@@ -31122,7 +32145,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-13T00:09:39.265000+00:00"
+      "posted": "2026-11-13T00:09:39.265000+00:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:380d6f38-7127-4d0c-a076-883abe2a4254",
@@ -31395,7 +32421,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-11-12T20:45:48.041000+00:00"
+      "posted": "2026-11-12T20:45:48.041000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:06f7bdd0-e5fe-4c35-a2d4-b3e9af17f432",
@@ -31420,7 +32453,15 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-12T19:19:06.708000+00:00"
+      "posted": "2026-11-12T19:19:06.708000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:4e1cfabf-de23-45ca-b706-8e2f202b62e8",
@@ -31445,7 +32486,11 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-11-12T18:58:54.443000+00:00"
+      "posted": "2026-11-12T18:58:54.443000+00:00",
+      "skills": [
+        "Machine learning",
+        "Figma"
+      ]
     },
     {
       "id": "simplify:b93c8f86-a564-4e72-9fa9-39d5a5329901",
@@ -31496,7 +32541,15 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-11-12T14:42:59-05:00"
+      "posted": "2026-11-12T14:42:59-05:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:e3e929ab-e394-4415-9e80-2b0eba7fbeea",
@@ -32175,7 +33228,11 @@
         "Communications"
       ],
       "firstSeen": null,
-      "posted": "2026-11-11T10:34:30-05:00"
+      "posted": "2026-11-11T10:34:30-05:00",
+      "skills": [
+        "Excel",
+        "Project management"
+      ]
     },
     {
       "id": "greenhouse:airbnb:8376124",
@@ -32187,7 +33244,8 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-11-11T10:34:20-05:00"
+      "posted": "2026-11-11T10:34:20-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:airbnb:8372325",
@@ -32199,7 +33257,8 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-11-11T10:34:18-05:00"
+      "posted": "2026-11-11T10:34:18-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:airbnb:8372095",
@@ -32211,7 +33270,8 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-11-11T10:34:15-05:00"
+      "posted": "2026-11-11T10:34:15-05:00",
+      "skills": []
     },
     {
       "id": "simplify:cc8216f4-5899-4120-a588-e19994b5c98a",
@@ -32747,7 +33807,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-10T21:25:49-05:00"
+      "posted": "2026-11-10T21:25:49-05:00",
+      "skills": []
     },
     {
       "id": "simplify:1f18c71e-2b0b-4f32-935e-e71860447d74",
@@ -32797,7 +33858,12 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-11-10T19:08:59.709+00:00"
+      "posted": "2026-11-10T19:08:59.709+00:00",
+      "skills": [
+        "JavaScript",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:brex:8936631002",
@@ -32809,7 +33875,17 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-11-10T17:23:06-05:00"
+      "posted": "2026-11-10T17:23:06-05:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis",
+        "Salesforce",
+        "Accounting"
+      ]
     },
     {
       "id": "lever:palantir:eb496d6a-a960-43d3-a09b-e3843052f54e",
@@ -32821,7 +33897,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-10T16:40:40.747000+00:00"
+      "posted": "2026-11-10T16:40:40.747000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "TypeScript"
+      ]
     },
     {
       "id": "simplify:348e894b-d90b-42cd-85d5-3225f329f698",
@@ -33452,7 +34533,13 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-09T14:47:56-05:00"
+      "posted": "2026-11-09T14:47:56-05:00",
+      "skills": [
+        "Python",
+        "Java",
+        "SQL",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:f5a065b7-d9d0-4883-bfa5-ef1dbbae531e",
@@ -33775,7 +34862,15 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-07T00:27:55.431000+00:00"
+      "posted": "2026-11-07T00:27:55.431000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Tableau",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "lever:zoox:fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
@@ -33787,7 +34882,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-07T00:20:36.768000+00:00"
+      "posted": "2026-11-07T00:20:36.768000+00:00",
+      "skills": [
+        "Excel",
+        "Data analysis",
+        "Project management"
+      ]
     },
     {
       "id": "lever:zoox:614f35d6-a415-4f44-be38-cb38877df1db",
@@ -33799,7 +34899,14 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-07T00:13:23.740000+00:00"
+      "posted": "2026-11-07T00:13:23.740000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:4f60dc05-433a-4dca-a3fc-b606e679ccb7",
@@ -33997,7 +35104,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T23:14:17.184000+00:00"
+      "posted": "2026-11-06T23:14:17.184000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:e33aa1d6-a247-4d85-88bb-0e5ab82df7d5",
@@ -34124,7 +35239,11 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T18:42:11.019+00:00"
+      "posted": "2026-11-06T18:42:11.019+00:00",
+      "skills": [
+        "TypeScript",
+        "React"
+      ]
     },
     {
       "id": "ashby:notion:27090d0f-07d3-419b-adaa-837b5e22f947",
@@ -34136,7 +35255,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T18:41:27.009+00:00"
+      "posted": "2026-11-06T18:41:27.009+00:00",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "React"
+      ]
     },
     {
       "id": "greenhouse:waymo:8351210",
@@ -34148,7 +35272,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T15:59:41-05:00"
+      "posted": "2026-11-06T15:59:41-05:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:64f0c82b-f660-4b18-87f3-9dcbb33d8a48",
@@ -34174,7 +35302,12 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T15:38:36+00:00"
+      "posted": "2026-11-06T15:38:36+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:7a83f725-2668-448f-9d0f-dba4070b39e8",
@@ -34285,7 +35418,14 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T13:45:51-05:00"
+      "posted": "2026-11-06T13:45:51-05:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "MATLAB",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:1d7de898-e1e1-409c-8957-3e5e390d8340",
@@ -34309,7 +35449,13 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T10:43:19-05:00"
+      "posted": "2026-11-06T10:43:19-05:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:2416143a-d182-47ca-9121-739744610d0a",
@@ -34334,7 +35480,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T09:29:43-05:00"
+      "posted": "2026-11-06T09:29:43-05:00",
+      "skills": [
+        "Python",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:waymo:8350832",
@@ -34346,7 +35496,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T09:21:23-05:00"
+      "posted": "2026-11-06T09:21:23-05:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL"
+      ]
     },
     {
       "id": "greenhouse:point72:8878966002",
@@ -34358,7 +35513,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T08:40:57-05:00"
+      "posted": "2026-11-06T08:40:57-05:00",
+      "skills": []
     },
     {
       "id": "simplify:3f224394-3ff7-43ca-b818-aaf74ddf32fb",
@@ -34382,7 +35538,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T04:58:09-05:00"
+      "posted": "2026-11-06T04:58:09-05:00",
+      "skills": [
+        "Excel",
+        "Data analysis",
+        "Project management"
+      ]
     },
     {
       "id": "greenhouse:point72:8932943002",
@@ -34394,7 +35555,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-06T04:33:41-05:00"
+      "posted": "2026-11-06T04:33:41-05:00",
+      "skills": []
     },
     {
       "id": "simplify:03bd77d2-3d33-47c7-93cd-c8cc83b1d94f",
@@ -34780,7 +35942,10 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-11-05T18:57:43-05:00"
+      "posted": "2026-11-05T18:57:43-05:00",
+      "skills": [
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:stripe:8332681",
@@ -34792,7 +35957,10 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-11-05T18:57:20-05:00"
+      "posted": "2026-11-05T18:57:20-05:00",
+      "skills": [
+        "Figma"
+      ]
     },
     {
       "id": "lever:palantir:40840cef-bbd7-4557-bb21-cbdcf4be616e",
@@ -34805,7 +35973,13 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-05T18:34:04.843000+00:00"
+      "posted": "2026-11-05T18:34:04.843000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
@@ -34818,7 +35992,13 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-05T18:29:35.363000+00:00"
+      "posted": "2026-11-05T18:29:35.363000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++"
+      ]
     },
     {
       "id": "simplify:ea3438f3-8fd2-4411-9e4e-79d1849a8310",
@@ -35465,7 +36645,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-04T20:41:30.986000+00:00"
+      "posted": "2026-11-04T20:41:30.986000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "TypeScript"
+      ]
     },
     {
       "id": "lever:palantir:45e4617d-d658-4b30-8dc9-378ca84a027a",
@@ -35477,7 +36662,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-11-04T20:38:35.114000+00:00"
+      "posted": "2026-11-04T20:38:35.114000+00:00",
+      "skills": [
+        "Python",
+        "Java"
+      ]
     },
     {
       "id": "simplify:3bb4fff0-d717-4d88-8569-a649bc5534b3",
@@ -35650,7 +36839,15 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-11-04T00:00:00+00:00"
+      "posted": "2026-11-04T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Power BI",
+        "Statistics",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:84be8de0-2299-47e9-bf47-ca06db9e2c13",
@@ -36185,7 +37382,12 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-11-03T00:00:00+00:00"
+      "posted": "2026-11-03T00:00:00+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:386eea05-38ba-4027-a00c-db6142e6b382",
@@ -36384,7 +37586,10 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-11-02T23:49:25+00:00"
+      "posted": "2026-11-02T23:49:25+00:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:5cbbef3c-c5a1-47a0-9772-22bb958a3000",
@@ -36523,7 +37728,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-02T19:46:32.764000+00:00"
+      "posted": "2026-11-02T19:46:32.764000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:7274511d-039e-4c72-8752-a5ed8b0d3a57",
@@ -36548,7 +37758,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-02T18:28:35.650000+00:00"
+      "posted": "2026-11-02T18:28:35.650000+00:00",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "lever:zoox:0accbf9e-9b09-4733-b495-fb6dce13ba62",
@@ -36560,7 +37775,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-11-02T18:22:48.579000+00:00"
+      "posted": "2026-11-02T18:22:48.579000+00:00",
+      "skills": [
+        "Python",
+        "MATLAB",
+        "Machine learning"
+      ]
     },
     {
       "id": "lever:zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded",
@@ -36572,7 +37792,13 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-11-02T18:17:36.628000+00:00"
+      "posted": "2026-11-02T18:17:36.628000+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:bacd854c-f3b3-40b9-b7b1-a0511c2e41b2",
@@ -36648,7 +37874,17 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-11-02T13:43:29+00:00"
+      "posted": "2026-11-02T13:43:29+00:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "HTML/CSS",
+        "React",
+        "AWS",
+        "Git",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:dabca611-fa12-4b6e-9215-8952a2c58c16",
@@ -36946,7 +38182,10 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-10-31T00:15:34.399000+00:00"
+      "posted": "2026-10-31T00:15:34.399000+00:00",
+      "skills": [
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:69baa2b9-a852-4406-8a9e-db81c576d34e",
@@ -36970,7 +38209,13 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T23:06:05.895000+00:00"
+      "posted": "2026-10-30T23:06:05.895000+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Git",
+        "Machine learning"
+      ]
     },
     {
       "id": "lever:zoox:88f6cb68-1534-44af-80db-10e43c203520",
@@ -36982,7 +38227,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T22:54:57.859000+00:00"
+      "posted": "2026-10-30T22:54:57.859000+00:00",
+      "skills": [
+        "Java",
+        "C++",
+        "Git",
+        "Linux",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:f3ea53ba-e5c9-4206-8d4c-5aa29ea06ebd",
@@ -37092,7 +38344,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T22:36:55.529000+00:00"
+      "posted": "2026-10-30T22:36:55.529000+00:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:e1161c74-23ae-4b54-95e6-d165653358e8",
@@ -37215,7 +38472,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T16:19:59-04:00"
+      "posted": "2026-10-30T16:19:59-04:00",
+      "skills": [
+        "Python"
+      ]
     },
     {
       "id": "simplify:3e1eb658-735d-4768-9b73-ba22a1206ce2",
@@ -37239,7 +38499,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T12:19:28-04:00"
+      "posted": "2026-10-30T12:19:28-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:stripe:8333074",
@@ -37251,7 +38515,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T12:19:26-04:00"
+      "posted": "2026-10-30T12:19:26-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:stripe:8328664",
@@ -37263,7 +38531,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T12:19:24-04:00"
+      "posted": "2026-10-30T12:19:24-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:stripe:8333122",
@@ -37275,7 +38547,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T12:19:21-04:00"
+      "posted": "2026-10-30T12:19:21-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:ac27249b-0f36-44ff-a07c-513168c4e98b",
@@ -37452,7 +38728,14 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T00:00:00+00:00"
+      "posted": "2026-10-30T00:00:00+00:00",
+      "skills": [
+        "Java",
+        "TypeScript",
+        "C#",
+        "HTML/CSS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:b415eac7-ec25-4ef5-81f2-d6d982e79b2a",
@@ -37465,7 +38748,14 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-10-30T00:00:00+00:00"
+      "posted": "2026-10-30T00:00:00+00:00",
+      "skills": [
+        "Java",
+        "TypeScript",
+        "C#",
+        "HTML/CSS",
+        "Git"
+      ]
     },
     {
       "id": "simplify:02e22e65-de2c-4f9c-961a-087373b3ff41",
@@ -37757,7 +39047,8 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-10-29T11:42:31-04:00"
+      "posted": "2026-10-29T11:42:31-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:cloudflare:8332008",
@@ -37769,7 +39060,8 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-10-29T11:41:52-04:00"
+      "posted": "2026-10-29T11:41:52-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:cloudflare:8274790",
@@ -37781,7 +39073,8 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-10-29T11:41:37-04:00"
+      "posted": "2026-10-29T11:41:37-04:00",
+      "skills": []
     },
     {
       "id": "simplify:89b4d48a-3689-4e23-8350-566ba889a659",
@@ -37833,7 +39126,13 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-10-29T00:00:00+00:00"
+      "posted": "2026-10-29T00:00:00+00:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:ead75aa9-984d-4541-9ae4-b274528493c0",
@@ -38247,7 +39546,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-28T20:08:03-04:00"
+      "posted": "2026-10-28T20:08:03-04:00",
+      "skills": [
+        "AWS",
+        "Linux",
+        "Figma"
+      ]
     },
     {
       "id": "simplify:e5c6239c-4f2c-4a51-aa89-0b1bcdfde1d1",
@@ -38904,7 +40208,12 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-27T12:19:18-04:00"
+      "posted": "2026-10-27T12:19:18-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:9f53c835-37e0-454c-9b71-662641264345",
@@ -39947,7 +41256,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-23T20:36:01-04:00"
+      "posted": "2026-10-23T20:36:01-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL"
+      ]
     },
     {
       "id": "simplify:2cbf62c3-9af9-40c5-bada-3f3cc7eeae8e",
@@ -40127,7 +41441,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-23T15:55:17-04:00"
+      "posted": "2026-10-23T15:55:17-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:846e81bd-3e27-4c74-a7bb-274584c78e52",
@@ -40188,7 +41506,17 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-23T08:36:49-04:00"
+      "posted": "2026-10-23T08:36:49-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "Node.js",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ]
     },
     {
       "id": "simplify:2c21f399-8e2e-449c-84e9-1d5eb6369068",
@@ -41133,7 +42461,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-22T21:37:49.924000+00:00"
+      "posted": "2026-10-22T21:37:49.924000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:waymo:8306779",
@@ -41145,7 +42480,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-22T16:34:46-04:00"
+      "posted": "2026-10-22T16:34:46-04:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:waymo:8306867",
@@ -41157,7 +42495,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-22T16:33:13-04:00"
+      "posted": "2026-10-22T16:33:13-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:waymo:8306841",
@@ -41169,7 +42511,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-22T16:30:33-04:00"
+      "posted": "2026-10-22T16:30:33-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:425e9671-d352-42d8-91da-780e54b97ebb",
@@ -41193,7 +42539,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-22T15:18:02-04:00"
+      "posted": "2026-10-22T15:18:02-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:twitch:8886748002",
@@ -41205,7 +42552,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-22T15:17:18-04:00"
+      "posted": "2026-10-22T15:17:18-04:00",
+      "skills": []
     },
     {
       "id": "simplify:45a33390-e3d3-4475-8ae9-1e37c162103a",
@@ -42448,7 +43796,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T23:50:13.100000+00:00"
+      "posted": "2026-10-19T23:50:13.100000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:da774f81-c98c-4dcf-9b9c-949fd7d90a13",
@@ -42460,7 +43813,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T23:47:38.809000+00:00"
+      "posted": "2026-10-19T23:47:38.809000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "simplify:9a83a82e-0789-4e56-8944-40f3428f8630",
@@ -42709,7 +44067,13 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T19:25:49+00:00"
+      "posted": "2026-10-19T19:25:49+00:00",
+      "skills": [
+        "Java",
+        "JavaScript",
+        "C#",
+        "SQL"
+      ]
     },
     {
       "id": "greenhouse:waymo:8301854",
@@ -42721,7 +44085,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T16:34:41-04:00"
+      "posted": "2026-10-19T16:34:41-04:00",
+      "skills": [
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:waymo:8283558",
@@ -42733,7 +44101,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T16:24:47-04:00"
+      "posted": "2026-10-19T16:24:47-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:b5bb6e1a-1206-4c9a-aea9-5df782a0e67c",
@@ -42771,7 +44144,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T12:01:48-04:00"
+      "posted": "2026-10-19T12:01:48-04:00",
+      "skills": [
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:waymo:8292367",
@@ -42783,7 +44160,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T11:58:23-04:00"
+      "posted": "2026-10-19T11:58:23-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:waymo:8289816",
@@ -42795,7 +44176,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-19T11:56:12-04:00"
+      "posted": "2026-10-19T11:56:12-04:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:0cfcf23a-672d-4610-a2dd-1ff58a6ffea3",
@@ -43632,7 +45016,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-10-15T16:00:01-04:00"
+      "posted": "2026-10-15T16:00:01-04:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:43a55f5c-b38e-4c74-a8e9-0aa4b95370c7",
@@ -43669,7 +45060,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-15T12:20:24-04:00"
+      "posted": "2026-10-15T12:20:24-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:4018c996-76c1-412f-94d7-512a33bcce8e",
@@ -43947,7 +45342,17 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-10-15T00:00:00+00:00"
+      "posted": "2026-10-15T00:00:00+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "SQL",
+        "HTML/CSS",
+        "React",
+        "Node.js",
+        "Git",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:c2c87441-213a-4592-9b16-3b322ab853a7",
@@ -44246,7 +45651,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-14T10:20:41-04:00"
+      "posted": "2026-10-14T10:20:41-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Git",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:point72:8885715002",
@@ -44258,7 +45671,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-14T10:19:56-04:00"
+      "posted": "2026-10-14T10:19:56-04:00",
+      "skills": [
+        "Project management"
+      ]
     },
     {
       "id": "greenhouse:point72:8885693002",
@@ -44270,7 +45686,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-14T10:19:03-04:00"
+      "posted": "2026-10-14T10:19:03-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:point72:8885299002",
@@ -44282,7 +45699,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-10-14T10:13:20-04:00"
+      "posted": "2026-10-14T10:13:20-04:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:22830755-c5a1-4259-baed-bbd862daa791",
@@ -45037,7 +46461,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-13T17:16:06-04:00"
+      "posted": "2026-10-13T17:16:06-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:625c7e2c-e13b-460f-9730-12a155fa8639",
@@ -45961,7 +47390,8 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-10-09T19:07:09-04:00"
+      "posted": "2026-10-09T19:07:09-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:affirm:8011375003",
@@ -45973,7 +47403,15 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-09T17:47:29-04:00"
+      "posted": "2026-10-09T17:47:29-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "React",
+        "AWS"
+      ]
     },
     {
       "id": "simplify:d727438a-4b85-414c-ac96-678d4eddeb40",
@@ -46034,7 +47472,8 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-10-09T12:51:20-04:00"
+      "posted": "2026-10-09T12:51:20-04:00",
+      "skills": []
     },
     {
       "id": "simplify:d6e1c8d2-0097-46cd-b28e-71210e3b79c8",
@@ -46467,7 +47906,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-08T15:53:38-04:00"
+      "posted": "2026-10-08T15:53:38-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:waymo:8262154",
@@ -46479,7 +47922,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-08T14:41:58-04:00"
+      "posted": "2026-10-08T14:41:58-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:06c059c8-97ea-4a18-89f3-647a18372e06",
@@ -46529,7 +47976,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-10-08T12:06:41-04:00"
+      "posted": "2026-10-08T12:06:41-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:roblox:8242621",
@@ -46541,7 +47995,13 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-08T12:04:59-04:00"
+      "posted": "2026-10-08T12:04:59-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:66fcf084-7f7c-43ed-8947-83179031963c",
@@ -47097,7 +48557,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-07T00:37:15-04:00"
+      "posted": "2026-10-07T00:37:15-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:aabefc1e-0371-47db-9e90-a6428f01409b",
@@ -47465,7 +48929,13 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-06T16:01:21-04:00"
+      "posted": "2026-10-06T16:01:21-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:ff8fadb8-1a36-463a-9258-da2a9fe79a54",
@@ -47955,7 +49425,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-05T22:42:06-04:00"
+      "posted": "2026-10-05T22:42:06-04:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "Statistics"
+      ]
     },
     {
       "id": "greenhouse:cloudflare:8245211",
@@ -47967,7 +49444,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-05T22:40:05-04:00"
+      "posted": "2026-10-05T22:40:05-04:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:0ad37279-28ce-48aa-b70d-05e648b432ea",
@@ -48188,7 +49672,13 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-05T15:44:22-04:00"
+      "posted": "2026-10-05T15:44:22-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:a7afcfbb-bdfc-4af2-ac90-b2603e5cafb7",
@@ -48225,7 +49715,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-05T13:58:07-04:00"
+      "posted": "2026-10-05T13:58:07-04:00",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8244922",
@@ -48237,7 +49732,14 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-05T13:31:33-04:00"
+      "posted": "2026-10-05T13:31:33-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:95c1d1a0-3fe5-4666-a8b9-fd45c3237c63",
@@ -48705,7 +50207,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-02T17:54:11-04:00"
+      "posted": "2026-10-02T17:54:11-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:lyft:8862215002",
@@ -48717,7 +50220,13 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-02T15:58:27-04:00"
+      "posted": "2026-10-02T15:58:27-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Power BI"
+      ]
     },
     {
       "id": "greenhouse:waymo:8243732",
@@ -48729,7 +50238,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-10-02T15:28:49-04:00"
+      "posted": "2026-10-02T15:28:49-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:4200fef6-f177-438c-aaf7-eb7c087f048b",
@@ -48753,7 +50266,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-02T10:39:23-04:00"
+      "posted": "2026-10-02T10:39:23-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:databricks:8863328002",
@@ -48765,7 +50283,11 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2026-10-02T10:38:23-04:00"
+      "posted": "2026-10-02T10:38:23-04:00",
+      "skills": [
+        "Python",
+        "SQL"
+      ]
     },
     {
       "id": "simplify:d61fe354-e973-468f-a604-afbdac6662d2",
@@ -49358,7 +50880,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:03:29-04:00"
+      "posted": "2026-10-01T13:03:29-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8138039",
@@ -49370,7 +50900,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:03:18-04:00"
+      "posted": "2026-10-01T13:03:18-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8214745",
@@ -49382,7 +50920,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:02:55-04:00"
+      "posted": "2026-10-01T13:02:55-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8214757",
@@ -49394,7 +50937,14 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:02:46-04:00"
+      "posted": "2026-10-01T13:02:46-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8138090",
@@ -49406,7 +50956,14 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:02:05-04:00"
+      "posted": "2026-10-01T13:02:05-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8138097",
@@ -49418,7 +50975,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:01:42-04:00"
+      "posted": "2026-10-01T13:01:42-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8140140",
@@ -49430,7 +50994,15 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:01:32-04:00"
+      "posted": "2026-10-01T13:01:32-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8140169",
@@ -49442,7 +51014,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:01:12-04:00"
+      "posted": "2026-10-01T13:01:12-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:pinterest:8140217",
@@ -49455,7 +51034,14 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T13:00:52-04:00"
+      "posted": "2026-10-01T13:00:52-04:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Statistics",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:waymo:8243556",
@@ -49467,7 +51053,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-10-01T11:38:02-04:00"
+      "posted": "2026-10-01T11:38:02-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL"
+      ]
     },
     {
       "id": "simplify:7f4eeec4-3a57-4a6a-baac-95d259c931a2",
@@ -49917,7 +51508,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-30T11:38:09-04:00"
+      "posted": "2026-09-30T11:38:09-04:00",
+      "skills": [
+        "Java",
+        "JavaScript",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:c50f04e4-d3c6-4102-9f31-b65723d68720",
@@ -50602,7 +52198,14 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-28T18:08:48-04:00"
+      "posted": "2026-09-28T18:08:48-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "AutoCAD"
+      ]
     },
     {
       "id": "greenhouse:lyft:8843341002",
@@ -50614,7 +52217,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-28T17:44:14-04:00"
+      "posted": "2026-09-28T17:44:14-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:lyft:8802222002",
@@ -50626,7 +52233,14 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-28T17:33:25-04:00"
+      "posted": "2026-09-28T17:33:25-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Data analysis",
+        "Project management"
+      ]
     },
     {
       "id": "greenhouse:waymo:8237997",
@@ -50638,7 +52252,12 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-09-28T17:05:14-04:00"
+      "posted": "2026-09-28T17:05:14-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:601997d3-10ff-480d-b969-07e2d092725a",
@@ -50947,7 +52566,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-25T17:55:21-04:00"
+      "posted": "2026-09-25T17:55:21-04:00",
+      "skills": [
+        "C++",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:waymo:8233746",
@@ -50960,7 +52583,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-09-25T17:01:50-04:00"
+      "posted": "2026-09-25T17:01:50-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:ee8ed5ad-3be9-407e-8020-0d9a037d60be",
@@ -51256,7 +52883,13 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-09-24T17:24:36-04:00"
+      "posted": "2026-09-24T17:24:36-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:lyft:8817900002",
@@ -51268,7 +52901,10 @@
         "Marketing"
       ],
       "firstSeen": null,
-      "posted": "2026-09-24T15:18:38-04:00"
+      "posted": "2026-09-24T15:18:38-04:00",
+      "skills": [
+        "Figma"
+      ]
     },
     {
       "id": "simplify:576efb35-6523-4979-8e5d-7188d3bd98b9",
@@ -51305,7 +52941,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-24T13:31:20-04:00"
+      "posted": "2026-09-24T13:31:20-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:a6ca4015-b83d-4606-a189-7a9fe9f86aa3",
@@ -51881,7 +53521,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-09-22T18:02:12-04:00"
+      "posted": "2026-09-22T18:02:12-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:5207bd70-eb5d-4242-aba6-0714d0d37365",
@@ -52164,18 +53812,6 @@
       "posted": "2026-09-21T22:26:01+00:00"
     },
     {
-      "id": "simplify:d6c24595-0dd3-449f-b0ae-d13e256fc740",
-      "company": "Tyler Technologies",
-      "title": "Software Development Intern - Summer 2027",
-      "location": "Yarmouth, ME; Orono, ME; Falmouth, ME",
-      "url": "https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-21T22:26:01+00:00"
-    },
-    {
       "id": "simplify:11d3d160-862a-4d48-9f6c-fc735d0c1383",
       "company": "Koch Industries",
       "title": "Business Analytics & Insights Intern",
@@ -52237,7 +53873,13 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-21T22:02:12-04:00"
+      "posted": "2026-09-21T22:02:12-04:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:waymo:8221851",
@@ -52250,7 +53892,15 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-09-21T17:40:43-04:00"
+      "posted": "2026-09-21T17:40:43-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:37964531-f7ed-49ac-a7b8-25685cbe73ac",
@@ -52347,7 +53997,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-09-21T13:47:10-04:00"
+      "posted": "2026-09-21T13:47:10-04:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Figma"
+      ]
     },
     {
       "id": "simplify:2e8bb17d-0726-4482-af62-5f868bede92c",
@@ -52802,7 +54460,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-18T17:01:15-04:00"
+      "posted": "2026-09-18T17:01:15-04:00",
+      "skills": [
+        "Accounting",
+        "Project management"
+      ]
     },
     {
       "id": "simplify:b0499e19-6c89-4fd0-bfe4-a99d188b71f1",
@@ -53194,7 +54856,14 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-17T14:43:59-04:00"
+      "posted": "2026-09-17T14:43:59-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "SQL",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:0c0ace06-0c5c-415d-8ea4-7c6fedad6324",
@@ -53549,7 +55218,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-16T21:57:53-04:00"
+      "posted": "2026-09-16T21:57:53-04:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "Statistics"
+      ]
     },
     {
       "id": "simplify:a05d7a49-eb81-476c-8100-ee50da876874",
@@ -53647,7 +55323,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-16T10:59:41-04:00"
+      "posted": "2026-09-16T10:59:41-04:00",
+      "skills": [
+        "AWS"
+      ]
     },
     {
       "id": "simplify:5092b4e1-2dba-4a3e-ba5a-f597e9d35208",
@@ -54190,7 +55869,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-15T14:51:38-04:00"
+      "posted": "2026-09-15T14:51:38-04:00",
+      "skills": [
+        "Salesforce"
+      ]
     },
     {
       "id": "simplify:501aa792-9adc-45ac-b213-6e5af6627213",
@@ -54304,7 +55986,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-15T13:30:59-04:00"
+      "posted": "2026-09-15T13:30:59-04:00",
+      "skills": [
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:ca280838-311b-45d8-bc16-74d93c8462f8",
@@ -55177,7 +56863,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T18:08:49-04:00"
+      "posted": "2026-09-14T18:08:49-04:00",
+      "skills": [
+        "Accounting",
+        "Financial modeling"
+      ]
     },
     {
       "id": "simplify:52807e76-e549-4151-acee-65e13a613edf",
@@ -55201,7 +56891,10 @@
         "Data analytics"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T15:03:20-04:00"
+      "posted": "2026-09-14T15:03:20-04:00",
+      "skills": [
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:figma:6152695004",
@@ -55213,7 +56906,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T13:36:24-04:00"
+      "posted": "2026-09-14T13:36:24-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:figma:6143238004",
@@ -55225,7 +56925,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T13:36:20-04:00"
+      "posted": "2026-09-14T13:36:20-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++",
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:figma:6180005004",
@@ -55237,7 +56944,10 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T13:36:15-04:00"
+      "posted": "2026-09-14T13:36:15-04:00",
+      "skills": [
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:waymo:8193731",
@@ -55249,7 +56959,10 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T12:08:24-04:00"
+      "posted": "2026-09-14T12:08:24-04:00",
+      "skills": [
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8193710",
@@ -55261,7 +56974,10 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T08:00:09-04:00"
+      "posted": "2026-09-14T08:00:09-04:00",
+      "skills": [
+        "Market research"
+      ]
     },
     {
       "id": "greenhouse:robinhood:8197614",
@@ -55273,7 +56989,8 @@
         "People and recruiting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T08:00:08-04:00"
+      "posted": "2026-09-14T08:00:08-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:robinhood:8198187",
@@ -55285,7 +57002,11 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-14T08:00:08-04:00"
+      "posted": "2026-09-14T08:00:08-04:00",
+      "skills": [
+        "Market research",
+        "Financial modeling"
+      ]
     },
     {
       "id": "simplify:e4f74430-6399-401d-97ca-da938138aeb3",
@@ -55745,7 +57466,10 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T22:25:10+00:00"
+      "posted": "2026-09-11T22:25:10+00:00",
+      "skills": [
+        "HTML/CSS"
+      ]
     },
     {
       "id": "simplify:7b2cb969-df39-4029-8cdf-b12669432319",
@@ -55857,7 +57581,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T15:58:05-04:00"
+      "posted": "2026-09-11T15:58:05-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:lyft:8797069002",
@@ -55869,7 +57597,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T13:50:25-04:00"
+      "posted": "2026-09-11T13:50:25-04:00",
+      "skills": [
+        "R",
+        "SQL",
+        "Excel",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:lyft:8797819002",
@@ -55881,7 +57615,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T12:50:07-04:00"
+      "posted": "2026-09-11T12:50:07-04:00",
+      "skills": [
+        "JavaScript",
+        "HTML/CSS",
+        "React"
+      ]
     },
     {
       "id": "greenhouse:lyft:8797859002",
@@ -55894,7 +57633,15 @@
         "Full stack"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T12:48:36-04:00"
+      "posted": "2026-09-11T12:48:36-04:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "React",
+        "Git"
+      ]
     },
     {
       "id": "greenhouse:lyft:8767697002",
@@ -55906,7 +57653,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T12:48:11-04:00"
+      "posted": "2026-09-11T12:48:11-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:lyft:8796124002",
@@ -55918,7 +57672,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T12:47:07-04:00"
+      "posted": "2026-09-11T12:47:07-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:lyft:8767723002",
@@ -55930,7 +57691,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-09-11T12:47:05-04:00"
+      "posted": "2026-09-11T12:47:05-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:9cd21651-921e-42a7-a95f-01b1f4bea964",
@@ -57287,7 +59055,8 @@
         "Sales and business development"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T20:55:07-04:00"
+      "posted": "2026-09-08T20:55:07-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:coinbase:8175556",
@@ -57299,7 +59068,8 @@
         "Legal and policy"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T20:06:39-04:00"
+      "posted": "2026-09-08T20:06:39-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:coinbase:8175447",
@@ -57311,7 +59081,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T19:16:37-04:00"
+      "posted": "2026-09-08T19:16:37-04:00",
+      "skills": [
+        "SQL",
+        "Tableau"
+      ]
     },
     {
       "id": "greenhouse:coinbase:8175432",
@@ -57323,7 +59097,15 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T19:01:53-04:00"
+      "posted": "2026-09-08T19:01:53-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "simplify:88eaf5f9-1259-44ff-ab84-75c4d2d6eb63",
@@ -57359,7 +59141,11 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T18:42:35-04:00"
+      "posted": "2026-09-08T18:42:35-04:00",
+      "skills": [
+        "Data analysis",
+        "Accounting"
+      ]
     },
     {
       "id": "greenhouse:coinbase:8173991",
@@ -57371,7 +59157,12 @@
         "Finance and accounting"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T18:28:47-04:00"
+      "posted": "2026-09-08T18:28:47-04:00",
+      "skills": [
+        "SQL",
+        "Accounting",
+        "Financial modeling"
+      ]
     },
     {
       "id": "greenhouse:coinbase:8175441",
@@ -57383,7 +59174,11 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T18:22:07-04:00"
+      "posted": "2026-09-08T18:22:07-04:00",
+      "skills": [
+        "Python",
+        "Machine learning"
+      ]
     },
     {
       "id": "simplify:62291438-50b6-436e-9c02-d00501ee790c",
@@ -57519,7 +59314,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T10:06:46-04:00"
+      "posted": "2026-09-08T10:06:46-04:00",
+      "skills": []
     },
     {
       "id": "greenhouse:datadog:8114161",
@@ -57531,7 +59327,8 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-08T10:04:29-04:00"
+      "posted": "2026-09-08T10:04:29-04:00",
+      "skills": []
     },
     {
       "id": "simplify:ac408c9b-551b-4f57-aae2-3f7efade1def",
@@ -57705,7 +59502,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-09-07T01:44:20-04:00"
+      "posted": "2026-09-07T01:44:20-04:00",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ]
     },
     {
       "id": "simplify:3b1e5ee1-c09b-4eea-820a-35105021957d",
@@ -59097,7 +60898,12 @@
         "Operations and supply chain"
       ],
       "firstSeen": null,
-      "posted": "2026-09-01T12:19:08-04:00"
+      "posted": "2026-09-01T12:19:08-04:00",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Data analysis"
+      ]
     },
     {
       "id": "simplify:f670187c-507f-4b2c-8c12-8bb6c3800465",
@@ -59809,7 +61615,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-31T19:21:48-04:00"
+      "posted": "2026-08-31T19:21:48-04:00",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ]
     },
     {
       "id": "simplify:222db458-975e-451f-8e50-02fed5bc0583",
@@ -59882,7 +61692,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-31T18:56:01-04:00"
+      "posted": "2026-08-31T18:56:01-04:00",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ]
     },
     {
       "id": "simplify:a747cf98-60b0-4ecc-a94e-99f6f44fb3db",
@@ -59959,7 +61773,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-31T18:30:38-04:00"
+      "posted": "2026-08-31T18:30:38-04:00",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ]
     },
     {
       "id": "greenhouse:stripe:8128745",
@@ -59971,7 +61789,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-31T18:20:45-04:00"
+      "posted": "2026-08-31T18:20:45-04:00",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ]
     },
     {
       "id": "simplify:5a3db098-8c38-40fa-be03-1d93ebd0e299",
@@ -62591,7 +64413,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-17T09:46:14-04:00"
+      "posted": "2026-08-17T09:46:14-04:00",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ]
     },
     {
       "id": "simplify:581f5af8-7fed-4e27-ae5c-5068ec83d4a6",
@@ -62977,7 +64803,13 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-14T19:07:13.459+00:00"
+      "posted": "2026-08-14T19:07:13.459+00:00",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Node.js"
+      ]
     },
     {
       "id": "simplify:a46d596b-c711-4444-99f7-3c846ae35bb6",
@@ -63855,7 +65687,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-10T13:49:27.811000+00:00"
+      "posted": "2026-08-10T13:49:27.811000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "simplify:675886a1-7300-4775-bdcd-b8f018f80d5a",
@@ -65213,7 +67052,11 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-08-03T12:00:00-04:00"
+      "posted": "2026-08-03T12:00:00-04:00",
+      "skills": [
+        "TypeScript",
+        "React"
+      ]
     },
     {
       "id": "simplify:09941b8a-df5a-4b38-83d0-d44aca79128c",
@@ -65923,7 +67766,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-07-31T21:35:37.281000+00:00"
+      "posted": "2026-07-31T21:35:37.281000+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "simplify:8b98f33d-21b5-4ae4-af04-3b7378193f39",
@@ -67682,7 +69531,11 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-06-29T00:31:04-04:00"
+      "posted": "2026-06-29T00:31:04-04:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
     },
     {
       "id": "simplify:a7924bcd-c76d-4800-ae34-6449e43917c3",
@@ -67778,7 +69631,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-06-24T19:13:14.474000+00:00"
+      "posted": "2026-06-24T19:13:14.474000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "simplify:2c50d66a-bdb8-46dc-8a47-f505dcf9f116",
@@ -67964,7 +69824,8 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2026-06-23T13:36:27+00:00"
+      "posted": "2026-06-23T13:36:27+00:00",
+      "skills": []
     },
     {
       "id": "simplify:e3bcb790-c388-46ce-8b5c-8c536b958af8",
@@ -69216,7 +71077,13 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2026-05-11T16:31:48.152000+00:00"
+      "posted": "2026-05-11T16:31:48.152000+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "MATLAB"
+      ]
     },
     {
       "id": "simplify:07de287a-60cf-4318-9941-284ab79b4148",
@@ -69365,7 +71232,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-05-06T11:47:58.850000+00:00"
+      "posted": "2026-05-06T11:47:58.850000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "simplify:4686a41a-e15f-4233-8277-21cb6d26a8c2",
@@ -69463,7 +71337,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-04-23T21:17:05.046000+00:00"
+      "posted": "2026-04-23T21:17:05.046000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:point72:8486835002",
@@ -69475,7 +71356,10 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2026-03-31T09:15:20-04:00"
+      "posted": "2026-03-31T09:15:20-04:00",
+      "skills": [
+        "Statistics"
+      ]
     },
     {
       "id": "lever:palantir:655f9937-a4ce-4e7d-80e2-a6659af07329",
@@ -69487,7 +71371,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-03-20T19:07:35.933000+00:00"
+      "posted": "2026-03-20T19:07:35.933000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:5c7bb70c-83ea-43e7-8055-0c8f319f4333",
@@ -69499,7 +71390,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-03-20T19:05:22.216000+00:00"
+      "posted": "2026-03-20T19:05:22.216000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:e6789b17-62fb-4226-a079-f8c17ff19e2d",
@@ -69511,7 +71409,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-03-20T19:02:47.514000+00:00"
+      "posted": "2026-03-20T19:02:47.514000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:ac0dc094-2480-43c2-8495-26ade227ff4f",
@@ -69523,7 +71428,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-03-10T12:26:55.948000+00:00"
+      "posted": "2026-03-10T12:26:55.948000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:3531977a-9b2f-40a0-a486-4eeb38e75fc1",
@@ -69535,7 +71447,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-01-14T15:28:44.400000+00:00"
+      "posted": "2026-01-14T15:28:44.400000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:a49d4181-a289-435a-b581-7f5af0497c8e",
@@ -69547,7 +71467,13 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2025-12-11T22:31:15.446000+00:00"
+      "posted": "2025-12-11T22:31:15.446000+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "MATLAB"
+      ]
     },
     {
       "id": "lever:palantir:315f695d-04d1-4a9a-848e-cb2bec7a997e",
@@ -69559,7 +71485,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-12-11T22:26:14.632000+00:00"
+      "posted": "2025-12-11T22:26:14.632000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:databricks:8145776002",
@@ -69571,7 +71504,11 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2025-08-29T17:19:26-04:00"
+      "posted": "2025-08-29T17:19:26-04:00",
+      "skills": [
+        "Python",
+        "SQL"
+      ]
     },
     {
       "id": "greenhouse:databricks:8133715002",
@@ -69583,7 +71520,11 @@
         "Product management"
       ],
       "firstSeen": null,
-      "posted": "2025-08-29T17:19:25-04:00"
+      "posted": "2025-08-29T17:19:25-04:00",
+      "skills": [
+        "Python",
+        "SQL"
+      ]
     },
     {
       "id": "greenhouse:databricks:8133710002",
@@ -69595,7 +71536,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-08-29T17:19:17-04:00"
+      "posted": "2025-08-29T17:19:17-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:f221738b-e97c-4ce3-a12a-17ada2b855e4",
@@ -69607,7 +71553,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-08-19T09:48:43.334000+00:00"
+      "posted": "2025-08-19T09:48:43.334000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
@@ -69619,7 +71573,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-08-19T09:41:27.314000+00:00"
+      "posted": "2025-08-19T09:41:27.314000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:8f7bbffa-92aa-4d25-9586-943b3322a27d",
@@ -69631,7 +71593,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2025-08-12T18:31:27.150000+00:00"
+      "posted": "2025-08-12T18:31:27.150000+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "lever:palantir:373367a9-3160-49d8-b7af-2efec062fad1",
@@ -69643,7 +71611,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-06-26T20:05:13.023000+00:00"
+      "posted": "2025-06-26T20:05:13.023000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:37964982-9b4c-471e-a1d8-fb8f45d7f116",
@@ -69655,7 +71631,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-06-26T20:04:34.819000+00:00"
+      "posted": "2025-06-26T20:04:34.819000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:fd3603a9-7016-45c6-9c8d-04c9279ab85e",
@@ -69667,7 +71651,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-06-26T15:15:08.299000+00:00"
+      "posted": "2025-06-26T15:15:08.299000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:b229baac-494b-4a0d-9a13-2e38806e06f3",
@@ -69679,7 +71670,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2025-06-26T15:01:02.839000+00:00"
+      "posted": "2025-06-26T15:01:02.839000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "greenhouse:point72:8018862002",
@@ -69691,7 +71690,12 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2025-05-31T11:00:10-04:00"
+      "posted": "2025-05-31T11:00:10-04:00",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:databricks:7640764002",
@@ -69703,7 +71707,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2024-09-27T07:31:54-04:00"
+      "posted": "2024-09-27T07:31:54-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:373eb939-6f57-4836-8479-be79a5e07249",
@@ -69715,7 +71724,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2024-08-29T04:34:48.941000+00:00"
+      "posted": "2024-08-29T04:34:48.941000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:fa060d94-f85d-4d02-be58-b81787fe57e5",
@@ -69727,7 +71744,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2024-08-19T09:22:15.474000+00:00"
+      "posted": "2024-08-19T09:22:15.474000+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "greenhouse:point72:7586061002",
@@ -69739,7 +71762,13 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2024-08-15T17:34:49-04:00"
+      "posted": "2024-08-15T17:34:49-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Linux",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:point72:7297642002",
@@ -69751,7 +71780,12 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2024-08-15T17:28:38-04:00"
+      "posted": "2024-08-15T17:28:38-04:00",
+      "skills": [
+        "Python",
+        "C++",
+        "Statistics"
+      ]
     },
     {
       "id": "greenhouse:point72:7297666002",
@@ -69764,7 +71798,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2024-08-15T17:24:14-04:00"
+      "posted": "2024-08-15T17:24:14-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "Git",
+        "Linux"
+      ]
     },
     {
       "id": "greenhouse:point72:7302611002",
@@ -69776,7 +71817,13 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2024-08-15T17:11:02-04:00"
+      "posted": "2024-08-15T17:11:02-04:00",
+      "skills": [
+        "Python",
+        "MATLAB",
+        "Statistics",
+        "Machine learning"
+      ]
     },
     {
       "id": "greenhouse:point72:7297657002",
@@ -69788,7 +71835,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2024-08-15T17:02:22-04:00"
+      "posted": "2024-08-15T17:02:22-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "R",
+        "MATLAB"
+      ]
     },
     {
       "id": "greenhouse:point72:7297667002",
@@ -69800,7 +71855,15 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2024-08-15T17:00:58-04:00"
+      "posted": "2024-08-15T17:00:58-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "C#",
+        "R",
+        "MATLAB"
+      ]
     },
     {
       "id": "lever:palantir:8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
@@ -69812,7 +71875,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2024-08-05T23:27:08.111000+00:00"
+      "posted": "2024-08-05T23:27:08.111000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
@@ -69824,7 +71895,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2024-08-05T23:26:42.003000+00:00"
+      "posted": "2024-08-05T23:26:42.003000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
@@ -69836,7 +71915,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2024-08-05T23:26:16.668000+00:00"
+      "posted": "2024-08-05T23:26:16.668000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "greenhouse:databricks:7011263002",
@@ -69848,7 +71935,8 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2023-11-07T16:36:32-05:00"
+      "posted": "2023-11-07T16:36:32-05:00",
+      "skills": []
     },
     {
       "id": "greenhouse:databricks:6866531002",
@@ -69860,7 +71948,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2023-09-01T07:37:39-04:00"
+      "posted": "2023-09-01T07:37:39-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "greenhouse:databricks:6866538002",
@@ -69872,7 +71965,14 @@
         "Data science"
       ],
       "firstSeen": null,
-      "posted": "2023-08-17T17:41:34-04:00"
+      "posted": "2023-08-17T17:41:34-04:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
     },
     {
       "id": "greenhouse:databricks:6865687002",
@@ -69884,7 +71984,12 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2023-08-04T12:18:37-04:00"
+      "posted": "2023-08-04T12:18:37-04:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
@@ -69896,7 +72001,13 @@
         "Other"
       ],
       "firstSeen": null,
-      "posted": "2022-08-03T19:25:24.044000+00:00"
+      "posted": "2022-08-03T19:25:24.044000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:e0010393-c300-446f-bf67-fa2ef067f16f",
@@ -69908,7 +72019,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2022-06-30T21:20:50.237000+00:00"
+      "posted": "2022-06-30T21:20:50.237000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:7d69cf8a-06fd-4f05-bd84-27149db29c4d",
@@ -69920,7 +72038,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2022-06-30T21:19:00.945000+00:00"
+      "posted": "2022-06-30T21:19:00.945000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:26e23f5d-083b-45aa-b223-1a6e43d960bf",
@@ -69932,7 +72058,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2021-07-01T22:17:59.795000+00:00"
+      "posted": "2021-07-01T22:17:59.795000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
@@ -69944,7 +72077,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2021-07-01T22:12:43.840000+00:00"
+      "posted": "2021-07-01T22:12:43.840000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     },
     {
       "id": "lever:palantir:76a60923-bb49-40f5-b061-7c7eb1299602",
@@ -69956,7 +72096,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2021-07-01T22:03:51.312000+00:00"
+      "posted": "2021-07-01T22:03:51.312000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:bdcfb29f-4f27-42de-933f-7f83a359b9f0",
@@ -69968,7 +72116,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2021-07-01T22:00:40.124000+00:00"
+      "posted": "2021-07-01T22:00:40.124000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
@@ -69980,7 +72136,15 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2021-07-01T21:52:15.503000+00:00"
+      "posted": "2021-07-01T21:52:15.503000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "React"
+      ]
     },
     {
       "id": "lever:palantir:1a935143-e857-480c-bc5a-ad625d754eb6",
@@ -69992,7 +72156,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2019-10-10T01:00:30.544000+00:00"
+      "posted": "2019-10-10T01:00:30.544000+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "lever:palantir:44129013-01e0-4699-8fc1-7a189bb37b63",
@@ -70004,7 +72174,13 @@
         "Design"
       ],
       "firstSeen": null,
-      "posted": "2019-01-29T17:51:33.349000+00:00"
+      "posted": "2019-01-29T17:51:33.349000+00:00",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML/CSS",
+        "Figma"
+      ]
     },
     {
       "id": "lever:palantir:09846827-b931-4a9f-bd64-c3bb8860187b",
@@ -70016,7 +72192,14 @@
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2016-10-06T22:34:11.878000+00:00"
+      "posted": "2016-10-06T22:34:11.878000+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++"
+      ]
     }
   ]
 }

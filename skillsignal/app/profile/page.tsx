@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { createClient } from "../../lib/supabase/client";
 import AppNav, { logOut } from "../components/AppNav";
 import { Footer } from "../components/Brand";
+import ResumeSkills from "../components/ResumeSkills";
 
 type Form = {
   first_name: string; last_name: string; university: string; major: string;
@@ -126,6 +127,7 @@ export default function Profile() {
                 <span role="status" className="meta saved">{message}</span>
               </div>
             </form>
+            <ResumeSkills />
             <section>
               <h2>Account</h2>
               <p className="meta">

@@ -44,11 +44,11 @@ button:disabled { opacity: 0.4; cursor: default; }
 .link { text-decoration: underline; }
 form { display: grid; gap: 18px; }
 label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
-select, input {
+select, input, textarea {
   width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--navy); color: var(--ice); font: 16px var(--sans), sans-serif; transition: border-color 0.2s;
 }
-select:focus, input:focus { border-color: var(--glacier); }
+select:focus, input:focus, textarea:focus { border-color: var(--glacier); }
 .meta { color: var(--muted); font-size: 14px; }
 .error { color: var(--error); margin: 0; }
 
@@ -170,6 +170,16 @@ select:focus, input:focus { border-color: var(--glacier); }
 .pair label { flex: 1 1 220px; }
 .saved { margin-left: 16px; }
 .account-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ===== Resume and skills ===== */
+textarea { padding: 12px 14px; resize: vertical; }
+input[type="file"] { padding: 11px 14px; }
+details summary { cursor: pointer; margin-bottom: 10px; }
+details button { margin-top: 10px; }
+.profile .chips { margin: 0; }
+.skills { display: grid; margin-top: 4px; }
+.have { color: var(--glacier); }
+
 .profile form { margin-bottom: 32px; }
 
 /* Our own dropdown arrow, so it is not squeezed against the edge. */

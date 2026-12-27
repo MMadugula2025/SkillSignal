@@ -79,3 +79,7 @@ create policy "Add own favorites" on public.favorites
 drop policy if exists "Remove own favorites" on public.favorites;
 create policy "Remove own favorites" on public.favorites
   for delete to authenticated using ((select auth.uid()) = user_id);
+
+-- Skills the user confirmed. The resume itself is never stored.
+alter table public.profiles add column if not exists skills text[] not null default '{}';
+grant update (skills) on public.profiles to authenticated;

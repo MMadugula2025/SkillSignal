@@ -12,8 +12,9 @@ type Job = {
   id: string; company: string; title: string; location: string;
   url: string; categories: string[]; firstSeen: string | null; posted?: string | null;
   dateFrom?: "company" | "list";
+  skills?: string[];
 };
-type Profile = { id: string; full_name: string; interests: string[]; locations: string[] };
+type Profile = { id: string; full_name: string; interests: string[]; locations: string[]; skills?: string[] };
 type Data = { checkedAt: string; failed: string[]; interests: string[]; jobs: Job[] };
 
 const PAGE_SIZE = 25;
@@ -52,7 +53,7 @@ export default function Home() {
   useEffect(() => {
     // Database rules return only the signed-in user's own row.
     const supabase = createClient();
-    supabase.from("profiles").select("id, full_name, interests, locations").single().then(({ data, error }) => {
+    supabase.from("profiles").select("id, full_name, interests, locations, skills").single().then(({ data, error }) => {
       if (error) {
         setAccountError("Could not load your profile. Check that supabase/schema.sql was run.");
         return;
@@ -235,7 +236,7 @@ export default function Home() {
               <FieldChart jobs={jobs} />
               <ul className="jobs">
                 {jobs.slice(current * PAGE_SIZE, (current + 1) * PAGE_SIZE).map((job) => (
-                  <JobRow key={job.id} job={job} liked={liked.has(job.id)} onToggle={() => toggleFavorite(job)} />
+                  <JobRow key={job.id} job={job} mine={profile?.skills} liked={liked.has(job.id)} onToggle={() => toggleFavorite(job)} />
                 ))}
               </ul>
               <div className="pager">
