@@ -33,11 +33,12 @@ export default function ResumeSkills() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    createClient().from("profiles").select("id, skills").single().then(({ data, error }) => {
+    createClient().from("profiles").select("id, skills, resume_name").single().then(({ data, error }) => {
       if (error || !data) setError("Could not load your skills. Refresh to try again.");
       else {
         setUserId(data.id);
         setSkills(data.skills);
+        setFileName(data.resume_name ?? "");
       }
     });
   }, []);
@@ -57,7 +58,6 @@ export default function ResumeSkills() {
     if (!file) return;
     setError("");
     setMessage("");
-    setFileName("");
     if (file.size > 5 * 1024 * 1024) return setError("That file is over 5 MB. Choose a smaller PDF.");
     setBusy(true);
     try {
@@ -65,8 +65,11 @@ export default function ResumeSkills() {
       if (text.trim().length < 30) {
         setError("We could not read any text. It may be a scanned picture. Paste the text below instead.");
       } else {
-        setFileName(file.name);
         read(text);
+        const name = file.name.slice(0, 200);
+        const { error } = await createClient().from("profiles").update({ resume_name: name }).eq("id", userId);
+        if (error) setError("Your skills were found, but the file name could not be remembered.");
+        else setFileName(name);
       }
     } catch {
       setError("We could not read this PDF. Paste the text below instead.");
@@ -88,14 +91,19 @@ export default function ResumeSkills() {
   return (
     <section>
       <h2>Resume and skills</h2>
-      <p className="meta">Your resume is read on your own computer. Only the skill names you save are kept.</p>
+      <p className="meta">Your resume is read on your own computer. We never store the file, only your saved skills and the file’s name.</p>
       <label>
         Upload your resume (PDF)
         <input type="file" accept="application/pdf,.pdf" onChange={upload}
           onClick={(e) => { e.currentTarget.value = ""; }} // so the same file can be chosen again
           disabled={busy || !userId} />
       </label>
-      {fileName && <p className="meta" role="status">Uploaded: {fileName}</p>}
+      {fileName && (
+        <p className="meta" role="status">
+          Last uploaded: <strong>{fileName}</strong>. We only remember its name. The resume itself is not
+          stored, so the box above may say “No file chosen”.
+        </p>
+      )}
       <details>
         <summary>Or paste your resume text</summary>
         <label>

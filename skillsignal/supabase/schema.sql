@@ -83,3 +83,7 @@ create policy "Remove own favorites" on public.favorites
 -- Skills the user confirmed. The resume itself is never stored.
 alter table public.profiles add column if not exists skills text[] not null default '{}';
 grant update (skills) on public.profiles to authenticated;
+
+-- Only the name of the last resume read, never the file.
+alter table public.profiles add column if not exists resume_name text check (char_length(resume_name) <= 200);
+grant update (resume_name) on public.profiles to authenticated;
