@@ -11,6 +11,8 @@
 
 SkillSignal is an internship finder. It gathers internship postings from public sources into one list, lets you filter them by field and location, and shows which of your resume skills each posting mentions.
 
+Try it out here: https://skill-signal-delta.vercel.app/
+
 ## Contents
 
 - [Features](#features)
