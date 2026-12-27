@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T03:31:19.736764+00:00",
+  "checkedAt": "2026-12-27T04:36:25.981937+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,23 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:898fe374-8d7c-439a-a8ae-7f501439fcdd",
+      "company": "CLEAR",
+      "title": "Conversational AI & Member Experience Intern",
+      "location": "NYC",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-27T04:36:25.981937+00:00",
+      "posted": "2026-12-27T02:17:53+00:00",
+      "skills": [
+        "Excel",
+        "Statistics"
+      ]
+    },
     {
       "id": "simplify:cde765d9-c93d-44d6-90ce-b197ae2c4ab8",
       "company": "Data Device Corporation",
