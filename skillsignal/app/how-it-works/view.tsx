@@ -6,6 +6,7 @@ import { Footer, SiteNav } from "../components/Brand";
 import Reveal from "../components/Reveal";
 import SignalNetwork from "../components/SignalNetwork";
 import { findSkills } from "../components/skills";
+import CountUp from "../components/CountUp";
 import type { Stats } from "./stats";
 
 // Illustrations only: which skills often go with which field.
@@ -133,8 +134,8 @@ function Numbers({ stats }: { stats: Stats }) {
         <h2>The list <em>right now</em></h2>
         <p className="meta">Last checked {stats.checked}</p>
         <div className="totals">
-          <p><strong>{stats.jobs.toLocaleString("en-US")}</strong>internships</p>
-          <p><strong>{stats.companies.toLocaleString("en-US")}</strong>companies</p>
+          <p><CountUp value={stats.jobs} />internships</p>
+          <p><CountUp value={stats.companies} />companies</p>
         </div>
         <figure className="chart">
           <figcaption>Biggest fields <span className="meta">(a job can count in two)</span></figcaption>

@@ -31,6 +31,21 @@ export default function ResumeSkills() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [typed, setTyped] = useState("");
+
+  // Skills on our list that fit what is typed. Ones that start with it come first.
+  const query = typed.trim().toLowerCase();
+  const matches = query
+    ? ALL_SKILLS.filter((s) => !skills.includes(s) && s.toLowerCase().includes(query))
+        .sort((a, b) => Number(b.toLowerCase().startsWith(query)) - Number(a.toLowerCase().startsWith(query)))
+        .slice(0, 6)
+    : [];
+
+  function add(skill: string) {
+    setSkills((list) => ALL_SKILLS.filter((s) => s === skill || list.includes(s)));
+    setTyped("");
+    setMessage("Press Save skills to keep this change.");
+  }
 
   useEffect(() => {
     createClient().from("profiles").select("id, skills, resume_name").single().then(({ data, error }) => {
@@ -122,11 +137,26 @@ export default function ResumeSkills() {
         </div>
       )}
       <label>
-        Add a skill we missed
-        <select value="" onChange={(e) => {
-          setSkills(ALL_SKILLS.filter((s) => s === e.target.value || skills.includes(s)));
-          setMessage("Press Save skills to keep this change.");
-        }}>
+        Type a skill we missed
+        <input value={typed} placeholder="e.g. Tableau" autoComplete="off"
+          onChange={(e) => setTyped(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key !== "Enter") return;
+            e.preventDefault();
+            if (matches[0]) add(matches[0]);
+          }} />
+      </label>
+      {matches.length > 0 && (
+        <div className="chips suggestions">
+          {matches.map((s) => <button key={s} type="button" onClick={() => add(s)}>+ {s}</button>)}
+        </div>
+      )}
+      {query && matches.length === 0 && (
+        <p className="meta" role="status">No other skill like that is on our list.</p>
+      )}
+      <label>
+        Or choose from the list
+        <select value="" onChange={(e) => add(e.target.value)}>
           <option value="">Select a skill…</option>
           {ALL_SKILLS.filter((s) => !skills.includes(s)).map((s) => <option key={s}>{s}</option>)}
         </select>
