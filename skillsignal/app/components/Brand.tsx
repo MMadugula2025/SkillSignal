@@ -1,4 +1,5 @@
 import Link from "next/link";
+import pkg from "../../package.json";
 
 export function Logo() {
   return (
@@ -30,6 +31,7 @@ export function Footer() {
     <footer className="footer">
       <Logo />
       <p>Internship postings from public company job boards. Always confirm details on the original posting.</p>
+      <p>v{pkg.version}</p>
     </footer>
   );
 }
