@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T06:16:39.691241+00:00",
+  "checkedAt": "2026-12-28T16:46:16.527671+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,451 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:59297fb1-b3ca-4a56-8c1f-d9a0373fa0aa",
+      "company": "TerraForm Power",
+      "title": "Performance Engineering Intern",
+      "location": "NYC",
+      "url": "https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T15:39:37+00:00"
+    },
+    {
+      "id": "simplify:fcf8c020-5064-42ee-86a2-be3fad6d027a",
+      "company": "Ball",
+      "title": "Sustainability Engineer Intern",
+      "location": "Westminster, CO",
+      "url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T10:54:49+00:00"
+    },
+    {
+      "id": "simplify:79f83626-9320-430b-8b64-8467395b729d",
+      "company": "Trellix",
+      "title": "Undergraduate Intern - Technical",
+      "location": "Aylesbury, UK",
+      "url": "https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038190",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:2017d7da-4c3c-489c-b6c3-d7700422fee1",
+      "company": "Trellix",
+      "title": "Undergraduate Intern - Technical",
+      "location": "Aylesbury, UK",
+      "url": "https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038191",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00",
+      "skills": [
+        "Java"
+      ]
+    },
+    {
+      "id": "simplify:6ecba1a4-9733-44ea-bd64-71dd9da7de91",
+      "company": "Teledyne",
+      "title": "College Intern - Technical",
+      "location": "Woodridge, IL",
+      "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:95e0e3f8-93d3-459b-8daf-f4b12853909a",
+      "company": "CareSource",
+      "title": "Workforce Analytics Intern",
+      "location": "Dayton, OH; United States",
+      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:2dd321ff-215f-444e-8318-c743bd542c39",
+      "company": "CareSource",
+      "title": "2027 Summer Internship - IT Encounter modernization and Automation",
+      "location": "Remote in USA",
+      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:087a6cac-7431-4aff-9bca-0ba3aa637d10",
+      "company": "Canadian Tire",
+      "title": "Digital Customer Experience Student Intern",
+      "location": "Oakville, ON, Canada",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:acdd02f1-7697-4e75-a15a-d7b5f30a4f1a",
+      "company": "Blackstone",
+      "title": "Investment Data Science Summer Analyst Intern",
+      "location": "NYC",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+      "categories": [
+        "AI, ML and data",
+        "Data science",
+        "Finance and accounting"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:80eaab51-77f1-42e0-9db9-048ce1c49c95",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:0df282c0-28e8-4136-a6fc-b70537eac449",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:017b0d15-3231-4e23-a099-01d684661e6e",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-2",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:79931b49-2440-4ecb-b003-86f1148218b4",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:78e2c004-f317-4ac7-9191-38c5dc0b7a59",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:1e8e81d4-1903-4eda-8cec-68a46b298f23",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:418115f7-7da2-41e5-92a8-225166104ab4",
+      "company": "Bank of Montreal",
+      "title": "Product and Strategy Intern Co-op",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:0aaf3722-2eed-4506-90e5-7c813b41fdce",
+      "company": "Bank of Montreal",
+      "title": "Product and Strategy Intern Co-op",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:e2e386f9-2303-4fc4-b237-570d85334ed1",
+      "company": "Bank of Montreal",
+      "title": "Product Associate Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:515b2ac3-c4d7-4ae9-8e4e-97451c6d57e0",
+      "company": "Bank of Montreal",
+      "title": "Product Associate Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-3",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:8f3d3468-d27d-4356-8404-217ad00dc252",
+      "company": "Bank of Montreal",
+      "title": "Junior Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-2",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:21fbe1d3-4d63-4d59-91d6-de82a3d5a070",
+      "company": "Bank of Montreal",
+      "title": "Junior Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:b5bf5c6b-0820-441c-9972-c64d62247d2d",
+      "company": "Bank of Montreal",
+      "title": "Junior Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:a0ce071f-f25c-46c2-9e82-b7799d920621",
+      "company": "Bank of Montreal",
+      "title": "Junior Software Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:10a1e568-ea80-43d2-af6d-8451898ab047",
+      "company": "Bank of Montreal",
+      "title": "Junior Mainframe Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:43dd11c6-784f-4327-a38e-bcec072d73bd",
+      "company": "Bank of Montreal",
+      "title": "Junior Mainframe Developer Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:0271454a-0de4-4c24-9fd7-c5446dca30fd",
+      "company": "Bank of Montreal",
+      "title": "Data Scientist Intern Co-op",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-2",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:fc8d5baa-ad33-4a1c-8759-0fee5ba30e78",
+      "company": "Bank of Montreal",
+      "title": "Data Scientist Intern Co-op",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:d2f52cbb-80ed-4a9f-ad68-31a1fb047e52",
+      "company": "Bank of Montreal",
+      "title": "Data Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:2ee05d70-4f75-4dc5-afbe-37f9e984acc9",
+      "company": "Bank of Montreal",
+      "title": "Data Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:5575e759-c170-4c95-ae7b-7fa667210276",
+      "company": "Bank of Montreal",
+      "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:392bc7f6-4ad9-43e8-84e7-5745ba896f8c",
+      "company": "Bank of Montreal",
+      "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:7edfeca4-b247-4647-b4aa-d0c521dc589c",
+      "company": "Bank of Montreal",
+      "title": "Business Analyst Co-op Intern - Summer 2027, 4 Months",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:b839ad92-30ac-49d5-a11e-24f9f06c7890",
+      "company": "Bank of Montreal",
+      "title": "Business Analyst Co-op Intern - Summer 2027, 4 Months",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:82af7cfb-fc68-4edc-9c32-26e29d2255ba",
+      "company": "Bank of Montreal",
+      "title": "Agile Center of Excellence Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:07a155e5-1d72-4fe6-a4fe-c7507395654b",
+      "company": "Bank of Montreal",
+      "title": "Agile Center of Excellence Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:1788c70e-16af-4360-9e60-8f2e8da3d0fc",
+      "company": "Applied Technical Services",
+      "title": "Agentic AI Developer Intern",
+      "location": "Marietta, GA",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-28T00:00:00+00:00"
+    },
     {
       "id": "simplify:5f03d209-17b9-4faa-80c1-bfa0abab06c7",
       "company": "Advantest",
@@ -953,18 +1398,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-26T15:21:28+00:00"
-    },
-    {
-      "id": "simplify:eb9cd931-69f3-4147-a039-4c1289ac8eb3",
-      "company": "Electronic Theatre Controls (ETC)",
-      "title": "Software Engineer Intern",
-      "location": "Middleton, WI",
-      "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T15:20:49+00:00"
     },
     {
       "id": "simplify:bd50c6d4-473d-49ef-a4de-ae27d7d51b37",
@@ -3117,6 +3550,19 @@
       "posted": "2026-12-26T10:16:53+00:00"
     },
     {
+      "id": "simplify:fc0d4854-2345-439e-9ba8-0eb89b1012ab",
+      "company": "Dallas Mavericks",
+      "title": "Business Analytics Intern",
+      "location": "Dallas, TX",
+      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-26T10:16:50+00:00"
+    },
+    {
       "id": "simplify:07c5dd9d-1409-49c4-b614-148b14b20a6f",
       "company": "ENGIE",
       "title": "GIS Intern - Grid Scale Renewables",
@@ -3314,19 +3760,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-26T10:11:40+00:00"
-    },
-    {
-      "id": "simplify:9a10f16a-86cd-427c-8c7e-c0bdbb888024",
-      "company": "Atlas Oil",
-      "title": "AI Projects Intern",
-      "location": "Houston, TX",
-      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T03:00:38+00:00"
     },
     {
       "id": "simplify:2fb79678-872e-4c7c-99e1-ab7d681eff2e",
@@ -5322,18 +5755,6 @@
         "PowerPoint",
         "Data analysis"
       ]
-    },
-    {
-      "id": "simplify:7000d1c2-04f0-43d2-937f-4bc88f9e958d",
-      "company": "CACI",
-      "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-      "location": "Danbury, CT",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-23T15:36:12+00:00"
     },
     {
       "id": "simplify:02199b52-2244-4984-99a7-6c52a7bae5c3",
@@ -7918,19 +8339,6 @@
       "posted": "2026-12-21T00:00:00+00:00"
     },
     {
-      "id": "simplify:e8128063-88d9-4a44-afbe-5df9ecebc8eb",
-      "company": "General Dynamics Information Technology",
-      "title": "Data Analytics Associate Intern",
-      "location": "Falls Church, VA",
-      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00"
-    },
-    {
       "id": "simplify:7039a05e-e7b4-4deb-8812-93d1b8e44c50",
       "company": "Genentech",
       "title": "Summer Intern - Structure & Simulation, AIDD",
@@ -8546,18 +8954,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-18T22:29:08+00:00"
-    },
-    {
-      "id": "simplify:b23efabf-f150-4c69-9683-c456712a00c0",
-      "company": "DensityAI",
-      "title": "Technical Intern",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/densityai/jobs/4435621009",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-18T21:11:41+00:00"
     },
     {
       "id": "simplify:6da7b047-de70-4bef-a910-37743e277f68",
@@ -9336,19 +9732,6 @@
       "posted": "2026-12-18T00:00:00+00:00"
     },
     {
-      "id": "simplify:5c2bad72-fc3a-4540-aa57-7b2708fefd21",
-      "company": "Sompo International Holdings",
-      "title": "Data Governance Intern - Insurance Operations Team",
-      "location": "NYC",
-      "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820",
-      "categories": [
-        "AI, ML and data",
-        "Operations and supply chain"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
-    },
-    {
       "id": "simplify:aa46dad2-95d5-4c36-8a29-e3bd34d0a2fa",
       "company": "Shell",
       "title": "Digital Technology Intern",
@@ -9419,18 +9802,6 @@
         "Figma",
         "Salesforce"
       ]
-    },
-    {
-      "id": "simplify:fbb66c28-510c-4fd7-8b33-73f6d61839ad",
-      "company": "SIDEARM Sports",
-      "title": "Partner Intelligence Intern",
-      "location": "Dallas, TX",
-      "url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00"
     },
     {
       "id": "simplify:73ae11ee-ad0a-4b79-9c65-0026805a206c",
@@ -9747,25 +10118,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:65a0d4c0-4089-4637-8174-d95fc4813de1",
-      "company": "Envita Solutions",
-      "title": "Data Analyst Intern - Operations",
-      "location": "United States",
-      "url": "https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics",
-        "Operations and supply chain"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-18T00:00:00+00:00",
-      "skills": [
-        "Excel",
-        "Data analysis",
-        "Customer service"
-      ]
     },
     {
       "id": "simplify:d4b00ebc-dd86-47f3-b695-91289cec2429",
@@ -11388,6 +11740,18 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-16T20:28:41+00:00"
+    },
+    {
+      "id": "simplify:dd640091-f202-4fb0-b0d7-e98cb2c3fe47",
+      "company": "CoServ",
+      "title": "GIS Real Estate Intern",
+      "location": "Corinth, TX",
+      "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-16T20:03:29+00:00"
     },
     {
       "id": "simplify:9a819415-9ae8-48b6-9f55-a2e29f9b264c",
@@ -13789,18 +14153,6 @@
       "posted": "2026-12-14T23:06:07+00:00"
     },
     {
-      "id": "simplify:b8a54b88-9910-4166-a059-feed9edfad49",
-      "company": "CoServ",
-      "title": "Software Engineer Intern",
-      "location": "Corinth, TX",
-      "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-14T23:06:04+00:00"
-    },
-    {
       "id": "simplify:35ee7f86-71b5-4624-a948-3063eaff9526",
       "company": "Microsoft",
       "title": "Research Intern - Data Accelerator Pathfinding",
@@ -14972,56 +15324,6 @@
       "url": "https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false",
       "categories": [
         "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:28513af6-5987-42f8-b9bc-ca4272f6e5e6",
-      "company": "Genentech",
-      "title": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
-      "location": "South SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:d72ef854-5d8a-4205-a93f-da37847c5782",
-      "company": "Genentech",
-      "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
-      "location": "South SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:e23d1598-51e5-494d-8674-91600a5e5ec6",
-      "company": "Genentech",
-      "title": "Computational Sciences Intern - Center of Excellence",
-      "location": "South SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-14T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:33059be7-760d-4131-bd17-08a144216469",
-      "company": "Genentech",
-      "title": "2027 Summer Intern - Agentic AI for Drug Discovery",
-      "location": "SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
       ],
       "firstSeen": null,
       "posted": "2026-12-14T00:00:00+00:00"
@@ -17003,18 +17305,6 @@
       "title": "Applications Engineer Intern - University Placement Year",
       "location": "Stansted, Sevenoaks, UK",
       "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Applications-Engineer-Internship--University-Placement-Year-2027-_REQ3744",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:78ae16ef-3313-4f1f-b845-b27802098a70",
-      "company": "Radiance Technologies",
-      "title": "Engineering Technician Co-op",
-      "location": "Dayton, OH",
-      "url": "https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Engineering-Technician-Co-op_HR102613",
       "categories": [
         "Hardware engineering"
       ],
@@ -19037,24 +19327,6 @@
       ]
     },
     {
-      "id": "greenhouse:mongodb:8462940",
-      "company": "MongoDB",
-      "title": "2027 - AI and People Transformation Intern, NYC",
-      "location": "New York City",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
-      "categories": [
-        "AI / ML",
-        "People and recruiting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-08T08:54:38-05:00",
-      "skills": [
-        "AWS",
-        "Azure",
-        "Google Cloud"
-      ]
-    },
-    {
       "id": "simplify:cd797ced-deca-40cd-9c0e-49e02e9722c6",
       "company": "Klein Tools",
       "title": "Product Management Intern",
@@ -20973,6 +21245,18 @@
         "Statistics",
         "Data analysis"
       ]
+    },
+    {
+      "id": "simplify:368b8a91-466d-4fd5-a584-97463b771ca3",
+      "company": "San Diego Zoo Wildlife Alliance",
+      "title": "Conservation Science Fellow - Population Sustainability, Conservation Technology Lab",
+      "location": "Escondido, CA",
+      "url": "https://jobs.dayforcehcm.com/en-US/sdzwa/CANDIDATEPORTAL/jobs/26367",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-12-04T11:00:00+00:00"
     },
     {
       "id": "simplify:bf8f3e5d-9739-46a8-9429-6ddda5c16645",
@@ -24078,30 +24362,6 @@
       "posted": "2026-12-01T00:00:00+00:00"
     },
     {
-      "id": "simplify:f9374a81-c453-4166-bb17-943fd631a662",
-      "company": "Trimble",
-      "title": "Product Management Intern",
-      "location": "Westminster, CO",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:3e046cae-e4a7-4f8c-a987-25789925a7f3",
-      "company": "Trimble",
-      "title": "Product Management Intern",
-      "location": "Westminster, CO",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-01T00:00:00+00:00"
-    },
-    {
       "id": "simplify:89b064ae-3cc1-4729-a0b8-fcf1d67b3418",
       "company": "The Hartford",
       "title": "Model & AI Risk Management Intern",
@@ -24926,30 +25186,6 @@
       "posted": "2026-11-30T00:00:00+00:00"
     },
     {
-      "id": "simplify:b3ecba47-0df2-4ed4-9de3-1ced40538176",
-      "company": "Trimble",
-      "title": "Firmware Engineer Intern",
-      "location": "Dayton, OH",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:b244da04-58ed-497d-96ed-ffff5f6e430b",
-      "company": "Trimble",
-      "title": "Electrical Engineer Intern",
-      "location": "Dayton, OH",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
       "id": "simplify:37d341cc-fdae-4247-9560-7bcd7e6f2e54",
       "company": "Travelers",
       "title": "Data Science Leadership Development Program Intern",
@@ -25266,18 +25502,6 @@
       "posted": "2026-11-30T00:00:00+00:00"
     },
     {
-      "id": "simplify:921e1cb2-1427-4a31-b163-872df75c61c8",
-      "company": "Bank of Montreal",
-      "title": "Software Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
       "id": "simplify:55821df9-e543-488c-bd8c-25cb8a2d01c9",
       "company": "Bank of Montreal",
       "title": "Software Developer Co-op Intern",
@@ -25323,32 +25547,6 @@
       "categories": [
         "Quantitative finance",
         "Finance and accounting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:c4265dc5-cc5b-456e-9afd-cf338941c13b",
-      "company": "Bank of Montreal",
-      "title": "Data Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:2cbcf249-591e-461b-b7e9-8f587dca153f",
-      "company": "Bank of Montreal",
-      "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
       ],
       "firstSeen": null,
       "posted": "2026-11-30T00:00:00+00:00"
@@ -25499,6 +25697,19 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
+      "posted": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:c2c9e307-708a-4d6b-8cdb-7fd2df9f24cb",
+      "company": "Baker Hughes",
+      "title": "Modelling and Data Analytics Intern",
+      "location": "Farnborough, UK",
+      "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
       "posted": "2026-11-27T00:00:00+00:00"
     },
     {
@@ -31005,6 +31216,18 @@
         "Software engineering"
       ],
       "firstSeen": null,
+      "posted": "2026-11-17T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
+      "company": "State Street",
+      "title": "Software Engineer Intern",
+      "location": "Quincy, MA",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
       "posted": "2026-11-17T00:00:00+00:00"
     },
     {
@@ -39279,18 +39502,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-10-29T20:42:00+00:00"
-    },
-    {
-      "id": "simplify:bfa01257-724c-4c7e-9a32-1bd1a99d9b9e",
-      "company": "Two Six Technologies",
-      "title": "Systems Software Engineer Intern",
-      "location": "Arlington County, Arlington, VA",
-      "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-29T14:26:33+00:00"
     },
     {
       "id": "simplify:751cb9fa-f552-4980-b185-35dd46e6f18e",
@@ -52467,19 +52678,6 @@
       ]
     },
     {
-      "id": "simplify:601997d3-10ff-480d-b969-07e2d092725a",
-      "company": "Blue Cross Blue Shield of Michigan",
-      "title": "Data Analytics Intern - HEDIS",
-      "location": "Detroit, MI",
-      "url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14838",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-28T14:19:07+00:00"
-    },
-    {
       "id": "simplify:c2e16231-2c63-42c4-b413-ef806c3b6211",
       "company": "Acuity",
       "title": "Data and AI Intern",
@@ -63854,6 +64052,20 @@
       "posted": "2026-08-21T00:00:00+00:00"
     },
     {
+      "id": "simplify:e557afc8-009d-464e-a765-a92b4a72e18a",
+      "company": "Blackstone",
+      "title": "Data Science Summer Analyst",
+      "location": "NYC",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862",
+      "categories": [
+        "AI, ML and data",
+        "Data science",
+        "Finance and accounting"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-08-21T00:00:00+00:00"
+    },
+    {
       "id": "simplify:7b4326db-4150-48f3-a6af-a5492b8a0b2a",
       "company": "Analog Devices",
       "title": "Analog Design Engineer Intern",
@@ -70167,6 +70379,18 @@
       ],
       "firstSeen": null,
       "posted": "2026-06-17T14:37:34+00:00"
+    },
+    {
+      "id": "simplify:9999c788-4faa-43a0-9300-8fef2f45873d",
+      "company": "Adaption Labs",
+      "title": "Modelling Resident",
+      "location": "Remote in USA",
+      "url": "https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T16:46:16.527671+00:00",
+      "posted": "2026-06-17T06:08:22+00:00"
     },
     {
       "id": "simplify:23548c7d-01ff-437f-ae9c-07e51f4c86b4",
