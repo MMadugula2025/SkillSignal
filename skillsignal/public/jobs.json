@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:12:01.631469+00:00",
+  "checkedAt": "2026-12-28T06:16:39.691241+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,81 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:5f03d209-17b9-4faa-80c1-bfa0abab06c7",
+      "company": "Advantest",
+      "title": "Electrical Engineer Intern",
+      "location": "San Jose, CA",
+      "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-28T06:16:39.691241+00:00",
+      "posted": "2026-12-27T23:40:13+00:00"
+    },
+    {
+      "id": "simplify:f82cf093-2110-4a0c-8316-bce6662b77de",
+      "company": "Associated",
+      "title": "Lifecycle Analyst Intern",
+      "location": "Hanover Park, IL",
+      "url": "https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T06:16:39.691241+00:00",
+      "posted": "2026-12-27T23:36:35+00:00"
+    },
+    {
+      "id": "simplify:a608baba-5b05-435d-8b46-c39ff80b3ee0",
+      "company": "Simmonds Precision Products",
+      "title": "Software Engineer Co-op",
+      "location": "Vergennes, VT",
+      "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+      "categories": [
+        "Hardware engineering",
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-28T06:16:39.691241+00:00",
+      "posted": "2026-12-27T23:35:11+00:00"
+    },
+    {
+      "id": "simplify:f3e708b5-ce6e-4a3c-91f6-6cf8b45c4d95",
+      "company": "Boston Public Health Commission",
+      "title": "AI Engineer Intern",
+      "location": "Boston, MA",
+      "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-28T06:16:39.691241+00:00",
+      "posted": "2026-12-27T23:31:33+00:00"
+    },
+    {
+      "id": "simplify:edfed8bc-68b4-4981-afb9-29803a3a0e05",
+      "company": "OceanFirst Bank",
+      "title": "Department Intern - Data and Engineering",
+      "location": "Red Bank, NJ",
+      "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-28T06:16:39.691241+00:00",
+      "posted": "2026-12-27T23:16:20+00:00"
+    },
+    {
+      "id": "simplify:58db9cdc-d8da-4f29-98fa-4a57764dc1fa",
+      "company": "Plymouth Rock Assurance",
+      "title": "Data Science Intern",
+      "location": "Boston, MA",
+      "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-28T06:16:39.691241+00:00",
+      "posted": "2026-12-27T23:06:29+00:00"
+    },
     {
       "id": "simplify:25c61361-a832-45f9-85f8-46bfb5d38014",
       "company": "CLEAR",
@@ -25215,47 +25290,11 @@
       "posted": "2026-11-30T00:00:00+00:00"
     },
     {
-      "id": "simplify:030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
-      "company": "Bank of Montreal",
-      "title": "Software Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
       "id": "simplify:7a0f1059-a3fb-4142-ac5e-468981347313",
       "company": "Bank of Montreal",
       "title": "Junior Software Developer Co-op Intern",
       "location": "Toronto, ON, Canada",
       "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:0833e02a-b108-45fd-979b-26a8b08ffebb",
-      "company": "Bank of Montreal",
-      "title": "Junior Software Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:0ce79688-8ef5-4ade-977c-c1f9f962eb71",
-      "company": "Bank of Montreal",
-      "title": "Junior Mainframe Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
       "categories": [
         "Software engineering"
       ],
@@ -25284,19 +25323,6 @@
       "categories": [
         "Quantitative finance",
         "Finance and accounting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
-      "company": "Bank of Montreal",
-      "title": "Data Scientist Intern Co-op",
-      "location": "Toronto, ON, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
-      "categories": [
-        "AI, ML and data",
-        "Data science"
       ],
       "firstSeen": null,
       "posted": "2026-11-30T00:00:00+00:00"
@@ -25400,19 +25426,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-11-28T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:e473c3fe-63c0-4a4e-be41-a27e89b8f122",
-      "company": "Microsoft",
-      "title": "Research Intern - Distributed AI systems for agentic workflows",
-      "location": "Cambridge, UK",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-27T23:55:59+00:00"
     },
     {
       "id": "simplify:5697b42b-a6eb-412b-baa0-0510105eca3d",
@@ -32915,18 +32928,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-11-12T02:51:52+00:00"
-    },
-    {
-      "id": "simplify:cfdccbd3-a69e-4b33-a025-344e263dac2d",
-      "company": "Meta",
-      "title": "Research Scientist Intern",
-      "location": "Menlo Park, CA",
-      "url": "https://www.metacareers.com/jobs/2690374264750493",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-12T02:18:59+00:00"
     },
     {
       "id": "simplify:90f83c10-7dfd-4e63-a95c-5a362f8e27a7",
@@ -49657,32 +49658,6 @@
       "posted": "2026-10-06T00:00:00+00:00"
     },
     {
-      "id": "simplify:fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
-      "company": "ABB",
-      "title": "AI Engineering Intern - Business Systems",
-      "location": "Cary, NC",
-      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
-      "categories": [
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-06T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:f8e5913f-abf8-4eed-838d-d784c5b7907b",
-      "company": "ABB",
-      "title": "AI Engineering ERP Intern",
-      "location": "Cary, NC",
-      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
-      "categories": [
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-06T00:00:00+00:00"
-    },
-    {
       "id": "greenhouse:cloudflare:8245197",
       "company": "Cloudflare",
       "title": "Software Engineer Intern (2027)",
@@ -52472,25 +52447,6 @@
         "Tableau",
         "Power BI",
         "AutoCAD"
-      ]
-    },
-    {
-      "id": "greenhouse:lyft:8802222002",
-      "company": "Lyft",
-      "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
-      "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
-      "categories": [
-        "Finance and accounting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-28T17:33:25-04:00",
-      "skills": [
-        "Python",
-        "SQL",
-        "Excel",
-        "Data analysis",
-        "Project management"
       ]
     },
     {
