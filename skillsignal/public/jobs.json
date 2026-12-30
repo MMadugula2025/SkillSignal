@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T06:12:34.545823+00:00",
+  "checkedAt": "2026-12-30T14:14:43.917103+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,166 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:6ac2e364-495e-444e-af86-7251d6903028",
+      "company": "DC Water",
+      "title": "Water Infrastructure Intern - Water Infrastructure",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:30+00:00"
+    },
+    {
+      "id": "simplify:efdea02d-84a8-4ce8-b797-d95402a2a647",
+      "company": "DC Water",
+      "title": "Summer Intern Project Management Information Systems Analyst",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:30+00:00"
+    },
+    {
+      "id": "simplify:837e82aa-937b-4c69-b939-eac8bf2ab8de",
+      "company": "DC Water",
+      "title": "GIS Intern - GIS",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:30+00:00"
+    },
+    {
+      "id": "simplify:e76090c7-3be4-4d0d-99ec-6ce33ae26e5b",
+      "company": "DC Water",
+      "title": "Water Infrastructure Intern",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:ccbc5d59-f5e1-4be6-865c-dab6312da062",
+      "company": "DC Water",
+      "title": "Water Infrastructure Intern",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:2eba14bc-a17c-47e8-adb0-03cc1e684053",
+      "company": "DC Water",
+      "title": "Water Infrastructure Intern",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:750e8bc9-7be9-4d74-8242-33786ffcf37e",
+      "company": "DC Water",
+      "title": "Summer Intern - Pumping Data Analytics",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:31577aec-b901-4276-9ac5-c2bbd6b81af3",
+      "company": "DC Water",
+      "title": "Summer Intern - Operations Asset Management",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382",
+      "categories": [
+        "AI, ML and data",
+        "Operations and supply chain"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:f7389db5-8117-42b6-bd4a-c2e7b57c2f85",
+      "company": "DC Water",
+      "title": "Summer Intern - LFDC Inventory Data",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:aea92f4c-4c69-49be-a96f-50e58ee457c0",
+      "company": "DC Water",
+      "title": "Summer Intern - Innovation",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:f72b8eb1-f835-4320-8b01-3ef8c671267c",
+      "company": "DC Water",
+      "title": "Summer Intern - IT-Data and Analytics",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:3bc85f27-175b-4124-b872-5e256d14fb12",
+      "company": "DC Water",
+      "title": "Facilities Asset Data Analytics Intern",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
+    {
+      "id": "simplify:d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9",
+      "company": "DC Water",
+      "title": "Engineering and Technical Services Planning Intern - Multiple Teams",
+      "location": "Washington, DC",
+      "url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-12-30T10:36:29+00:00"
+    },
     {
       "id": "simplify:aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
       "company": "ENGIE",
@@ -1007,20 +1167,6 @@
       ],
       "firstSeen": "2026-12-29T01:49:21.154542+00:00",
       "posted": "2026-12-28T20:10:22+00:00"
-    },
-    {
-      "id": "simplify:d601f6ab-c940-45f6-88b4-29f292340acc",
-      "company": "Oak Ridge National Laboratory",
-      "title": "Postdoctoral Research Associate Intern - AI for Lab Operations",
-      "location": "Oak Ridge, TN",
-      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML",
-        "Operations and supply chain"
-      ],
-      "firstSeen": "2026-12-29T01:49:21.154542+00:00",
-      "posted": "2026-12-28T20:06:09+00:00"
     },
     {
       "id": "simplify:f6937a2c-107b-4331-8ee7-a4081c3a6c76",
@@ -7610,18 +7756,6 @@
       "posted": "2026-12-23T13:11:58+00:00"
     },
     {
-      "id": "simplify:d33b301b-2b58-406b-91df-e83c25f6ec22",
-      "company": "Government of Nova Scotia",
-      "title": "Agricultural Data Solutions Intern",
-      "location": "Bible Hill, NS, Canada",
-      "url": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-23T10:40:11+00:00"
-    },
-    {
       "id": "simplify:08f56bc5-cce9-425d-9c29-e94b626be877",
       "company": "City of Huntsville",
       "title": "GIS Technical Assistant Intern",
@@ -9577,20 +9711,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-21T15:53:33+00:00"
-    },
-    {
-      "id": "simplify:f34a4240-bf25-49cf-bcc6-90b373a15d14",
-      "company": "Paccar",
-      "title": "Pricing & Sales Analytics Intern",
-      "location": "Bellevue, WA",
-      "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics",
-        "Sales and business development"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-21T15:28:54+00:00"
     },
     {
       "id": "simplify:47975ba8-2ff8-410c-8b5a-20aa8d9c7619",
@@ -12788,27 +12908,6 @@
       "posted": "2026-12-17T00:00:00+00:00"
     },
     {
-      "id": "simplify:99ee61c9-6bf3-47a5-a1ce-f0f25ae64639",
-      "company": "State Street",
-      "title": "Product Intern - Data Intelligence",
-      "location": "Boston, MA",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-17T00:00:00+00:00",
-      "skills": [
-        "Python",
-        "SQL",
-        "Excel",
-        "PowerPoint",
-        "Tableau",
-        "Statistics",
-        "Data analysis"
-      ]
-    },
-    {
       "id": "simplify:2173f5ad-75e2-44be-af34-96e2fa906857",
       "company": "Selective Insurance",
       "title": "IT Data Engineering Intern",
@@ -13883,18 +13982,6 @@
       "posted": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "simplify:5ba747ea-ca4e-4461-ad60-fbaf626aabe4",
-      "company": "Roche",
-      "title": "Digital Pathology Intern",
-      "location": "Santa Clara, CA",
-      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
-    },
-    {
       "id": "simplify:aaffe63b-d42b-41c9-ab93-2b44815c078c",
       "company": "RLI",
       "title": "Data Scientist Intern",
@@ -14059,18 +14146,6 @@
       "posted": "2026-12-16T00:00:00+00:00"
     },
     {
-      "id": "simplify:1cdfcb78-85ed-4337-835b-f5000d3c080b",
-      "company": "Genentech",
-      "title": "Data and Digital Catalysts Intern",
-      "location": "South SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
-    },
-    {
       "id": "simplify:e88698de-2cc2-4664-a913-402c3ec9e6f9",
       "company": "Genentech",
       "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
@@ -14079,19 +14154,6 @@
       "categories": [
         "Software engineering",
         "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:087352c6-4937-4958-8ccc-f98aff7aa91e",
-      "company": "Genentech",
-      "title": "2027 Summer Intern - AI Biology & Translation",
-      "location": "South SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
       ],
       "firstSeen": null,
       "posted": "2026-12-16T00:00:00+00:00"
@@ -19423,21 +19485,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-09T14:46:00+00:00"
-    },
-    {
-      "id": "simplify:f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
-      "company": "Dare",
-      "title": "Trading Intern",
-      "location": "London, UK",
-      "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
-      "categories": [
-        "Quantitative finance"
-      ],
-      "firstSeen": "2026-12-27T22:12:01.631469+00:00",
-      "posted": "2026-12-09T14:38:41+00:00",
-      "skills": [
-        "Excel"
-      ]
     },
     {
       "id": "simplify:59f715e6-566f-4ef8-864c-49081924e9d2",
@@ -68044,6 +68091,18 @@
       "posted": "2026-08-04T06:20:07+00:00"
     },
     {
+      "id": "simplify:43a2a7c2-28cb-4d16-9914-b1e324a8c4a5",
+      "company": "Samsara",
+      "title": "Software Engineering Intern",
+      "location": "London, UK",
+      "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
+      "posted": "2026-08-03T22:32:39+00:00"
+    },
+    {
       "id": "simplify:6339287b-3f1f-45ea-964d-65549925660a",
       "company": "SpaceX",
       "title": "Software Engineering Intern/Co-op",
@@ -68213,22 +68272,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-08-03T14:20:12+00:00"
-    },
-    {
-      "id": "greenhouse:samsara:8082093",
-      "company": "Samsara",
-      "title": "Software Engineering Internship - London",
-      "location": "London - UK2",
-      "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-08-03T12:00:00-04:00",
-      "skills": [
-        "TypeScript",
-        "React"
-      ]
     },
     {
       "id": "simplify:09941b8a-df5a-4b38-83d0-d44aca79128c",
@@ -72814,23 +72857,6 @@
         "TypeScript",
         "C++",
         "React"
-      ]
-    },
-    {
-      "id": "greenhouse:point72:8018862002",
-      "company": "Point72",
-      "title": "Quantitative Research Intern (NLP)",
-      "location": "New York",
-      "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
-      "categories": [
-        "Data science"
-      ],
-      "firstSeen": null,
-      "posted": "2025-05-31T11:00:10-04:00",
-      "skills": [
-        "Python",
-        "Statistics",
-        "Machine learning"
       ]
     },
     {
