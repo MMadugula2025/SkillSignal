@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T14:14:43.917103+00:00",
+  "checkedAt": "2026-12-30T23:51:08.394842+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,476 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:17193f64-85ce-4d8f-adb7-ade127070c87",
+      "company": "Univera Healthcare",
+      "title": "College Intern - AI Engineering",
+      "location": "Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY",
+      "url": "https://careers.univerahealthcare.com/us/en/job/JR104463",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:25:38+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Git",
+        "Statistics",
+        "Machine learning",
+        "Project management"
+      ]
+    },
+    {
+      "id": "simplify:0455bf2e-b9b2-4666-948b-9735fcd88d35",
+      "company": "Brooks Running",
+      "title": "AI & Data Innovation Intern",
+      "location": "Seattle, WA",
+      "url": "https://careers.brooksrunning.com/us/en/job/P-100099",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:22:59+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Excel",
+        "PowerPoint",
+        "Statistics",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:1a20849d-4268-4a26-a6be-7d3093289f38",
+      "company": "Brooks Running",
+      "title": "Run Research Data Science Intern",
+      "location": "Seattle, WA",
+      "url": "https://careers.brooksrunning.com/us/en/job/P-100095",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:22:58+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "PowerPoint",
+        "Tableau",
+        "Power BI"
+      ]
+    },
+    {
+      "id": "simplify:abcb9657-9e7e-4ff4-9f6c-9d1ad83bc45f",
+      "company": "Brooks Running",
+      "title": "Footwear Product Line Management Intern",
+      "location": "Seattle, WA",
+      "url": "https://careers.brooksrunning.com/us/en/job/P-100094",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:22:58+00:00",
+      "skills": [
+        "Excel",
+        "PowerPoint"
+      ]
+    },
+    {
+      "id": "simplify:65339725-4160-4ea9-8dfc-19d1dd330a56",
+      "company": "Brooks Running",
+      "title": "AI and Data Innovation Intern",
+      "location": "Seattle, WA",
+      "url": "https://careers.brooksrunning.com/us/en/job/P-100098",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:22:58+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "C++",
+        "SQL",
+        "Excel",
+        "PowerPoint",
+        "Tableau",
+        "Power BI",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:65717b45-7c8b-4976-be24-ae70ec462779",
+      "company": "MITRE",
+      "title": "Data Science Intern",
+      "location": "McLean, VA",
+      "url": "https://careers.mitre.org/us/en/job/R118209",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:42+00:00",
+      "skills": [
+        "Statistics",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:8d44eb00-8cdc-47c1-8172-71206ff52b10",
+      "company": "MITRE",
+      "title": "Autonomous Systems Intern",
+      "location": "McLean, VA",
+      "url": "https://careers.mitre.org/us/en/job/R117720",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:41+00:00",
+      "skills": [
+        "Python",
+        "Git",
+        "MATLAB",
+        "Machine learning"
+      ]
+    },
+    {
+      "id": "simplify:3517b097-97f1-40bc-a2e0-656dae0cf036",
+      "company": "MITRE",
+      "title": "AI Engineer Intern",
+      "location": "McLean, VA; Bedford, MA",
+      "url": "https://careers.mitre.org/us/en/job/R117620",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:38+00:00",
+      "skills": [
+        "Python",
+        "Git",
+        "Statistics",
+        "Machine learning"
+      ]
+    },
+    {
+      "id": "simplify:3de27b82-8439-4448-b686-9562d05e1abe",
+      "company": "MITRE",
+      "title": "Economic Research & Data Analytics Intern",
+      "location": "Bedford, MA",
+      "url": "https://careers.mitre.org/us/en/job/R118139",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:36+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "R",
+        "MATLAB",
+        "PowerPoint",
+        "Power BI",
+        "Statistics",
+        "Machine learning"
+      ]
+    },
+    {
+      "id": "simplify:6323d7e3-7115-4f27-aa23-483404da8ece",
+      "company": "MITRE",
+      "title": "Generative and Agentic AI Intern",
+      "location": "McLean, VA; Bedford, MA",
+      "url": "https://careers.mitre.org/us/en/job/R117796",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:35+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "MATLAB",
+        "Machine learning"
+      ]
+    },
+    {
+      "id": "simplify:2c1aaae6-7545-4cc6-9e1b-ec9cee321841",
+      "company": "MITRE",
+      "title": "Data Science Intern",
+      "location": "McLean, VA; Bedford, MA",
+      "url": "https://careers.mitre.org/us/en/job/R117632",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:35+00:00",
+      "skills": [
+        "Python",
+        "R",
+        "SQL",
+        "Git",
+        "Tableau",
+        "Power BI",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:6a9c543f-25ba-4584-b576-e3b71e9c2a8a",
+      "company": "MITRE",
+      "title": "AI Solutions Architect Intern",
+      "location": "McLean, VA; Bedford, MA; San Diego, CA",
+      "url": "https://careers.mitre.org/us/en/job/R117733",
+      "categories": [
+        "Software engineering",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:35+00:00",
+      "skills": [
+        "Python",
+        "Machine learning",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:a94cd774-a1ef-438b-abc0-a0155457c347",
+      "company": "MITRE",
+      "title": "Trustworthy AI Intern",
+      "location": "McLean, VA",
+      "url": "https://careers.mitre.org/us/en/job/R117833",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:34+00:00",
+      "skills": [
+        "Python"
+      ]
+    },
+    {
+      "id": "simplify:96743149-9e4d-4da4-b1c5-430482a89279",
+      "company": "MITRE",
+      "title": "Data Science and Engineering Intern",
+      "location": "McLean, VA",
+      "url": "https://careers.mitre.org/us/en/job/R117661",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:18:34+00:00",
+      "skills": [
+        "Python",
+        "Java",
+        "R",
+        "SQL",
+        "Git",
+        "Linux",
+        "MATLAB",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:1236f25c-0ee5-4b73-a6fc-70907fc33333",
+      "company": "Genmab",
+      "title": "Data Engineer and Analyst Intern - Databricks",
+      "location": "Princeton, NJ",
+      "url": "https://careers.genmab.com/global/en/job/R18979",
+      "categories": [
+        "AI, ML and data",
+        "Data engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:14:09+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Azure",
+        "Power BI"
+      ]
+    },
+    {
+      "id": "simplify:f5473b6e-8945-4a40-95e8-806380cd1ed8",
+      "company": "Genmab",
+      "title": "Clinical Biomarker Data Analytics Intern",
+      "location": "Princeton, NJ",
+      "url": "https://careers.genmab.com/global/en/job/R19035",
+      "categories": [
+        "Software engineering",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:14:07+00:00",
+      "skills": [
+        "Python",
+        "Git",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:fcce3234-0f40-450a-9fc1-d2295c6bd71a",
+      "company": "Genmab",
+      "title": "US Market Data & Technology Intern",
+      "location": "Princeton, NJ",
+      "url": "https://careers.genmab.com/global/en/job/R18523",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:14:05+00:00",
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:b8f005da-555e-4f44-ad40-f507db5e90c5",
+      "company": "Colorfuel",
+      "title": "Software Developer Intern",
+      "location": "Minneapolis, MN",
+      "url": "https://colorfuel.bamboohr.com/careers/59/",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:05:44+00:00"
+    },
+    {
+      "id": "simplify:d60a55b3-d538-4f21-8cad-dc56bdae43bf",
+      "company": "UVA Health",
+      "title": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer",
+      "location": "Charlottesville, VA",
+      "url": "https://careers.uvahealth.org/us/en/job/R0089451",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T23:05:09+00:00",
+      "skills": [
+        "C++",
+        "C#"
+      ]
+    },
+    {
+      "id": "simplify:e6df1a31-adcb-4062-82ce-0050eaad9e04",
+      "company": "Teradyne",
+      "title": "Design and Verification Engineer Co-op",
+      "location": "North Reading, MA",
+      "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800/?ats=successfactors",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T20:09:02+00:00"
+    },
+    {
+      "id": "simplify:8d561455-9827-4344-aba0-2e2eb80b3dbd",
+      "company": "SIG SAUER",
+      "title": "Electrical Engineering Intern",
+      "location": "Exeter, NH",
+      "url": "https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T19:45:39+00:00"
+    },
+    {
+      "id": "simplify:9e1e0374-3b8d-4243-8b9c-3909b531b55c",
+      "company": "SiTime",
+      "title": "Applications Engineer Co-op",
+      "location": "Ottawa, ON, Canada",
+      "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4567390009",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T18:56:01+00:00",
+      "skills": [
+        "Python"
+      ]
+    },
+    {
+      "id": "simplify:1f76928c-8344-4410-8498-51a5499ebdc8",
+      "company": "Rocket Lab Corporation",
+      "title": "Information Systems Intern",
+      "location": "Albuquerque, NM",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T18:55:26+00:00",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "React",
+        "Node.js"
+      ]
+    },
+    {
+      "id": "simplify:17d145eb-0b29-4a9b-b60c-8dcc54c260c4",
+      "company": "Astera Labs",
+      "title": "MRP Data Analyst Intern",
+      "location": "San Jose, CA",
+      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T18:40:21+00:00",
+      "skills": []
+    },
+    {
+      "id": "simplify:499aa45a-63c9-422a-8d51-2bdd6441dc60",
+      "company": "Muon Space",
+      "title": "Product Management Intern - Information Systems",
+      "location": "San Jose, CA",
+      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T17:42:04+00:00",
+      "skills": [
+        "SQL",
+        "Figma"
+      ]
+    },
+    {
+      "id": "simplify:e300dd9c-1434-4007-b322-934f07a02c28",
+      "company": "Green Bay Packaging",
+      "title": "Data Analytics Intern",
+      "location": "Green Bay, WI",
+      "url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T16:08:07+00:00"
+    },
     {
       "id": "simplify:6ac2e364-495e-444e-af86-7251d6903028",
       "company": "DC Water",
@@ -244,6 +714,133 @@
       ],
       "firstSeen": "2026-12-30T06:12:34.545823+00:00",
       "posted": "2026-12-30T00:00:01+00:00"
+    },
+    {
+      "id": "simplify:6a96df0e-b3b0-4c7e-b470-38a718ba4430",
+      "company": "United Airlines",
+      "title": "Digital Technology Intern",
+      "location": "Houston, TX; Chicago, IL",
+      "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "SQL",
+        "AWS",
+        "Azure",
+        "Statistics",
+        "Machine learning",
+        "Data analysis"
+      ]
+    },
+    {
+      "id": "simplify:6f0465f0-0bc4-4bd3-8f02-993c3d0d6c34",
+      "company": "Terac",
+      "title": "Engineering Intern",
+      "location": "SF",
+      "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00",
+      "skills": [
+        "Python",
+        "TypeScript",
+        "React",
+        "AWS",
+        "Market research"
+      ]
+    },
+    {
+      "id": "simplify:d59955b0-fde2-4ac8-ba48-2597281b5582",
+      "company": "Royal Bank of Canada",
+      "title": "Data Engineer Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458",
+      "categories": [
+        "AI, ML and data",
+        "Data engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:31cefeaa-484d-41a4-b2bf-e01803e2c9bf",
+      "company": "Moog",
+      "title": "Software Engineer Intern",
+      "location": "Torrance, CA",
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
+      "categories": [
+        "Hardware engineering",
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:042429df-22ed-4bf4-b86e-05716343d4da",
+      "company": "Haemonetics",
+      "title": "Software Development Intern - R&D",
+      "location": "Boston, MA",
+      "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:da164d6b-0ed9-42d4-8706-fc43682a44ae",
+      "company": "Haemonetics",
+      "title": "Service Org Analytics Intern",
+      "location": "Boston, MA",
+      "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:f67cc59c-d77b-47f2-a7aa-111f07f97956",
+      "company": "Bank of Montreal",
+      "title": "Business Analyst Co-op Intern - Data and Change Management",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:867e1e04-9ac5-49ba-ad2f-686b976146a4",
+      "company": "Bank of Montreal",
+      "title": "Business Analyst Co-op Intern - Data and Change Management",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:f936c287-0e45-4dd3-83de-cd4ab23fff1a",
+      "company": "Analytical Mechanics Associates",
+      "title": "Fellow",
+      "location": "Hampton, VA",
+      "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/MARVL--NXSS-Fellow_R-100905",
+      "categories": [
+        "AI, ML and data"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "simplify:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998",
@@ -1293,19 +1890,6 @@
       ],
       "firstSeen": "2026-12-29T01:49:21.154542+00:00",
       "posted": "2026-12-28T19:51:49+00:00"
-    },
-    {
-      "id": "simplify:964d444d-29a7-4571-9799-d60c169ff0ab",
-      "company": "Boehringer Ingelheim",
-      "title": "IT Advanced Applications Co-op - AI",
-      "location": "Athens, GA",
-      "url": "https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors",
-      "categories": [
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": "2026-12-29T01:49:21.154542+00:00",
-      "posted": "2026-12-28T19:51:39+00:00"
     },
     {
       "id": "simplify:2677633c-24fb-43c4-9f05-cb565f10fa7b",
@@ -3865,18 +4449,6 @@
       "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs",
       "categories": [
         "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T15:09:08+00:00"
-    },
-    {
-      "id": "simplify:06cfcb75-8d84-425d-9396-ab2017e8bebb",
-      "company": "Farm Bureau Financial Services",
-      "title": "Information Technology Intern",
-      "location": "West Des Moines, IA",
-      "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs",
-      "categories": [
-        "Software engineering"
       ],
       "firstSeen": null,
       "posted": "2026-12-26T15:09:08+00:00"
@@ -7060,19 +7632,6 @@
       "posted": "2026-12-24T23:35:59+00:00"
     },
     {
-      "id": "simplify:b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
-      "company": "Kaiser Permanente",
-      "title": "Data Analytics Intern",
-      "location": "Tustin, CA",
-      "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-24T19:57:22+00:00"
-    },
-    {
       "id": "simplify:af909ffe-a2dc-4cbd-af5d-f0bcd785d494",
       "company": "Public Service Enterprise Group",
       "title": "IT Intern - EAPS Integration",
@@ -8116,18 +8675,6 @@
       "posted": "2026-12-23T00:00:00+00:00"
     },
     {
-      "id": "simplify:f38f8dc7-ad1c-4351-a368-0aa6cb58b03e",
-      "company": "Booz Allen",
-      "title": "Hardware Test Engineer Intern",
-      "location": "Rome, NY",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-23T00:00:00+00:00"
-    },
-    {
       "id": "simplify:f317928d-d840-4656-9f49-bd05e31ea766",
       "company": "BDO Canada",
       "title": "Technical Consulting Co-op Intern - Multiple Teams",
@@ -8555,19 +9102,6 @@
       "skills": [
         "Python"
       ]
-    },
-    {
-      "id": "simplify:6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
-      "company": "Bosch Home Comfort",
-      "title": "Software Engineer Intern - Agentic AI Platform",
-      "location": "Sunnyvale, CA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-      "categories": [
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-22T14:01:17+00:00"
     },
     {
       "id": "simplify:f86a9f2c-dc54-41eb-9308-474ef2c8d441",
@@ -10251,6 +10785,19 @@
       "posted": "2026-12-21T00:00:00+00:00"
     },
     {
+      "id": "simplify:e9a17446-8dc1-487d-bbf3-e6be24a3be72",
+      "company": "Callaway Golf",
+      "title": "Artificial Intelligence Intern",
+      "location": "Carlsbad, CA",
+      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-21T00:00:00+00:00"
+    },
+    {
       "id": "simplify:45de1337-764e-4872-a702-770dfe1e4a04",
       "company": "Booz Allen",
       "title": "Software Engineer Intern",
@@ -10588,18 +11135,6 @@
       "title": "Junior Software Development Engineer Intern - Junior Developer Program",
       "location": "Detroit, MI",
       "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-18T23:52:58+00:00"
-    },
-    {
-      "id": "simplify:daca505e-1cf5-47ca-93a8-4d2e84ff658c",
-      "company": "Amazon",
-      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
       "categories": [
         "Software engineering"
       ],
@@ -12896,6 +13431,19 @@
       "posted": "2026-12-17T00:07:25+00:00"
     },
     {
+      "id": "simplify:727ab20b-e2ef-4a6b-8585-2bee478f7ce5",
+      "company": "WPS Health Solutions",
+      "title": "Data & AI Governance Analyst Intern",
+      "location": "Madison, WI",
+      "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
+      "categories": [
+        "AI, ML and data",
+        "AI / ML"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-12-17T00:02:59+00:00"
+    },
+    {
       "id": "simplify:e82c5659-e5c8-46fe-91d2-57693d4a4f90",
       "company": "VELCO",
       "title": "GIS Intern",
@@ -13716,19 +14264,6 @@
       "posted": "2026-12-16T00:04:24+00:00"
     },
     {
-      "id": "simplify:d560bb66-c86c-4ce5-bf64-31bc2ad10284",
-      "company": "WPS Health Solutions",
-      "title": "Data Analyst Intern",
-      "location": "Madison, WI",
-      "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-      "categories": [
-        "AI, ML and data",
-        "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-16T00:01:55+00:00"
-    },
-    {
       "id": "simplify:f7c8b0e4-0c82-44b8-bf50-2e4bac3008d1",
       "company": "Amazon",
       "title": "Software Engineer Intern",
@@ -14141,19 +14676,6 @@
       "url": "https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false",
       "categories": [
         "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:e88698de-2cc2-4664-a913-402c3ec9e6f9",
-      "company": "Genentech",
-      "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
-      "location": "South SF",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040",
-      "categories": [
-        "Software engineering",
-        "Data analytics"
       ],
       "firstSeen": null,
       "posted": "2026-12-16T00:00:00+00:00"
@@ -18016,52 +18538,6 @@
       "posted": "2026-12-11T00:00:00+00:00"
     },
     {
-      "id": "simplify:adde9f92-2d26-4bc3-aaa4-c05971d05d30",
-      "company": "CarMax",
-      "title": "Software Engineering & AI Intern",
-      "location": "Richmond, VA",
-      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
-      "categories": [
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:71507092-066d-4094-8f56-c1fc0c61e782",
-      "company": "CarMax",
-      "title": "Software Engineer Intern - Pay Platform",
-      "location": "Richmond, VA",
-      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:c059d7ba-bf10-4673-9e08-f4b6f78afacc",
-      "company": "CarMax",
-      "title": "Software Engineer Intern - HR Platform",
-      "location": "Richmond, VA",
-      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462",
-      "categories": [
-        "Software engineering",
-        "People and recruiting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-11T00:00:00+00:00",
-      "skills": [
-        "Python",
-        "Java",
-        "JavaScript",
-        "TypeScript",
-        "C#",
-        "SQL"
-      ]
-    },
-    {
       "id": "simplify:d3f7e2f0-9239-42b7-ac44-26aa40546870",
       "company": "CME Group",
       "title": "Applied AI Research Intern",
@@ -20072,18 +20548,6 @@
       "posted": "2026-12-09T00:00:00+00:00"
     },
     {
-      "id": "simplify:5774c34f-d7bb-4224-ad92-641e5da1f0e6",
-      "company": "Booz Allen",
-      "title": "Software Developer Intern",
-      "location": "McLean, VA",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-09T00:00:00+00:00"
-    },
-    {
       "id": "simplify:74492bd2-3b0c-4a10-89bf-4271afe99550",
       "company": "Bayesian Health",
       "title": "Data Science Intern",
@@ -20555,18 +21019,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-08T16:58:00+00:00"
-    },
-    {
-      "id": "simplify:1f769c65-0ee5-4abb-a597-1eae68f446da",
-      "company": "Validus Risk Management",
-      "title": "Macro Strategies Intern Co-op",
-      "location": "Toronto, ON, Canada",
-      "url": "https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply",
-      "categories": [
-        "Quantitative finance"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-08T15:18:17+00:00"
     },
     {
       "id": "simplify:bc9dd616-1c69-4f0e-aab4-0570894b0fc0",
@@ -24756,18 +25208,6 @@
       "posted": "2026-12-02T00:00:00+00:00"
     },
     {
-      "id": "simplify:46f334fc-c4fd-46ce-87c9-867983a2397f",
-      "company": "First PREMIER Bank",
-      "title": "Software Development Intern",
-      "location": "Sioux Falls, SD",
-      "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-02T00:00:00+00:00"
-    },
-    {
       "id": "simplify:9c50a221-76ff-42b7-a5dc-0ed7ed014075",
       "company": "Boston Dynamics",
       "title": "Electrical Engineer Co-op",
@@ -24991,19 +25431,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-01T23:24:40+00:00"
-    },
-    {
-      "id": "simplify:6e0c2b7f-c812-48b8-9ccc-a65247a48284",
-      "company": "W.W. Grainger",
-      "title": "Data Science Intern",
-      "location": "Lake Forest, IL",
-      "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
-      "categories": [
-        "AI, ML and data",
-        "Data science"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-01T23:24:36+00:00"
     },
     {
       "id": "simplify:99531ba5-ae13-4b70-b465-14adcb2509b2",
@@ -25443,23 +25870,6 @@
       "firstSeen": null,
       "posted": "2026-12-01T03:00:35-05:00",
       "skills": []
-    },
-    {
-      "id": "greenhouse:robinhood:8421830",
-      "company": "Robinhood",
-      "title": "Finance and Strategy Intern (Summer 2027)",
-      "location": "Menlo Park, CA; New York, NY",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-      "categories": [
-        "Finance and accounting"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-01T03:00:35-05:00",
-      "skills": [
-        "Excel",
-        "PowerPoint",
-        "Accounting"
-      ]
     },
     {
       "id": "greenhouse:robinhood:8430292",
@@ -27867,18 +28277,6 @@
       "posted": "2026-11-25T00:00:00+00:00"
     },
     {
-      "id": "simplify:07fa3ffd-e710-430b-b375-70c3bfd7b64a",
-      "company": "Apex",
-      "title": "Software Engineering Operating Systems Intern",
-      "location": "LA",
-      "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-25T00:00:00+00:00"
-    },
-    {
       "id": "simplify:1c727b5e-5f4c-4dfc-8ccf-2f9bd5cb960c",
       "company": "Apex",
       "title": "Flight Software Engineer Intern",
@@ -28659,18 +29057,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-11-23T05:00:00+00:00"
-    },
-    {
-      "id": "simplify:f49fbeee-8f3c-4c12-9e7f-022d133abd73",
-      "company": "ZOLL Medical",
-      "title": "Software Engineer Intern",
-      "location": "Chelmsford, MA",
-      "url": "https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-23T00:00:00+00:00"
     },
     {
       "id": "simplify:f7c98408-bca1-4617-b882-20d4f9b89482",
@@ -29519,6 +29905,19 @@
       ],
       "firstSeen": null,
       "posted": "2026-11-20T23:21:34+00:00"
+    },
+    {
+      "id": "simplify:3cd3dd8e-6e78-4ad0-9302-7411cc183eac",
+      "company": "First Merchants Bank",
+      "title": "Treasury Management Product Intern",
+      "location": "Columbus, OH",
+      "url": "https://recruiting.ultipro.com/FIR1024FRME/JobBoard/d8ba2a8e-910f-42cf-9614-28c6f0ccdee4/OpportunityDetail?opportunityId=affbbaee-6ee2-45f7-a52b-7accf4458029",
+      "categories": [
+        "Product management",
+        "Finance and accounting"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-11-20T23:21:27+00:00"
     },
     {
       "id": "simplify:345f4ca0-e9df-4ce7-8726-b732420f841d",
@@ -34219,19 +34618,6 @@
       "posted": "2026-11-12T18:22:23+00:00"
     },
     {
-      "id": "simplify:c9cd8a2c-b2a1-4fdc-8da8-ac6280af7873",
-      "company": "Robert Bosch Venture Capital",
-      "title": "AI Research Intern - Time Series Foundation Models",
-      "location": "Sunnyvale, CA",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-12T16:12:36+00:00"
-    },
-    {
       "id": "simplify:0d0fdb69-72bc-4bfc-bbc6-450f5d8ce54f",
       "company": "PhysicsX",
       "title": "Data Science Intern",
@@ -37419,6 +37805,18 @@
       "posted": "2026-11-06T00:00:00+00:00"
     },
     {
+      "id": "simplify:141dbf1a-3431-4425-9d88-1a10fb649f64",
+      "company": "Moog",
+      "title": "Electrical Engineering Intern",
+      "location": "Torrance, CA",
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-11-06T00:00:00+00:00"
+    },
+    {
       "id": "simplify:1bea7135-a53d-4c0b-9fe8-2b83b54f192c",
       "company": "Mistral AI",
       "title": "AI Scientist Intern",
@@ -37503,6 +37901,32 @@
         "AI / ML"
       ],
       "firstSeen": null,
+      "posted": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:d7864299-e227-410a-a6af-4db6bbe02bbe",
+      "company": "Bank of Montreal",
+      "title": "Quantitative Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097-1",
+      "categories": [
+        "AI, ML and data",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-11-06T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:c22cb954-f243-469a-9653-9f81c3401497",
+      "company": "Bank of Montreal",
+      "title": "Quantitative Analyst Co-op Intern",
+      "location": "Toronto, ON, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
+      "categories": [
+        "Quantitative finance",
+        "Data science"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
       "posted": "2026-11-06T00:00:00+00:00"
     },
     {
@@ -39234,19 +39658,6 @@
         "AI / ML"
       ],
       "firstSeen": null,
-      "posted": "2026-11-03T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:85296cc2-e177-4e6b-a942-962f6643c9b5",
-      "company": "CareSource",
-      "title": "Data Science Intern",
-      "location": "Remote in USA",
-      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306",
-      "categories": [
-        "AI, ML and data",
-        "Data science"
-      ],
-      "firstSeen": "2026-12-29T23:31:49.232472+00:00",
       "posted": "2026-11-03T00:00:00+00:00"
     },
     {
@@ -42568,20 +42979,6 @@
       "posted": "2026-10-26T00:00:00+00:00"
     },
     {
-      "id": "simplify:10a05117-a7ef-46fb-8efd-30906c28cd60",
-      "company": "Danaher",
-      "title": "Supply Chain AI Co-op",
-      "location": "Indiana",
-      "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/USA---Indianapolis---Multiple-OpCo/Computer-Science-Data-AI-Co-op-Supply-Chain_R1320599",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML",
-        "Operations and supply chain"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-26T00:00:00+00:00"
-    },
-    {
       "id": "simplify:b3b5266a-b857-4999-8c6f-daa45fa2c9e6",
       "company": "Cohesity",
       "title": "Software Engineer Intern",
@@ -43639,18 +44036,6 @@
       "url": "https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96/application?embed=true",
       "categories": [
         "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-23T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:598f7d86-9ae9-4217-9a5c-b8cdda8d7431",
-      "company": "TELUS Digital",
-      "title": "Software Engineering Intern Co-op",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
-      "categories": [
-        "Software engineering"
       ],
       "firstSeen": null,
       "posted": "2026-10-23T00:00:00+00:00"
@@ -44767,19 +45152,6 @@
       "categories": [
         "AI, ML and data",
         "Operations and supply chain"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-21T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:3c5aa30b-a574-4c60-b5bb-5d75268f2945",
-      "company": "The Aerospace Corporation",
-      "title": "Embedded Software Engineer Grad Intern",
-      "location": "El Segundo, CA",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950",
-      "categories": [
-        "Hardware engineering",
-        "Software engineering"
       ],
       "firstSeen": null,
       "posted": "2026-10-21T00:00:00+00:00"
@@ -47560,35 +47932,11 @@
       "posted": "2026-10-14T00:00:00+00:00"
     },
     {
-      "id": "simplify:c04624a0-a7cb-44c1-92eb-ef543a7db13b",
-      "company": "Rockwell Automation",
-      "title": "Hardware Development Engineer Co-op",
-      "location": "Mayfield Heights, OH",
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638-1",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-14T00:00:00+00:00"
-    },
-    {
       "id": "simplify:fdfb4e34-411b-4e02-9d67-28a01c713e18",
       "company": "Rockwell Automation",
       "title": "Hardware Development Engineer Co-op",
       "location": "Mayfield Heights, OH",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891-1",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-14T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:0f457023-4491-454a-bc5c-fc8ea237a9a1",
-      "company": "Rockwell Automation",
-      "title": "Hardware Development Engineer Co-op",
-      "location": "Mayfield Heights, OH",
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638",
       "categories": [
         "Hardware engineering"
       ],
@@ -47926,6 +48274,19 @@
       ],
       "firstSeen": null,
       "posted": "2026-10-13T22:17:32+00:00"
+    },
+    {
+      "id": "simplify:4cd89228-5cf0-4015-8a13-f56507d88e39",
+      "company": "Skydio",
+      "title": "Embedded Software Engineer Intern",
+      "location": "San Mateo, CA",
+      "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260/application?embed=true",
+      "categories": [
+        "Hardware engineering",
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-10-13T22:16:55+00:00"
     },
     {
       "id": "simplify:fa621e40-4b60-4912-8246-670d0d5554a6",
@@ -49128,18 +49489,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-10-09T06:15:23+00:00"
-    },
-    {
-      "id": "simplify:94a30c63-9e16-4706-b9bb-9713c9b0afd0",
-      "company": "Workday",
-      "title": "Software Development Engineer Intern",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Software-Development-Engineer-Intern_JR-0110807",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-09T00:00:00+00:00"
     },
     {
       "id": "simplify:64994a10-7a52-4808-b7b9-40c15e254d93",
@@ -54870,19 +55219,6 @@
       "posted": "2026-09-23T00:00:00+00:00"
     },
     {
-      "id": "simplify:c88eff3d-aa92-400f-81af-bc057b38bc77",
-      "company": "Analog Devices",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Embedded-Software-Engineer_R266615",
-      "categories": [
-        "Hardware engineering",
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-23T00:00:00+00:00"
-    },
-    {
       "id": "simplify:7d13cca3-9bb7-4870-9711-350dc2d4a39e",
       "company": "Two Sigma",
       "title": "Hardware Engineering Intern",
@@ -55514,18 +55850,6 @@
       "posted": "2026-09-21T01:14:48+00:00"
     },
     {
-      "id": "simplify:5292f2d8-70e9-44a6-a50e-aea6724dfacd",
-      "company": "Symbotic",
-      "title": "Software Engineer",
-      "location": "Wilmington, MA",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-21T00:00:00+00:00"
-    },
-    {
       "id": "simplify:6a8df327-be36-4d08-802c-d5a2793c0b67",
       "company": "Symbotic",
       "title": "Robot Perception",
@@ -55557,19 +55881,6 @@
       "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
       "categories": [
         "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-21T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:2f8a387d-dfa7-4b6f-8951-1e037c559cae",
-      "company": "Symbotic",
-      "title": "Data Engineer",
-      "location": "Wilmington, MA",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-      "categories": [
-        "AI, ML and data",
-        "Data engineering"
       ],
       "firstSeen": null,
       "posted": "2026-09-21T00:00:00+00:00"
@@ -56174,19 +56485,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-09-17T22:23:00+00:00"
-    },
-    {
-      "id": "simplify:bbadd5d1-c04e-4ce5-930d-f7c503912aac",
-      "company": "National Bank of Canada",
-      "title": "Analyst Intern - Credit Risk Analytics",
-      "location": "Canada",
-      "url": "https://bnc.avature.net/en_CA/careers/JobDetail/35546",
-      "categories": [
-        "Quantitative finance",
-        "Data analytics"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-17T22:22:34+00:00"
     },
     {
       "id": "simplify:523ea0ed-2662-4d1c-ab24-7bec4b29dc22",
@@ -57361,20 +57659,6 @@
       "posted": "2026-09-15T14:22:00+00:00"
     },
     {
-      "id": "simplify:f9edd21f-f918-4ee8-a483-6533c49d8901",
-      "company": "Ekimetrics",
-      "title": "Data Science & Marketing Effectiveness Intern",
-      "location": "London, UK",
-      "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548/apply",
-      "categories": [
-        "AI, ML and data",
-        "Data science",
-        "Marketing"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-15T14:21:05+00:00"
-    },
-    {
       "id": "simplify:8761ed1a-63bf-43df-8b6b-4a034fbf86c8",
       "company": "General Dynamics Mission Systems",
       "title": "Engineer Intern - Software Engineering",
@@ -57835,19 +58119,6 @@
       "categories": [
         "AI, ML and data",
         "Data science"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-15T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:f0bd2e8e-c29b-4598-a4f6-712a6741f8d6",
-      "company": "Analog Devices",
-      "title": "Embedded Software Engineer Intern",
-      "location": "San Jose, CA; Wilmington, MA; Durham, NC",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132",
-      "categories": [
-        "Hardware engineering",
-        "Software engineering"
       ],
       "firstSeen": null,
       "posted": "2026-09-15T00:00:00+00:00"
@@ -58816,44 +59087,6 @@
       "posted": "2026-09-11T23:53:22+00:00"
     },
     {
-      "id": "simplify:b1d0db5d-2ecc-4ad8-8fdd-ad33cabd3059",
-      "company": "DV Trading",
-      "title": "Software Developer Intern",
-      "location": "NYC",
-      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-11T22:29:13+00:00"
-    },
-    {
-      "id": "simplify:4a95ac52-7825-4a68-a0be-ce8dd225c94e",
-      "company": "DV Trading",
-      "title": "Quantitative Trading Intern - DV Equities",
-      "location": "NYC",
-      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4702083005",
-      "categories": [
-        "Quantitative finance",
-        "Data science"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-11T22:29:12+00:00"
-    },
-    {
-      "id": "simplify:6bce32c0-e1f5-4a9e-aa1c-6627186af48b",
-      "company": "DV Trading",
-      "title": "Quantitative Research Intern - DV Equities",
-      "location": "NYC",
-      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733133005",
-      "categories": [
-        "Quantitative finance",
-        "Data science"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-11T22:29:12+00:00"
-    },
-    {
       "id": "simplify:63c54762-f415-4c3b-98b4-73e036029e35",
       "company": "Tesla",
       "title": "Commercial Charging Product Management Intern - Energy Engineering",
@@ -59550,18 +59783,6 @@
       "posted": "2026-09-10T06:17:15+00:00"
     },
     {
-      "id": "simplify:00e239c2-2355-415d-8c8f-8999562bbb6a",
-      "company": "Dell Technologies",
-      "title": "IT Undergraduate Intern",
-      "location": "Texas",
-      "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298782",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-10T01:03:42+00:00"
-    },
-    {
       "id": "simplify:b7359908-b1b9-4e89-befe-99ce05f4df7f",
       "company": "Walmart",
       "title": "Senior Data Scientist Intern",
@@ -59683,18 +59904,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-09-09T22:35:31+00:00"
-    },
-    {
-      "id": "simplify:e5307ac6-20bb-4dc4-b8f0-1763ebe0d0b3",
-      "company": "Barnes & Thornburg",
-      "title": "Information Technology Data Intern",
-      "location": "Indianapolis, IN",
-      "url": "https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0/application?embed=true",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-09T22:34:51+00:00"
     },
     {
       "id": "simplify:3c09c2bd-e95b-43e4-99d1-9e6b16a1a21d",
@@ -65165,18 +65374,6 @@
       "posted": "2026-08-20T00:00:00+00:00"
     },
     {
-      "id": "simplify:f432a8a9-9285-46de-a3f7-3cc4dc1c5e27",
-      "company": "Analog Devices",
-      "title": "Mixed Signal Engineer Intern",
-      "location": "Wilmington, MA; Durham, NC",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Mixed-Signal-Engineer-Intern_R265299",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-08-20T00:00:00+00:00"
-    },
-    {
       "id": "simplify:fa3597a6-0b17-471d-8e65-6323edadfadc",
       "company": "Skyworks",
       "title": "Radio Frequency Integrated Circuit Design Co-op",
@@ -67608,30 +67805,6 @@
       "posted": "2026-08-05T09:17:12+00:00"
     },
     {
-      "id": "simplify:d9969d97-e4d1-467c-94b9-aeb9a75fda17",
-      "company": "ByteDance",
-      "title": "Student Researcher - Multiple Teams",
-      "location": "San Jose, CA",
-      "url": "https://jobs.bytedance.com/en/position/7670323135220959493/detail",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-08-05T09:14:38+00:00"
-    },
-    {
-      "id": "simplify:ee6577e4-306e-47ad-8c9e-bcbbd0b17ab1",
-      "company": "ByteDance",
-      "title": "Student Researcher - Multiple Teams",
-      "location": "San Jose, CA",
-      "url": "https://jobs.bytedance.com/en/position/7670318960697952517/detail",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-08-05T09:14:37+00:00"
-    },
-    {
       "id": "simplify:2c2db121-8cc0-42be-a379-525e93f06a6b",
       "company": "ByteDance",
       "title": "Student Researcher - LLM Post Training - Agent & Reinforcement Learning",
@@ -67642,18 +67815,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-08-05T09:14:33+00:00"
-    },
-    {
-      "id": "simplify:0391c602-59f2-4230-93cc-3619a0a86272",
-      "company": "ByteDance",
-      "title": "Student Researcher - Seed Vision - Long-Range Video Generation",
-      "location": "San Jose, CA",
-      "url": "https://jobs.bytedance.com/en/position/7670326702018906421/detail",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-08-05T09:14:30+00:00"
     },
     {
       "id": "simplify:d51738a7-c696-4490-8b3f-37c15f392347",
@@ -68089,18 +68250,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-08-04T06:20:07+00:00"
-    },
-    {
-      "id": "simplify:43a2a7c2-28cb-4d16-9914-b1e324a8c4a5",
-      "company": "Samsara",
-      "title": "Software Engineering Intern",
-      "location": "London, UK",
-      "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": "2026-12-30T14:14:43.917103+00:00",
-      "posted": "2026-08-03T22:32:39+00:00"
     },
     {
       "id": "simplify:6339287b-3f1f-45ea-964d-65549925660a",
@@ -70384,6 +70533,18 @@
       "posted": "2026-07-02T01:34:10+00:00"
     },
     {
+      "id": "simplify:4686a41a-e15f-4233-8277-21cb6d26a8c2",
+      "company": "Pennsylvania State University",
+      "title": "CSE Part-Time Researcher Intern",
+      "location": "State College, PA",
+      "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078135-1",
+      "categories": [
+        "Hardware engineering"
+      ],
+      "firstSeen": null,
+      "posted": "2026-07-02T01:33:50+00:00"
+    },
+    {
       "id": "simplify:acbe39ab-ea76-4493-b73d-7be9af5b75d5",
       "company": "Lindy",
       "title": "Software Engineer Intern",
@@ -71228,6 +71389,18 @@
       "posted": "2026-06-15T18:14:03+00:00"
     },
     {
+      "id": "simplify:ff35d928-bda9-4876-80f6-102b8df3d1e4",
+      "company": "Huawei",
+      "title": "Engineer Co-op - Compiler",
+      "location": "Markham, ON, Canada",
+      "url": "https://huaweicanada.recruitee.com/o/co-op-engineer-compiler-7",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2026-12-30T23:51:08.394842+00:00",
+      "posted": "2026-06-15T15:59:08+00:00"
+    },
+    {
       "id": "simplify:959910b0-58e2-40fa-be1a-bb91cbb1a2e9",
       "company": "TikTok",
       "title": "Applied Scientist Intern - Multiple Teams",
@@ -71607,20 +71780,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-06-05T22:09:31+00:00"
-    },
-    {
-      "id": "simplify:0271dfee-afcf-4a95-ad39-156710edc8ce",
-      "company": "Rippling",
-      "title": "Machine Learning Software Engineer Intern",
-      "location": "SF",
-      "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
-      "categories": [
-        "AI, ML and data",
-        "Software engineering",
-        "AI / ML"
-      ],
-      "firstSeen": "2026-12-27T13:07:39.685691+00:00",
-      "posted": "2026-06-05T22:09:20+00:00"
     },
     {
       "id": "simplify:f3007eae-7ae6-48d3-8e58-2c2ab54559dd",
@@ -72483,28 +72642,16 @@
       ]
     },
     {
-      "id": "simplify:4686a41a-e15f-4233-8277-21cb6d26a8c2",
-      "company": "Pennsylvania State University",
-      "title": "CSE Researcher-Narayanan Intern - V",
-      "location": "State College, PA",
-      "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078135-1",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-04T22:09:45+00:00"
-    },
-    {
       "id": "simplify:d42b26ee-99ce-44ab-96b5-8554a11325da",
       "company": "Mechanize",
-      "title": "Software Engineer Intern",
+      "title": "Software Engineering Intern",
       "location": "SF",
       "url": "https://www.mechanize.work/apply/software-engineer/?role=intern",
       "categories": [
         "Software engineering"
       ],
       "firstSeen": null,
-      "posted": "2026-05-04T21:04:00+00:00"
+      "posted": "2026-05-05T00:44:25+00:00"
     },
     {
       "id": "lever:palantir:5c4c65c5-77da-4d36-856c-4ade87631019",
