@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T06:00:37.180064+00:00",
+  "checkedAt": "2027-01-02T13:35:56.711526+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -73,6 +73,30 @@
     "Zoox"
   ],
   "jobs": [
+    {
+      "id": "simplify:c2785b3c-760f-4e24-a3bc-e7dc1a90638f",
+      "company": "WoodmenLife",
+      "title": "Software Engineer Intern",
+      "location": "Omaha, NE",
+      "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2027-01-02T13:35:56.711526+00:00",
+      "posted": "2027-01-02T06:00:00+00:00"
+    },
+    {
+      "id": "simplify:ba08cf53-e50c-4428-95e0-c01382f86415",
+      "company": "WoodmenLife",
+      "title": "Product Owner Intern",
+      "location": "Omaha, NE",
+      "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050",
+      "categories": [
+        "Product management"
+      ],
+      "firstSeen": "2027-01-02T13:35:56.711526+00:00",
+      "posted": "2027-01-02T06:00:00+00:00"
+    },
     {
       "id": "simplify:c88207df-b92b-4bd8-b016-d13902b74c27",
       "company": "WingSwept",
@@ -1667,18 +1691,6 @@
       "posted": "2026-12-29T23:14:13+00:00"
     },
     {
-      "id": "simplify:3a7d14b9-84c6-4754-a0fc-a27fde38efbe",
-      "company": "Teradyne",
-      "title": "Software Engineering Co-op",
-      "location": "North Reading, MA",
-      "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": "2026-12-30T06:12:34.545823+00:00",
-      "posted": "2026-12-29T23:03:50+00:00"
-    },
-    {
       "id": "simplify:bb4ef25b-c750-4105-b31a-d7fdde364ed7",
       "company": "CareSource",
       "title": "2027 Summer Internship - Quality and Performance Outcomes",
@@ -1914,20 +1926,6 @@
       "url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
       "categories": [
         "AI, ML and data",
-        "Data science",
-        "AI / ML"
-      ],
-      "firstSeen": "2026-12-29T14:56:56.545200+00:00",
-      "posted": "2026-12-29T01:45:09+00:00"
-    },
-    {
-      "id": "simplify:9afdd24d-11ee-4a69-8076-8aafd1ac2843",
-      "company": "ALTREN AI",
-      "title": "AI Data Science Intern",
-      "location": "Santa Monica, CA",
-      "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
-      "categories": [
-        "Quantitative finance",
         "Data science",
         "AI / ML"
       ],
@@ -6324,19 +6322,6 @@
       "posted": "2026-12-26T10:23:29+00:00"
     },
     {
-      "id": "simplify:96b68bd5-f195-41eb-a28f-b68bfaac31a1",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Biomedical Image Processing & Machine Learning Co-op",
-      "location": "Lexington, MA",
-      "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T10:23:29+00:00"
-    },
-    {
       "id": "simplify:ef100c6f-6e07-4b8c-bd77-188b23a7d46a",
       "company": "MIT Lincoln Laboratory",
       "title": "Summer Research Program Intern - Transportation Safety and Resilience Group",
@@ -6411,18 +6396,6 @@
       "posted": "2026-12-26T10:23:27+00:00"
     },
     {
-      "id": "simplify:20dbc690-6a46-49d5-8799-e50803538575",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Summer Research Program Intern - Tactical Autonomy Group",
-      "location": "Lexington, MA",
-      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1439585400/?ats=successfactors",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T10:23:27+00:00"
-    },
-    {
       "id": "simplify:27577b71-4eee-486d-8b03-9e45a4864b4b",
       "company": "MIT Lincoln Laboratory",
       "title": "Summer Research Program Intern - Multiple Teams",
@@ -6442,19 +6415,6 @@
       "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors",
       "categories": [
         "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T10:23:27+00:00"
-    },
-    {
-      "id": "simplify:3a6d9152-e566-4870-9968-e9736b7d50b7",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-      "location": "Lexington, MA",
-      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
       ],
       "firstSeen": null,
       "posted": "2026-12-26T10:23:27+00:00"
@@ -6551,18 +6511,6 @@
       "title": "Student Technical Assistant Intern - Computational Scientist/Engineer",
       "location": "Lexington, MA",
       "url": "https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-26T10:23:26+00:00"
-    },
-    {
-      "id": "simplify:468c9155-9471-48ad-9d7b-1b0fccdd3f41",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
-      "location": "Lexington, MA",
-      "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
       "categories": [
         "AI, ML and data"
       ],
@@ -7108,18 +7056,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-25T19:54:48+00:00"
-    },
-    {
-      "id": "simplify:e2ca2135-6d8b-40f8-bf39-defba60718e1",
-      "company": "Lockheed Martin",
-      "title": "Engineering Intern - RMS Core",
-      "location": "Mt Laurel Township, NJ",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-25T19:54:46+00:00"
     },
     {
       "id": "simplify:57039d7d-2bc1-4c7c-a52a-f64968e71c3b",
@@ -8681,18 +8617,6 @@
         "Python",
         "Machine learning"
       ]
-    },
-    {
-      "id": "simplify:e3350007-dddb-48f5-a4b5-db77fe2edeb1",
-      "company": "Eutelsat",
-      "title": "Technical Lead Intern",
-      "location": "London, UK; Issy-les-Moulineaux, France; Turin, Metropolitan City of Turin, Italy",
-      "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Technical-Lead-92130/1355513357/?ats=successfactors",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": "2027-01-01T19:47:30.515755+00:00",
-      "posted": "2026-12-23T16:08:14+00:00"
     },
     {
       "id": "simplify:cbe4b108-d548-4bce-8180-4b936c2294b5",
@@ -10873,19 +10797,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:ec8f1998-d05d-44ab-b189-9a32593a651a",
-      "company": "Santander",
-      "title": "Digital Product Management Intern",
-      "location": "Boston, MA",
-      "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-21T00:00:00+00:00",
-      "skills": []
     },
     {
       "id": "simplify:a75b1426-d9fa-4367-8876-b8f0a755adbc",
@@ -18381,18 +18292,6 @@
       "posted": "2026-12-11T10:52:25+00:00"
     },
     {
-      "id": "simplify:eea8be04-2efd-449f-a4cf-c568e500fdf4",
-      "company": "Allianz",
-      "title": "Performance Analyst Intern",
-      "location": "Richmond, VA",
-      "url": "https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-11T10:43:05+00:00"
-    },
-    {
       "id": "simplify:b8483b05-2c3b-464c-98b4-68b2beede3ad",
       "company": "Allianz",
       "title": "Graduate Data Science Intern",
@@ -24207,18 +24106,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-12-03T11:01:41+00:00"
-    },
-    {
-      "id": "simplify:14940adb-94de-4cd6-a44e-3c170fdf7deb",
-      "company": "WoodmenLife",
-      "title": "Software Engineer Intern",
-      "location": "Omaha, NE",
-      "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-03T06:00:00+00:00"
     },
     {
       "id": "simplify:22a8d186-3291-4dcc-b160-16af9912e24b",
@@ -42611,18 +42498,6 @@
       "posted": "2026-10-23T22:11:06+00:00"
     },
     {
-      "id": "simplify:2fcb364d-58a6-476c-9c1a-05168f837913",
-      "company": "Multiply Labs",
-      "title": "Software Intern",
-      "location": "SF",
-      "url": "https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b/apply",
-      "categories": [
-        "Software engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-10-23T22:10:07+00:00"
-    },
-    {
       "id": "simplify:10e84355-7b76-41f1-8a8c-292384b5a1e2",
       "company": "Boson Ai",
       "title": "MScAC Intern",
@@ -53931,18 +53806,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-09-24T22:14:11+00:00"
-    },
-    {
-      "id": "simplify:9861557d-858b-485b-a94e-ae1705e8c149",
-      "company": "Acuity",
-      "title": "Hardware Development Intern - Hardware",
-      "location": "Brossard, QC, Canada",
-      "url": "https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware)-Qu%C3%A9b-J4Y-0C4/1433678100/?ats=successfactors",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-09-24T22:12:54+00:00"
     },
     {
       "id": "simplify:22abac0f-72db-4d52-9db2-7c66356d9182",
@@ -70002,18 +69865,6 @@
       ]
     },
     {
-      "id": "simplify:2c50d66a-bdb8-46dc-8a47-f505dcf9f116",
-      "company": "Hiverge",
-      "title": "Research Engineer Intern",
-      "location": "Cambridge, UK",
-      "url": "https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3/application",
-      "categories": [
-        "AI, ML and data"
-      ],
-      "firstSeen": null,
-      "posted": "2026-06-24T14:09:09+00:00"
-    },
-    {
       "id": "simplify:ce513b74-df7e-4731-9a61-31b178de7ccc",
       "company": "Delta Air Lines",
       "title": "Intern, Innovation - AI Engineering",
@@ -71605,19 +71456,6 @@
       ],
       "firstSeen": null,
       "posted": "2026-05-07T22:04:33+00:00"
-    },
-    {
-      "id": "simplify:208b5435-9c9d-4ee0-becd-6a2fb1192865",
-      "company": "Cole Engineering Services",
-      "title": "AI Intern",
-      "location": "Hanover, MD",
-      "url": "https://jobs-cesi.icims.com/jobs/10965/ai-intern/job",
-      "categories": [
-        "AI, ML and data",
-        "AI / ML"
-      ],
-      "firstSeen": null,
-      "posted": "2026-05-07T12:48:14+00:00"
     },
     {
       "id": "lever:palantir:1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
