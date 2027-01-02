@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T19:47:30.515755+00:00",
+  "checkedAt": "2027-01-02T06:00:37.180064+00:00",
   "failed": [],
   "interests": [
     "Software engineering",
@@ -74,6 +74,35 @@
   ],
   "jobs": [
     {
+      "id": "simplify:c88207df-b92b-4bd8-b016-d13902b74c27",
+      "company": "WingSwept",
+      "title": "Full Stack Web Developer Intern",
+      "location": "Garner, NC",
+      "url": "https://wingswept.bamboohr.com/careers/10/",
+      "categories": [
+        "Software engineering",
+        "Full stack"
+      ],
+      "firstSeen": "2027-01-02T06:00:37.180064+00:00",
+      "posted": "2027-01-02T00:07:22+00:00"
+    },
+    {
+      "id": "simplify:fef097d5-db46-4355-a91c-0d7cba94c0b6",
+      "company": "CLO Virtual Fashion",
+      "title": "R&D Intern",
+      "location": "United States",
+      "url": "https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2027-01-02T06:00:37.180064+00:00",
+      "posted": "2027-01-01T23:31:43+00:00",
+      "skills": [
+        "C++",
+        "Machine learning"
+      ]
+    },
+    {
       "id": "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
       "company": "The Church of Jesus Christ of Latter-day Saints",
       "title": "Software Engineer Technical Intern",
@@ -120,6 +149,18 @@
         "AI, ML and data"
       ],
       "firstSeen": "2027-01-01T19:47:30.515755+00:00",
+      "posted": "2027-01-01T05:00:00+00:00"
+    },
+    {
+      "id": "simplify:945e24f1-cbc3-4669-a94e-dbe297c21c5e",
+      "company": "Asbury Automotive Group",
+      "title": "Software Development Intern",
+      "location": "Sandy Springs, GA",
+      "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",
+      "categories": [
+        "Software engineering"
+      ],
+      "firstSeen": "2027-01-02T06:00:37.180064+00:00",
       "posted": "2027-01-01T05:00:00+00:00"
     },
     {
@@ -13770,19 +13811,6 @@
       "posted": "2026-12-17T00:07:25+00:00"
     },
     {
-      "id": "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
-      "company": "University of Phoenix",
-      "title": "Data Engineer Intern",
-      "location": "Remote in USA",
-      "url": "https://uop.avature.net/careers/JobDetail/26122",
-      "categories": [
-        "AI, ML and data",
-        "Data engineering"
-      ],
-      "firstSeen": "2026-12-31T23:31:23.479009+00:00",
-      "posted": "2026-12-17T00:03:45+00:00"
-    },
-    {
       "id": "simplify:727ab20b-e2ef-4a6b-8585-2bee478f7ce5",
       "company": "WPS Health Solutions",
       "title": "Data & AI Governance Analyst Intern",
@@ -24193,18 +24221,6 @@
       "posted": "2026-12-03T06:00:00+00:00"
     },
     {
-      "id": "simplify:6dd0e1c7-c889-489d-9967-65a935a4148e",
-      "company": "WoodmenLife",
-      "title": "Product Owner Intern",
-      "location": "Omaha, NE",
-      "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009",
-      "categories": [
-        "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-12-03T06:00:00+00:00"
-    },
-    {
       "id": "simplify:22a8d186-3291-4dcc-b160-16af9912e24b",
       "company": "Give and Go",
       "title": "Data Analyst Intern",
@@ -30409,18 +30425,6 @@
       "posted": "2026-11-20T02:39:11+00:00"
     },
     {
-      "id": "simplify:a330f92d-8bbe-4101-99dd-42c10ff9ec7a",
-      "company": "Tarana Wireless",
-      "title": "Hardware Test Engineer Intern",
-      "location": "Milpitas, CA",
-      "url": "https://taranawireless.applytojob.com/apply/qLnpfwLHew/Hardware-Test-Engineer-Intern",
-      "categories": [
-        "Hardware engineering"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-20T02:21:57+00:00"
-    },
-    {
       "id": "simplify:e0dd6ddb-be26-46c8-90bf-1131ea814357",
       "company": "Microsoft",
       "title": "Research Intern - AI Serving Systems and Hardware",
@@ -30641,6 +30645,19 @@
         "Hardware engineering"
       ],
       "firstSeen": null,
+      "posted": "2026-11-20T00:00:00+00:00"
+    },
+    {
+      "id": "simplify:7695a76f-bb7b-4733-b10c-b79149dba4d3",
+      "company": "Greenheck Group",
+      "title": "Data Analyst Co-op",
+      "location": "Schofield, WI",
+      "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
+      "categories": [
+        "AI, ML and data",
+        "Data analytics"
+      ],
+      "firstSeen": "2027-01-02T06:00:37.180064+00:00",
       "posted": "2026-11-20T00:00:00+00:00"
     },
     {
@@ -33994,19 +34011,6 @@
       "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844",
       "categories": [
         "Product management"
-      ],
-      "firstSeen": null,
-      "posted": "2026-11-13T00:00:00+00:00"
-    },
-    {
-      "id": "simplify:8e9af166-ff54-453a-b560-244a89a45555",
-      "company": "Camping World",
-      "title": "Data Engineering Intern",
-      "location": "Chicago, IL; Lincolnshire, IL",
-      "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297",
-      "categories": [
-        "AI, ML and data",
-        "Data engineering"
       ],
       "firstSeen": null,
       "posted": "2026-11-13T00:00:00+00:00"
